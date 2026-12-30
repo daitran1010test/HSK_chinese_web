@@ -1,0 +1,367 @@
+{
+  "meta": {
+    "version": 1,
+    "title": "Lịch sử phát triển tiếng Trung & chữ Hán"
+  },
+  "scriptTimeline": [
+    {
+      "id": "prehistory",
+      "era": "~6000–1600 TCN",
+      "title": "Ký hiệu tiền sử & Truyền thuyết Thương Hiệt",
+      "cn": "刻画符号",
+      "pinyin": "kèhuà fúhào",
+      "badge": "Khởi nguồn",
+      "color": "#8E4A88",
+      "summary": "Trước khi có chữ viết hoàn chỉnh, cư dân lưu vực Hoàng Hà đã khắc các ký hiệu hình học lên đồ gốm ở Giả Hồ (~6600 TCN) và Bán Pha (~4800 TCN).",
+      "highlights": [
+        "Theo truyền thuyết, sử quan Thương Hiệt (仓颉) thời Hoàng Đế quan sát dấu chân chim thú mà sáng tạo ra chữ viết.",
+        "Giới khảo cổ xem các ký hiệu trên gốm là bước đệm quan trọng trước hệ thống chữ viết thực thụ."
+      ]
+    },
+    {
+      "id": "oracle",
+      "era": "~1250–1046 TCN (Nhà Thương)",
+      "title": "Giáp cốt văn — Chữ Hán trưởng thành đầu tiên",
+      "cn": "甲骨文",
+      "pinyin": "jiǎgǔwén",
+      "badge": "Nét khắc mai rùa",
+      "color": "#9E6E00",
+      "summary": "Được phát hiện năm 1899 tại Ân Khư (An Dương, Hà Nam). Các thầy bói thời Thương khắc chữ lên mai rùa (giáp) và xương bả vai bò (cốt) để ghi lại quẻ bói.",
+      "highlights": [
+        "Đã tìm thấy hơn 4.500 ký tự, giải mã được khoảng 1.500 chữ và vẫn giữ nhiều nét tượng hình sống động.",
+        "Từ thời kỳ này, chữ Hán đã có đầy đủ cấu trúc ngữ pháp và các phép tạo chữ như tượng hình, chỉ sự, hội ý, hình thanh.",
+        "Năm 2017, Giáp cốt văn được UNESCO công nhận là Di sản Tư liệu Thế giới."
+      ]
+    },
+    {
+      "id": "bronze",
+      "era": "~1046–256 TCN (Nhà Chu)",
+      "title": "Kim văn (Chung đỉnh văn)",
+      "cn": "金文",
+      "pinyin": "jīnwén",
+      "badge": "Đúc trên đồng",
+      "color": "#1B8075",
+      "summary": "Chữ được đúc chìm hoặc nổi trên các vật tế lễ bằng đồng như đỉnh (鼎) và chuông (钟) để ghi chiến công, lễ sắc phong và gia phả.",
+      "highlights": [
+        "So với Giáp cốt văn góc cạnh, nét Kim văn tròn trịa, dày dặn, cân đối hơn vì được tạo trên khuôn đất sét.",
+        "Các văn khắc dài như Mao Công đỉnh (gần 500 chữ) là tư liệu lịch sử vô giá của nhà Tây Chu."
+      ]
+    },
+    {
+      "id": "seal",
+      "era": "221–206 TCN (Nhà Tần)",
+      "title": "Đại triện & Tiểu triện — \"Thư đồng văn\"",
+      "cn": "篆书",
+      "pinyin": "zhuànshū",
+      "badge": "Thống nhất lần 1",
+      "color": "#C95B4D",
+      "summary": "Thời Xuân Thu – Chiến Quốc, mỗi nước có kiểu chữ riêng. Sau khi thống nhất Trung Hoa, Tần Thủy Hoàng lệnh thừa tướng Lý Tư chuẩn hóa toàn quốc về Tiểu triện.",
+      "highlights": [
+        "Tiểu triện có nét đều tăm tắp, uốn cong đối xứng thanh nhã — ngày nay vẫn dùng rất phổ biến để khắc con dấu (ấn triện).",
+        "Chính sách \"Thư đồng văn\" giúp văn bản hành chính đi xuyên suốt đất nước rộng lớn dù các vùng nói phương ngữ khác nhau."
+      ]
+    },
+    {
+      "id": "clerical",
+      "era": "206 TCN – 220 SCN (Nhà Hán)",
+      "title": "Lệ thư — Bước ngoặt \"Lệ biến\"",
+      "cn": "隶书",
+      "pinyin": "lìshū",
+      "badge": "Phá vỡ tượng hình",
+      "color": "#2D5CA8",
+      "summary": "Do công việc giấy tờ triều đình tăng mạnh, các viên lại nhỏ (lệ) đơn giản hóa nét cong của Tiểu triện thành nét ngang – sổ – gập rõ ràng, viết cực nhanh bằng bút lông trên thẻ tre.",
+      "highlights": [
+        "Đây là cuộc cách mạng lớn nhất trong lịch sử chữ Hán: chữ chuyển từ hình vẽ (tượng hình) sang ký hiệu nét vuông (khối phương).",
+        "Dáng chữ hơi bẹt ngang, nét ngang cuối thường vút lên như đuôi chim nhạn (tằm đầu yến vĩ)."
+      ]
+    },
+    {
+      "id": "regular",
+      "era": "Thế kỷ III – IX (Đông Hán – Đường)",
+      "title": "Khải thư — Chuẩn mực chữ Hán hiện đại",
+      "cn": "楷书",
+      "pinyin": "kǎishū",
+      "badge": "Chuẩn ngày nay",
+      "color": "#238F70",
+      "summary": "Phát triển hoàn chỉnh từ Lệ thư, chữ Khải (\"khải\" nghĩa là khuôn mẫu) có bố cục vuông vắn, ngay ngắn, quy tắc bút thuận rõ ràng. Hầu hết font chữ in & sách học HSK hiện nay đều dựa trên Khải thư.",
+      "highlights": [
+        "Đỉnh cao nghệ thuật vào thời Đường với Tứ đại gia Khải thư: Âu Dương Tuân, Nhan Chân Khanh, Liễu Công Quyền và Triệu Mạnh Phủ (thời Nguyên).",
+        "Từng nét ngang, sổ, phẩy, mác, móc được định hình chuẩn xác — chính là nền tảng luyện viết trên ô 米字格."
+      ]
+    },
+    {
+      "id": "running",
+      "era": "Thế kỷ IV trở đi",
+      "title": "Hành thư & Thảo thư — Nghệ thuật tốc ký",
+      "cn": "行书 · 草书",
+      "pinyin": "xíngshū · cǎoshū",
+      "badge": "Thư pháp & tốc ký",
+      "color": "#4E67BF",
+      "summary": "Để viết nhanh trong thư từ và sáng tác thơ ca, người xưa nối liền các nét Khải thành Hành thư (dễ đọc, mềm mại) và Thảo thư (rút gọn tối đa, giàu cảm xúc nghệ thuật).",
+      "highlights": [
+        "Tác phẩm \"Lan Đình tự\" (兰亭序) của Vương Hi Chi (nhà Đông Tấn) được tôn vinh là \"Thiên hạ đệ nhất hành thư\".",
+        "Nhiều chữ viết tắt trong Thảo thư về sau đã trở thành nguyên mẫu cho chữ Giản thể hiện đại (ví dụ: 書 → 书, 東 → 东)."
+      ]
+    },
+    {
+      "id": "modern",
+      "era": "1956 – Nay (Hiện đại)",
+      "title": "Phồn thể (繁) & Giản thể (简)",
+      "cn": "繁简并行",
+      "pinyin": "fán jiǎn bìngxíng",
+      "badge": "Kỷ nguyên số",
+      "color": "#6F4CB0",
+      "summary": "Năm 1956 và 1964, Trung Quốc đại lục ban hành phương án đơn giản hóa chữ Hán nhằm xóa mù chữ nhanh chóng. Trong khi đó Đài Loan, Hồng Kông và Ma Cao tiếp tục dùng chữ Phồn thể.",
+      "highlights": [
+        "Chữ Giản thể giảm trung bình số nét của khoảng hơn 2.200 chữ thông dụng (chủ yếu dựa trên lối viết tắt dân gian và Thảo thư cổ).",
+        "Singapore & Malaysia dùng Giản thể; các tài liệu cổ điển, thư pháp và nhiều cộng đồng hải ngoại vẫn giữ Phồn thể.",
+        "Trên HSK Moon Studio, bạn có thể bấm nút 简/繁 trên thanh tiêu đề để so sánh tức thì cả hai hệ!"
+      ]
+    }
+  ],
+  "spokenTimeline": [
+    {
+      "id": "old-chinese",
+      "era": "~1250 TCN – 200 SCN",
+      "title": "Thượng cổ Hán ngữ (上古汉语)",
+      "summary": "Ngôn ngữ của Kinh Thi, Luận Ngữ, Đạo Đức Kinh. Có hệ thống phụ âm đầu phức tạp (kể cả phụ âm kép) và chưa có 4 thanh điệu rõ ràng như ngày nay — thanh điệu nảy sinh khi các phụ âm cuối rụng dần.",
+      "vnLink": "Rất ít từ Việt gốc Hán cổ (như buồm, mùa, cày) có dấu vết từ giai đoạn giao lưu sớm này."
+    },
+    {
+      "id": "middle-chinese",
+      "era": "Thế kỷ V – XII (Nam Bắc triều – Tùy – Đường – Tống)",
+      "title": "Trung cổ Hán ngữ (中古汉语)",
+      "summary": "Thời kỳ hoàng kim của thơ Đường. Sách âm vận Thiết vận (601) và Quảng vận (1008) ghi lại hệ thống 4 thanh cổ (Bình, Thượng, Khứ, Nhập) và đầy đủ phụ âm cuối -p, -t, -k, -m, -n, -ng.",
+      "vnLink": "ĐÂY LÀ CẦU NỐI VÀNG VỚI TIẾNG VIỆT! Khoảng 60–70% từ vựng Hán Việt được mượn từ ngữ âm Trung cổ (vì vậy tiếng Việt vẫn giữ nguyên -p/-t/-k/-m như: học 学, pháp 法, mật 密, tâm 心)."
+    },
+    {
+      "id": "early-mandarin",
+      "era": "Thế kỷ XIII – XIX (Nguyên – Minh – Thanh)",
+      "title": "Cận đại Hán ngữ & Quan thoại (官话)",
+      "summary": "Phụ âm cuối -p, -t, -k và -m dần biến mất ở miền Bắc Trung Quốc; thanh Nhập hòa vào 4 thanh còn lại. Tiếng Bắc Kinh trở thành ngôn ngữ giao tiếp hành chính (Quan thoại) giữa các quan lại khắp cả nước.",
+      "vnLink": "Vì miền Bắc mất phụ âm cuối nhanh hơn tiếng Việt, nhiều chữ Hán Việt vẫn còn vần rõ nét (như 国 quốc vs guó, 十 thập vs shí, 百 bách vs bǎi) — mẹo cực hay để đoán nghĩa!"
+    },
+    {
+      "id": "modern-mandarin",
+      "era": "Thế kỷ XX – Nay",
+      "title": "Phổ thông thoại (普通话) & Hanyu Pinyin (1958)",
+      "summary": "Năm 1918 ra đời ký hiệu âm Zhuyin/Bopomofo (Đài Loan vẫn dùng). Năm 1955–1956, Trung Quốc chuẩn hóa Phổ thông thoại (lấy ngữ âm Bắc Kinh, từ vựng Quan thoại phương Bắc, ngữ pháp văn xuôi hiện đại). Năm 1958, nhà ngôn ngữ Chu Hữu Quang (周有光) hoàn thiện Hanyu Pinyin bằng bảng chữ cái Latin.",
+      "vnLink": "Nhờ Pinyin dùng chữ Latin, người học quốc tế và Việt Nam dễ tiếp cận phát âm chuẩn ngay từ đầu; song hành với chuẩn đánh giá năng lực HSK 2.0 (2009) và HSK 3.0 (9 bậc, cập nhật 11/2025)."
+    }
+  ],
+  "tradSimpPairs": [
+    { "trad": "愛", "simp": "爱", "pinyin": "ài", "hv": "ái", "meaning": "yêu thương", "note": "Lược bỏ chữ 心 (tim) bên trong trong Giản thể — mẹo vui nhớ Phồn thể: 'Yêu thì phải có trái tim'." },
+    { "trad": "學", "simp": "学", "pinyin": "xué", "hv": "học", "meaning": "học tập", "note": "Phần đầu phức tạp phía trên mái nhà được rút thành ba chấm nhỏ." },
+    { "trad": "書", "simp": "书", "pinyin": "shū", "hv": "thư", "meaning": "sách", "note": "Lấy từ lối viết tắt của Thảo thư: giữ lại đường trục bút lông và một nét chấm." },
+    { "trad": "語", "simp": "语", "pinyin": "yǔ", "hv": "ngữ", "meaning": "ngôn ngữ", "note": "Bộ Ngôn 言 giản hóa đồng loạt thành 讠 trong hầu hết chữ ghép." },
+    { "trad": "聽", "simp": "听", "pinyin": "tīng", "hv": "thính", "meaning": "nghe", "note": "Mượn chữ 口 (miệng) + 斤 (rìu, gợi âm) để thay cho chữ gốc 聽 phức tạp (có tai, mắt, tim)." },
+    { "trad": "開", "simp": "开", "pinyin": "kāi", "hv": "khai", "meaning": "mở ra", "note": "Lược bỏ khung cửa 門 bên ngoài, giữ lại hai tay mở then cửa ở giữa." },
+    { "trad": "國", "simp": "国", "pinyin": "guó", "hv": "quốc", "meaning": "đất nước", "note": "Bên trong khung 囗 đổi 或 thành 玉 (ngọc quốc bảo)." },
+    { "trad": "風", "simp": "风", "pinyin": "fēng", "hv": "phong", "meaning": "gió", "note": "Bên trong giản hóa chữ 虫 thành nét chéo × gọn gàng." },
+    { "trad": "見", "simp": "见", "pinyin": "jiàn", "hv": "kiến", "meaning": "nhìn thấy", "note": "Khung 目 (mắt) rút còn 2 nét sổ + 1 nét phẩy móc 儿." },
+    { "trad": "馬", "simp": "马", "pinyin": "mǎ", "hv": "mã", "meaning": "con ngựa", "note": "Bốn chân ngựa 灬 được gộp thành một nét ngang liền mạch." },
+    { "trad": "龍", "simp": "龙", "pinyin": "lóng", "hv": "long", "meaning": "con rồng", "note": "Từ 16 nét xuống còn 5 nét dựa theo dáng Thảo thư." },
+    { "trad": "龜", "simp": "龟", "pinyin": "guī", "hv": "quy", "meaning": "con rùa", "note": "Từ 16 nét xuống còn 7 nét nhưng vẫn giữ hình dáng đầu–mai–đuôi rùa." }
+  ],
+  "dialects": [
+    { "name": "Quan thoại (官话)", "cn": "官话 / 普通话", "share": "~70%", "regions": "Bắc Kinh, Đông Bắc, Tứ Xuyên, Hà Nam, Nam Kinh…", "note": "Nhóm lớn nhất, làm nền tảng cho Phổ thông thoại toàn quốc." },
+    { "name": "Tiếng Ngô (吴语)", "cn": "吴语", "share": "~6.5%", "regions": "Thượng Hải, Tô Châu, Hàng Châu, Chiết Giang", "note": "Âm sắc mềm mại, còn giữ hệ thống phụ âm đục cổ." },
+    { "name": "Tiếng Việt / Quảng Đông (粤语)", "cn": "粤语", "share": "~5.5%", "regions": "Quảng Đông, Quảng Tây, Hồng Kông, Ma Cao", "note": "Lưu giữ nhiều thanh điệu (6–9 thanh) và âm cuối -p/-t/-k rất gần âm Hán Việt." },
+    { "name": "Tiếng Mân (闽语)", "cn": "闽语", "share": "~5.5%", "regions": "Phúc Kiến, Đài Loan (Hokkien), Triều Châu, Hải Nam", "note": "Nhóm phương ngữ tách nhánh sớm nhất và rất đa dạng." },
+    { "name": "Tiếng Khách Gia (客家话)", "cn": "客家话", "share": "~3.5%", "regions": "Đông Bắc Quảng Đông, Giang Tây, Phúc Kiến, Đài Loan", "note": "Bảo tồn nhiều từ vựng thời Trung cổ." },
+    { "name": "Tiếng Tương (湘语)", "cn": "湘语", "share": "~3%", "regions": "Tỉnh Hồ Nam (Trường Sa…)", "note": "Âm sắc đặc trưng vùng trung lưu Trường Giang." },
+    { "name": "Tiếng Cám (赣语)", "cn": "赣语", "share": "~2%", "regions": "Tỉnh Giang Tây", "note": "Gần với Khách Gia và Quan thoại miền Nam." }
+  ],
+  "sixScripts": [
+    {
+      "id": "xiangxing",
+      "name": "Tượng hình",
+      "cn": "象形",
+      "pinyin": "xiàngxíng",
+      "share": "~4%",
+      "color": "#1B8075",
+      "desc": "Vẽ mô phỏng trực tiếp hình dáng của sự vật ngoài tự nhiên. Đây là những \"hạt giống\" cổ xưa nhất của chữ Hán.",
+      "examples": [
+        { "hz": "日", "py": "rì", "vi": "mặt trời" },
+        { "hz": "月", "py": "yuè", "vi": "mặt trăng" },
+        { "hz": "山", "py": "shān", "vi": "ngọn núi" },
+        { "hz": "水", "py": "shuǐ", "vi": "dòng nước" },
+        { "hz": "木", "py": "mù", "vi": "cái cây" },
+        { "hz": "火", "py": "huǒ", "vi": "ngọn lửa" }
+      ]
+    },
+    {
+      "id": "zhishi",
+      "name": "Chỉ sự",
+      "cn": "指事",
+      "pinyin": "zhǐshì",
+      "share": "~1%",
+      "color": "#9E6E00",
+      "desc": "Dùng nét ký hiệu trừu tượng hoặc đánh dấu lên chữ tượng hình để biểu thị vị trí, số lượng hay khái niệm khó vẽ.",
+      "examples": [
+        { "hz": "一", "py": "yī", "vi": "1 vạch = số một" },
+        { "hz": "上", "py": "shàng", "vi": "chấm trên vạch = trên" },
+        { "hz": "下", "py": "xià", "vi": "chấm dưới vạch = dưới" },
+        { "hz": "本", "py": "běn", "vi": "đánh dấu rễ cây = gốc" },
+        { "hz": "末", "py": "mò", "vi": "đánh dấu ngọn cây = cuối" },
+        { "hz": "刃", "py": "rèn", "vi": "chấm trên lưỡi dao = lưỡi" }
+      ]
+    },
+    {
+      "id": "huiyi",
+      "name": "Hội ý",
+      "cn": "会意",
+      "pinyin": "huìyì",
+      "share": "~13%",
+      "color": "#2D5CA8",
+      "desc": "Ghép hai hay nhiều bộ phận có nghĩa lại với nhau để tạo nên một nghĩa mới giàu hình ảnh và logic.",
+      "examples": [
+        { "hz": "休", "py": "xiū", "vi": "亻(người) + 木(cây) = nghỉ ngơi" },
+        { "hz": "明", "py": "míng", "vi": "日(mặt trời) + 月(trăng) = sáng" },
+        { "hz": "好", "py": "hǎo", "vi": "女(mẹ) + 子(con) = tốt đẹp" },
+        { "hz": "看", "py": "kàn", "vi": "手(tay che) + 目(mắt) = nhìn" },
+        { "hz": "信", "py": "xìn", "vi": "亻(người) + 言(lời) = tin tưởng" },
+        { "hz": "林", "py": "lín", "vi": "木 + 木 = rừng cây" }
+      ]
+    },
+    {
+      "id": "xingsheng",
+      "name": "Hình thanh",
+      "cn": "形声",
+      "pinyin": "xíngshēng",
+      "share": "~80%+",
+      "color": "#C95B4D",
+      "desc": "CHIẾM ĐA SỐ chữ Hán! Gồm 1 phần chỉ NGHĨA (bộ thủ / hình phù) + 1 phần gợi ÂM (thanh phù). Học chắc bộ thủ giúp bạn đoán nghĩa & đọc chữ mới nhanh gấp nhiều lần!",
+      "examples": [
+        { "hz": "妈", "py": "mā", "vi": "女(nghĩa) + 马(âm mǎ)" },
+        { "hz": "河", "py": "hé", "vi": "氵(nước) + 可(âm)" },
+        { "hz": "清", "py": "qīng", "vi": "氵(nước) + 青(âm)" },
+        { "hz": "请", "py": "qǐng", "vi": "讠(lời) + 青(âm)" },
+        { "hz": "情", "py": "qíng", "vi": "忄(tâm) + 青(âm)" },
+        { "hz": "晴", "py": "qíng", "vi": "日(trời) + 青(âm)" }
+      ]
+    },
+    {
+      "id": "zhuanzhu",
+      "name": "Chuyển chú",
+      "cn": "转注",
+      "pinyin": "zhuǎnzhù",
+      "share": "Ít gặp",
+      "color": "#6F4CB0",
+      "desc": "Hai chữ vốn có cùng gốc nghĩa và gần âm, dùng để giải thích lẫn nhau khi tách ra theo phương ngữ hay thời kỳ.",
+      "examples": [
+        { "hz": "老", "py": "lǎo", "vi": "lớn tuổi, già" },
+        { "hz": "考", "py": "kǎo", "vi": "gốc: già cả / khảo sát" }
+      ]
+    },
+    {
+      "id": "jiajie",
+      "name": "Giả tá",
+      "cn": "假借",
+      "pinyin": "jiǎjiè",
+      "share": "Ít gặp",
+      "color": "#4E67BF",
+      "desc": "Mượn tạm một chữ đã có sẵn nhưng đồng âm để ghi lại khái niệm trừu tượng không vẽ được.",
+      "examples": [
+        { "hz": "来", "py": "lái", "vi": "gốc vẽ cây lúa mì → mượn thành 'đến'" },
+        { "hz": "北", "py": "běi", "vi": "gốc: 2 người quay lưng → 'phía Bắc'" },
+        { "hz": "自", "py": "zì", "vi": "gốc: cái mũi → 'tự mình, từ'" },
+        { "hz": "其", "py": "qí", "vi": "gốc: cái sọt tre → 'của nó'" }
+      ]
+    }
+  ],
+  "phoneticFamilies": [
+    {
+      "stem": "青",
+      "stemPinyin": "qīng",
+      "stemMeaning": "xanh, trong trẻo (bộ âm gốc)",
+      "members": [
+        { "hz": "清", "py": "qīng", "rad": "氵", "radVi": "nước", "vi": "trong sạch (nước)" },
+        { "hz": "请", "py": "qǐng", "rad": "讠", "radVi": "lời nói", "vi": "xin mời, hỏi" },
+        { "hz": "情", "py": "qíng", "rad": "忄", "radVi": "tâm trí", "vi": "tình cảm" },
+        { "hz": "晴", "py": "qíng", "rad": "日", "radVi": "mặt trời", "vi": "trời nắng quang" },
+        { "hz": "睛", "py": "jīng", "rad": "目", "radVi": "mắt", "vi": "con ngươi, mắt" },
+        { "hz": "精", "py": "jīng", "rad": "米", "radVi": "gạo", "vi": "tinh túy, tinh xảo" }
+      ]
+    },
+    {
+      "stem": "马",
+      "stemPinyin": "mǎ",
+      "stemMeaning": "con ngựa (bộ âm gốc)",
+      "members": [
+        { "hz": "妈", "py": "mā", "rad": "女", "radVi": "phụ nữ", "vi": "mẹ" },
+        { "hz": "吗", "py": "ma", "rad": "口", "radVi": "miệng", "vi": "trợ từ hỏi 'không?'" },
+        { "hz": "骂", "py": "mà", "rad": "口口", "radVi": "hai miệng", "vi": "mắng mỏ" },
+        { "hz": "码", "py": "mǎ", "rad": "石", "radVi": "đá", "vi": "mã số, bến cảng" },
+        { "hz": "骑", "py": "qí", "rad": "马", "radVi": "ngựa (nghĩa)", "vi": "cưỡi ngựa, đạp xe" },
+        { "hz": "验", "py": "yàn", "rad": "马", "radVi": "ngựa", "vi": "kiểm nghiệm" }
+      ]
+    },
+    {
+      "stem": "包",
+      "stemPinyin": "bāo",
+      "stemMeaning": "bao bọc, gói (bộ âm gốc)",
+      "members": [
+        { "hz": "抱", "py": "bào", "rad": "扌", "radVi": "bàn tay", "vi": "ôm lấy" },
+        { "hz": "跑", "py": "pǎo", "rad": "⻊", "radVi": "bàn chân", "vi": "chạy" },
+        { "hz": "饱", "py": "bǎo", "rad": "饣", "radVi": "thức ăn", "vi": "ăn no" },
+        { "hz": "泡", "py": "pào", "rad": "氵", "radVi": "nước", "vi": "ngâm, pha trà, bọt" },
+        { "hz": "炮", "py": "pào", "rad": "火", "radVi": "lửa", "vi": "pháo, đại bác" },
+        { "hz": "袍", "py": "páo", "rad": "衤", "radVi": "áo", "vi": "áo bào dài" }
+      ]
+    },
+    {
+      "stem": "巴",
+      "stemPinyin": "bā",
+      "stemMeaning": "bám chặt, mong ước (bộ âm gốc)",
+      "members": [
+        { "hz": "吧", "py": "ba", "rad": "口", "radVi": "miệng", "vi": "nhé, đi thôi" },
+        { "hz": "把", "py": "bǎ", "rad": "扌", "radVi": "bàn tay", "vi": "cầm, nắm, lượng từ" },
+        { "hz": "爸", "py": "bà", "rad": "父", "radVi": "cha", "vi": "bố, cha" },
+        { "hz": "爬", "py": "pá", "rad": "爪", "radVi": "móng vuốt", "vi": "bò, leo trèo" },
+        { "hz": "肥", "py": "féi", "rad": "月", "radVi": "thịt", "vi": "béo, màu mỡ" }
+      ]
+    },
+    {
+      "stem": "方",
+      "stemPinyin": "fāng",
+      "stemMeaning": "vuông, hướng (bộ âm gốc)",
+      "members": [
+        { "hz": "房", "py": "fáng", "rad": "户", "radVi": "cửa/nhà", "vi": "căn phòng, ngôi nhà" },
+        { "hz": "访", "py": "fǎng", "rad": "讠", "radVi": "lời nói", "vi": "thăm hỏi, phỏng vấn" },
+        { "hz": "防", "py": "fáng", "rad": "阝", "radVi": "gò đất/thành", "vi": "phòng ngừa" },
+        { "hz": "放", "py": "fàng", "rad": "攵", "radVi": "tác động", "vi": "đặt, thả, buông" },
+        { "hz": "芳", "py": "fāng", "rad": "艹", "radVi": "hoa cỏ", "vi": "thơm ngát" }
+      ]
+    }
+  ],
+  "spatialStructures": [
+    { "id": "lr", "symbol": "⿰", "name": "Trái – Phải", "ratio": "~65% chữ ghép", "examples": "你, 好, 明, 河, 说" },
+    { "id": "tb", "symbol": "⿱", "name": "Trên – Dưới", "ratio": "~20%", "examples": "字, 花, 早, 想, 笔" },
+    { "id": "lmr", "symbol": "⿲", "name": "Trái – Giữa – Phải", "ratio": "Phổ biến", "examples": "树, 谢, 街, 搬" },
+    { "id": "tmb", "symbol": "⿳", "name": "Trên – Giữa – Dưới", "ratio": "Phổ biến", "examples": "高, 意, 爱, 赢" },
+    { "id": "full", "symbol": "⿴", "name": "Bao quanh kín", "ratio": "Thường gặp", "examples": "国, 回, 园, 图, 团" },
+    { "id": "semi", "symbol": "⿺", "name": "Nửa bao quanh", "ratio": "Rất hay gặp", "examples": "这, 进, 同, 风, 病, 店" },
+    { "id": "single", "symbol": "◯", "name": "Độc thể (nguyên khối)", "ratio": "Gốc bộ thủ", "examples": "人, 水, 火, 木, 山, 日" }
+  ],
+  "confusingPairs": [
+    { "a": "亻", "aInfo": "Nhân đứng (2 nét) — người", "aEx": "你, 他, 们", "b": "彳", "bInfo": "Xích (3 nét) — bước đi, đường", "bEx": "很, 行, 往" },
+    { "a": "礻", "aInfo": "Thị (1 chấm) — thần linh, lễ", "aEx": "神, 祝, 礼", "b": "衤", "bInfo": "Y (2 chấm) — quần áo", "bEx": "衬, 衫, 裤" },
+    { "a": "阝(trái)", "aInfo": "Phụ — gò đất, bậc, tường", "aEx": "院, 阳, 除", "b": "阝(phải)", "bInfo": "Ấp — thành phố, vùng đất", "bEx": "都, 那, 邮" },
+    { "a": "日", "aInfo": "Nhật (cao, hẹp) — mặt trời", "aEx": "明, 时, 晴", "b": "曰", "bInfo": "Viết (thấp, rộng) — nói rằng", "bEx": "书, 替, 曾" },
+    { "a": "土", "aInfo": "Thổ (nét dưới dài) — đất đai", "aEx": "地, 场, 坐", "b": "士", "bInfo": "Sĩ (nét trên dài) — kẻ sĩ", "bEx": "声, 喜, 志" },
+    { "a": "未", "aInfo": "Vị (nét trên NGẮN) — chưa", "aEx": "未来, 味道", "b": "末", "bInfo": "Mạt (nét trên DÀI) — cuối cùng", "bEx": "周末, 末尾" },
+    { "a": "己", "aInfo": "Kỷ (mở hở) — bản thân", "aEx": "自己", "b": "已", "bInfo": "Dĩ (nửa khép) — đã rồi", "bEx": "已经" },
+    { "a": "广", "aInfo": "Nghiễm (có chấm đỉnh) — mái rộng", "aEx": "店, 床, 度", "b": "厂", "bInfo": "Hán (không chấm) — vách đá", "bEx": "厅, 原, 历" }
+  ],
+  "evolutions": [
+    { "key": "ren", "modern": "人", "pinyin": "rén", "vi": "người", "stages": ["Dáng người đứng nghiêng, khom lưng", "Nét đúc mềm hơn, lưng tròn", "Hai đường cong cân đối thanh mảnh", "Tách nét thẳng – phẩy rõ ràng", "Chữ Khải hoàn chỉnh 2 nét"] },
+    { "key": "ri", "modern": "日", "pinyin": "rì", "vi": "mặt trời", "stages": ["Vòng tròn có chấm giữa chỉ thái dương", "Hình bầu dục đậm nét hơn", "Hình chữ nhật bo tròn có vạch ngang", "Vuông vức hóa bốn góc", "Chữ Khải chuẩn 4 nét"] },
+    { "key": "yue", "modern": "月", "pinyin": "yuè", "vi": "mặt trăng", "stages": ["Trăng lưỡi liềm khuyết có vạch trong", "Đường cong dày, uyển chuyển", "Trăng cong đối xứng hai đầu", "Kéo thẳng nét dọc đứng vững", "Chữ Khải chuẩn 4 nét"] },
+    { "key": "shui", "modern": "水", "pinyin": "shuǐ", "vi": "dòng nước", "stages": ["Dòng chảy uốn lượn + giọt bắn 2 bên", "Nét sông liền mạch rõ hơn", "Ba dòng song song đối xứng", "Giữa thẳng, 2 bên thành nét gập & phẩy", "Chữ Khải 4 nét (ghép thành 氵)"] },
+    { "key": "shan", "modern": "山", "pinyin": "shān", "vi": "ngọn núi", "stages": ["3 chóp núi nhọn nối liền chân núi", "Chóp núi tròn đầy đặn", "Ba đỉnh thẳng hàng mềm mại", "Đáy phẳng ngang, 3 nét sổ đứng", "Chữ Khải vuông vắn 3 nét"] },
+    { "key": "mu", "modern": "木", "pinyin": "mù", "vi": "cái cây", "stages": ["Thân thẳng, cành vươn lên, rễ tỏa xuống", "Cành và rễ cong đối xứng", "Nét uốn thanh thoát trên – dưới", "Cành trên thẳng ngang thành chữ thập", "Chữ Khải 4 nét: 横 竖 撇 捺"] },
+    { "key": "ma", "modern": "马", "pinyin": "mǎ", "vi": "con ngựa", "stages": ["Vẽ rõ đầu, bờm, 4 chân & đuôi ngựa", "Hình ngựa uy nghi tròn nét", "Dáng ngựa đứng thẳng đối xứng", "Phồn thể 馬 có 4 chấm chân", "Giản thể 马 rút còn 3 nét gọn!"] },
+    { "key": "yu", "modern": "鱼", "pinyin": "yú", "vi": "con cá", "stages": ["Vẽ đủ đầu, vảy thân, vây & đuôi chẻ", "Đường nét mềm như cá đang bơi", "Cá dựng dọc ngay ngắn", "Phồn thể 魚 biến đuôi thành 4 chấm", "Giản thể 鱼 thay 4 chấm bằng 1 nét ngang"] }
+  ]
+}

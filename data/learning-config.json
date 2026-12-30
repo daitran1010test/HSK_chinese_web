@@ -1,0 +1,1218 @@
+{
+  "version": "2.0.0",
+  "updatedAt": "2026-12-26",
+  "language": "vi",
+  "totalVocab": 11191,
+  "totalGrammarPoints": 124,
+  "grammarPerLevel": 9,
+  "grammarCategoriesCount": 9,
+  "grammarExamplesCount": 372,
+  "grammarQuizCount": 180,
+  "grammarKeywordsCount": 621,
+  "lessonSize": 20,
+  "totalLessons": 563,
+  "dataQuality": {
+    "withExample": 11188,
+    "withHanViet": 11180,
+    "withOtherLevels": 216,
+    "crossLevelDupUnique": 106,
+    "withNote": 3,
+    "clozeDirectMatch": 4961,
+    "clozeDirectMatchRate": 0.9918,
+    "maxCharCount": 4,
+    "charCountDistribution": {
+      "1": 693,
+      "2": 4043,
+      "3": 141,
+      "4": 125
+    },
+    "withExampleVi": 5403,
+    "withTraditional": 11186,
+    "withExampleEn": 5785
+  },
+  "hskLevels": [
+    {
+      "code": "HSK1",
+      "levelNum": 1,
+      "label": "HSK 1 — Sơ cấp I",
+      "shortLabel": "HSK 1",
+      "wordCount": 242,
+      "lessonCount": 13,
+      "lastLessonSize": 2,
+      "otherLevelOverlapCount": 3,
+      "clozeReadyCount": 148,
+      "cefr": "A1",
+      "goal": "Làm quen phát âm, thanh điệu và giao tiếp cực ngắn hàng ngày (chào hỏi, số đếm, thời gian, gia đình).",
+      "examTarget": "Hiểu và dùng được khoảng 150 từ/cụm từ đơn giản để đáp ứng nhu cầu giao tiếp cơ bản.",
+      "recommendedDays": 15,
+      "recommendedDailyNew": 10,
+      "recommendedGrammarTarget": 9,
+      "color": "#1F7A6E",
+      "bgSoft": "rgba(31, 122, 110, 0.12)",
+      "milestones": [
+        {
+          "percent": 50,
+          "label": "Nắm nửa chặng HSK 1 (75 từ)"
+        },
+        {
+          "percent": 100,
+          "label": "Hoàn thành toàn bộ 149 từ HSK 1"
+        }
+      ],
+      "hsk3OfficialCount": 300
+    },
+    {
+      "code": "HSK2",
+      "levelNum": 2,
+      "label": "HSK 2 — Sơ cấp II",
+      "shortLabel": "HSK 2",
+      "wordCount": 238,
+      "lessonCount": 12,
+      "lastLessonSize": 18,
+      "otherLevelOverlapCount": 4,
+      "clozeReadyCount": 149,
+      "cefr": "A2",
+      "goal": "Giao tiếp đơn giản trong các tình huống quen thuộc (mua sắm, thời tiết, đi lại, sở thích, so sánh cơ bản).",
+      "examTarget": "Hiểu và trao đổi trực tiếp về các chủ đề hàng ngày quen thuộc (tích lũy ~300 từ).",
+      "recommendedDays": 15,
+      "recommendedDailyNew": 10,
+      "recommendedGrammarTarget": 9,
+      "color": "#2E8B57",
+      "bgSoft": "rgba(46, 139, 87, 0.12)",
+      "milestones": [
+        {
+          "percent": 50,
+          "label": "Nắm nửa chặng HSK 2 (75 từ)"
+        },
+        {
+          "percent": 100,
+          "label": "Hoàn thành toàn bộ 150 từ HSK 2"
+        }
+      ],
+      "hsk3OfficialCount": 197
+    },
+    {
+      "code": "HSK3",
+      "levelNum": 3,
+      "label": "HSK 3 — Trung cấp I",
+      "shortLabel": "HSK 3",
+      "wordCount": 504,
+      "lessonCount": 26,
+      "lastLessonSize": 4,
+      "otherLevelOverlapCount": 24,
+      "clozeReadyCount": 293,
+      "cefr": "B1",
+      "goal": "Xử lý được đa số tình huống đời sống, học tập và du lịch tại Trung Quốc; dùng chắc câu chữ 把/被 và bổ ngữ cơ bản.",
+      "examTarget": "Thực hiện giao tiếp cơ bản trong đời sống, học tập và công việc (tích lũy ~600 từ).",
+      "recommendedDays": 25,
+      "recommendedDailyNew": 12,
+      "recommendedGrammarTarget": 9,
+      "color": "#C98A1C",
+      "bgSoft": "rgba(201, 138, 28, 0.12)",
+      "milestones": [
+        {
+          "percent": 33,
+          "label": "100 từ đầu tiên HSK 3"
+        },
+        {
+          "percent": 66,
+          "label": "200 từ HSK 3"
+        },
+        {
+          "percent": 100,
+          "label": "Hoàn thành 295 từ HSK 3"
+        }
+      ],
+      "hsk3OfficialCount": 493
+    },
+    {
+      "code": "HSK4",
+      "levelNum": 4,
+      "label": "HSK 4 — Trung cấp II",
+      "shortLabel": "HSK 4",
+      "wordCount": 985,
+      "lessonCount": 50,
+      "lastLessonSize": 5,
+      "otherLevelOverlapCount": 27,
+      "clozeReadyCount": 599,
+      "cefr": "B2",
+      "goal": "Thảo luận mạch lạc nhiều chủ đề xã hội, công việc, văn hóa; phân biệt liên từ/phó từ và cấu trúc câu phức.",
+      "examTarget": "Trao đổi trôi chảy với người bản xứ về đa dạng chủ đề (tích lũy ~1.200 từ).",
+      "recommendedDays": 40,
+      "recommendedDailyNew": 15,
+      "recommendedGrammarTarget": 9,
+      "color": "#D96B27",
+      "bgSoft": "rgba(217, 107, 39, 0.12)",
+      "milestones": [
+        {
+          "percent": 25,
+          "label": "150 từ HSK 4"
+        },
+        {
+          "percent": 50,
+          "label": "300 từ HSK 4"
+        },
+        {
+          "percent": 75,
+          "label": "450 từ HSK 4"
+        },
+        {
+          "percent": 100,
+          "label": "Hoàn thành 600 từ HSK 4"
+        }
+      ],
+      "hsk3OfficialCount": 990
+    },
+    {
+      "code": "HSK5",
+      "levelNum": 5,
+      "label": "HSK 5 — Cao cấp I",
+      "shortLabel": "HSK 5",
+      "wordCount": 1880,
+      "lessonCount": 94,
+      "lastLessonSize": 20,
+      "otherLevelOverlapCount": 75,
+      "clozeReadyCount": 1292,
+      "cefr": "C1",
+      "goal": "Đọc hiểu báo chí, thưởng thức phim ảnh và thuyết trình dài mạch lạc bằng tiếng Trung tự nhiên.",
+      "examTarget": "Đọc hiểu báo/tạp chí tiếng Trung và diễn đạt quan điểm đầy đủ (tích lũy ~2.500 từ).",
+      "recommendedDays": 65,
+      "recommendedDailyNew": 20,
+      "recommendedGrammarTarget": 9,
+      "color": "#C93B2B",
+      "bgSoft": "rgba(201, 59, 43, 0.12)",
+      "milestones": [
+        {
+          "percent": 25,
+          "label": "325 từ HSK 5"
+        },
+        {
+          "percent": 50,
+          "label": "650 từ HSK 5"
+        },
+        {
+          "percent": 75,
+          "label": "975 từ HSK 5"
+        },
+        {
+          "percent": 100,
+          "label": "Hoàn thành 1.295 từ HSK 5"
+        }
+      ],
+      "hsk3OfficialCount": 1579
+    },
+    {
+      "code": "HSK6",
+      "levelNum": 6,
+      "label": "HSK 6 — Cao cấp II",
+      "shortLabel": "HSK 6",
+      "wordCount": 3391,
+      "lessonCount": 170,
+      "lastLessonSize": 11,
+      "otherLevelOverlapCount": 83,
+      "clozeReadyCount": 2480,
+      "cefr": "C2",
+      "goal": "Làm chủ từ vựng học thuật, thành ngữ (chengyu), sắc thái từ đồng nghĩa và văn viết trang trọng.",
+      "examTarget": "Hiểu sâu thông tin nghe/đọc tiếng Trung và diễn đạt trôi chảy cả nói lẫn viết (tích lũy ~5.002 từ).",
+      "recommendedDays": 100,
+      "recommendedDailyNew": 25,
+      "recommendedGrammarTarget": 9,
+      "color": "#7A3046",
+      "bgSoft": "rgba(122, 48, 70, 0.12)",
+      "milestones": [
+        {
+          "percent": 20,
+          "label": "500 từ HSK 6"
+        },
+        {
+          "percent": 40,
+          "label": "1.000 từ HSK 6"
+        },
+        {
+          "percent": 60,
+          "label": "1.500 từ HSK 6"
+        },
+        {
+          "percent": 80,
+          "label": "2.000 từ HSK 6"
+        },
+        {
+          "percent": 100,
+          "label": "Hoàn thành 2.513 từ HSK 6"
+        }
+      ],
+      "hsk3OfficialCount": 1777
+    },
+    {
+      "code": "HSK7-9",
+      "levelNum": 7,
+      "label": "HSK 7–9 — Cao cấp chuyên sâu",
+      "shortLabel": "HSK 7–9",
+      "wordCount": 3951,
+      "lessonCount": 198,
+      "lastLessonSize": 11,
+      "otherLevelOverlapCount": 0,
+      "clozeReadyCount": 0,
+      "hsk3OfficialCount": 5562,
+      "cefr": "C2+",
+      "goal": "Chuẩn HSK 3.0 bậc cao cấp (11/2025): thành ngữ, từ học thuật, báo chí và văn viết chuyên sâu.",
+      "examTarget": "Làm chủ vốn từ tổng cộng ~11.000 từ HSK 3.0 để đọc hiểu chuyên sâu và diễn đạt như người bản xứ.",
+      "recommendedDays": 150,
+      "recommendedDailyNew": 25,
+      "recommendedGrammarTarget": 9,
+      "color": "#6B4E9B",
+      "bgSoft": "rgba(107, 78, 155, 0.12)",
+      "milestones": [
+        {
+          "percent": 25,
+          "label": "1.000 từ đầu HSK 7–9"
+        },
+        {
+          "percent": 50,
+          "label": "Nửa chặng HSK 7–9"
+        },
+        {
+          "percent": 100,
+          "label": "Hoàn thành toàn bộ từ mới HSK 7–9"
+        }
+      ]
+    }
+  ],
+  "srsDefaults": {
+    "algorithm": "SM-2-lite",
+    "initialEaseFactor": 2.5,
+    "minEaseFactor": 1.3,
+    "maxEaseFactor": 3.2,
+    "initialIntervalDays": 1,
+    "secondRepIntervalDays": 6,
+    "easyFirstIntervalDays": 4,
+    "hardMultiplier": 1.2,
+    "easyMultiplier": 1.3,
+    "leechLapseThreshold": 4,
+    "statusThresholds": {
+      "learningMaxIntervalExclusive": 7,
+      "reviewMinInterval": 7,
+      "masteredMinInterval": 21,
+      "masteredMinReps": 3
+    },
+    "dailyReviewCapDefault": 100,
+    "newCardOrder": [
+      "overdue",
+      "high_lapse",
+      "learning",
+      "new_by_stt"
+    ],
+    "ratings": [
+      {
+        "key": "again",
+        "quality": 1,
+        "shortcut": "1",
+        "label": "Quên",
+        "description": "Chưa nhớ hoặc nhớ sai — đưa lại vào hàng học sớm",
+        "color": "#C93B2B",
+        "intervalRule": "reps = 0; interval = 1; lapses += 1; ef = max(1.3, ef - 0.2)",
+        "requeueInSession": true,
+        "xp": 2
+      },
+      {
+        "key": "hard",
+        "quality": 2,
+        "shortcut": "2",
+        "label": "Khó",
+        "description": "Nhớ chậm hoặc cần gợi ý — tăng khoảng cách nhẹ",
+        "color": "#D96B27",
+        "intervalRule": "interval = max(1, round(interval * 1.2)); ef = max(1.3, ef - 0.15)",
+        "requeueInSession": false,
+        "xp": 5
+      },
+      {
+        "key": "good",
+        "quality": 3,
+        "shortcut": "3",
+        "label": "Tốt",
+        "description": "Nhớ đúng và tự tin — tăng khoảng cách chuẩn SM-2",
+        "color": "#1F7A6E",
+        "intervalRule": "reps==0 ? 1 : (reps==1 ? 6 : round(interval * ef)); reps += 1",
+        "requeueInSession": false,
+        "xp": 10
+      },
+      {
+        "key": "easy",
+        "quality": 4,
+        "shortcut": "4",
+        "label": "Dễ",
+        "description": "Nhớ tức thì — đẩy xa lịch ôn tập",
+        "color": "#2563EB",
+        "intervalRule": "reps==0 ? 4 : round(interval * ef * 1.3); reps += 1; ef = min(3.2, ef + 0.15)",
+        "requeueInSession": false,
+        "xp": 14
+      }
+    ]
+  },
+  "xpRules": {
+    "flashcardAgain": 2,
+    "flashcardHard": 5,
+    "flashcardGood": 10,
+    "flashcardEasy": 14,
+    "quizCorrect": 12,
+    "quizWrong": 2,
+    "quizPerfectBonus": 40,
+    "matchingPairCorrect": 8,
+    "matchingBoardClearBonus": 25,
+    "grammarViewed": 5,
+    "grammarQuizCorrect": 15,
+    "grammarMastered": 25,
+    "writingCharSaved": 6,
+    "listeningSentencePlayed": 2,
+    "lessonCompleteBonus": 50,
+    "dailyGoalBonus": 60,
+    "placementComplete": 50,
+    "streakBonusPerDay": 5,
+    "streakBonusCap": 50
+  },
+  "playerLevels": [
+    {
+      "level": 1,
+      "minXp": 0,
+      "title": "Nhập môn (初学)"
+    },
+    {
+      "level": 2,
+      "minXp": 250,
+      "title": "Mở nét (启笔)"
+    },
+    {
+      "level": 3,
+      "minXp": 700,
+      "title": "Thạo âm (明音)"
+    },
+    {
+      "level": 4,
+      "minXp": 1400,
+      "title": "Tích từ (积词)"
+    },
+    {
+      "level": 5,
+      "minXp": 2500,
+      "title": "Thông câu (通句)"
+    },
+    {
+      "level": 6,
+      "minXp": 4200,
+      "title": "Vững văn (稳文)"
+    },
+    {
+      "level": 7,
+      "minXp": 6500,
+      "title": "Học giả (学者)"
+    },
+    {
+      "level": 8,
+      "minXp": 10000,
+      "title": "Bậc thầy (名师)"
+    },
+    {
+      "level": 9,
+      "minXp": 15000,
+      "title": "Tinh thông (精通)"
+    },
+    {
+      "level": 10,
+      "minXp": 22000,
+      "title": "Đại sư Hán ngữ (汉学大师)"
+    }
+  ],
+  "dailyGoals": [
+    {
+      "id": "casual",
+      "label": "Nhẹ nhàng",
+      "newWords": 10,
+      "reviewLimit": 30,
+      "grammarPoints": 1,
+      "quizQuestions": 10,
+      "xpTarget": 120,
+      "estimatedMinutes": 15
+    },
+    {
+      "id": "standard",
+      "label": "Tiêu chuẩn",
+      "newWords": 20,
+      "reviewLimit": 60,
+      "grammarPoints": 1,
+      "quizQuestions": 15,
+      "xpTarget": 250,
+      "estimatedMinutes": 30
+    },
+    {
+      "id": "intensive",
+      "label": "Tăng tốc",
+      "newWords": 35,
+      "reviewLimit": 100,
+      "grammarPoints": 2,
+      "quizQuestions": 20,
+      "xpTarget": 420,
+      "estimatedMinutes": 50
+    },
+    {
+      "id": "exam_sprint",
+      "label": "Nước rút thi HSK",
+      "newWords": 50,
+      "reviewLimit": 150,
+      "grammarPoints": 2,
+      "quizQuestions": 30,
+      "xpTarget": 650,
+      "estimatedMinutes": 75
+    }
+  ],
+  "studyTracks": [
+    {
+      "id": "foundation_hsk12",
+      "label": "Nền tảng Sơ cấp (HSK 1–2)",
+      "levels": [
+        "HSK1",
+        "HSK2"
+      ],
+      "totalWords": 299,
+      "recommendedDailyGoal": "casual",
+      "description": "Xây gốc phát âm, 299 từ cốt lõi và mẫu câu sinh hoạt hàng ngày."
+    },
+    {
+      "id": "comm_hsk34",
+      "label": "Giao tiếp Trung cấp (HSK 3–4)",
+      "levels": [
+        "HSK3",
+        "HSK4"
+      ],
+      "totalWords": 895,
+      "recommendedDailyGoal": "standard",
+      "description": "Làm chủ 895 từ trọng tâm, bổ ngữ và liên từ để giao tiếp tự nhiên."
+    },
+    {
+      "id": "advanced_hsk56",
+      "label": "Chinh phục Cao cấp (HSK 5–6)",
+      "levels": [
+        "HSK5",
+        "HSK6"
+      ],
+      "totalWords": 3808,
+      "recommendedDailyGoal": "intensive",
+      "description": "Mở rộng vốn từ đọc hiểu báo chí, văn viết trang trọng và thành ngữ."
+    },
+    {
+      "id": "full_mastery",
+      "label": "Toàn diện HSK 1 → HSK 6",
+      "levels": [
+        "HSK1",
+        "HSK2",
+        "HSK3",
+        "HSK4",
+        "HSK5",
+        "HSK6"
+      ],
+      "totalWords": 5002,
+      "recommendedDailyGoal": "standard",
+      "description": "Lộ trình trọn gói toàn bộ 5.002 từ (252 bài học) kèm hệ thống ngữ pháp."
+    },
+    {
+      "id": "weak_words_rescue",
+      "label": "Cứu điểm từ hay sai",
+      "levels": [],
+      "totalWords": 0,
+      "recommendedDailyGoal": "casual",
+      "description": "Ưu tiên ôn lại các từ bị lapses/wrongCount cao và thẻ đánh dấu yêu thích."
+    }
+  ],
+  "flashcardModes": [
+    {
+      "id": "hanzi_to_meaning",
+      "label": "Hán tự → Nghĩa",
+      "front": [
+        "hanzi",
+        "pinyinOptional"
+      ],
+      "back": [
+        "pinyin",
+        "hanViet",
+        "meaning",
+        "example"
+      ],
+      "description": "Luyện nhận diện mặt chữ và nhớ nhanh nghĩa tiếng Việt."
+    },
+    {
+      "id": "meaning_to_hanzi",
+      "label": "Nghĩa → Hán tự",
+      "front": [
+        "meaning",
+        "hanVietOptional"
+      ],
+      "back": [
+        "hanzi",
+        "pinyin",
+        "example"
+      ],
+      "description": "Luyện gợi nhớ chủ động từ nghĩa Việt ra chữ Hán và cách đọc."
+    },
+    {
+      "id": "audio_to_guess",
+      "label": "Nghe → Đoán chữ",
+      "front": [
+        "audioButton"
+      ],
+      "back": [
+        "hanzi",
+        "pinyin",
+        "hanViet",
+        "meaning",
+        "example"
+      ],
+      "description": "Luyện phản xạ nghe thanh điệu bằng giọng đọc zh-CN trước khi lật thẻ."
+    }
+  ],
+  "quizModes": [
+    {
+      "id": "hanzi_to_vi",
+      "label": "Trắc nghiệm Hán → Việt",
+      "description": "Xem chữ Hán (kèm tùy chọn pinyin) và chọn nghĩa tiếng Việt đúng.",
+      "inputType": "multiple_choice",
+      "optionsCount": 4,
+      "xpPerCorrect": 12,
+      "usesAudio": false,
+      "requiresExampleMatch": false
+    },
+    {
+      "id": "vi_to_hanzi",
+      "label": "Trắc nghiệm Việt → Hán",
+      "description": "Xem nghĩa tiếng Việt và chọn đúng chữ Hán tương ứng.",
+      "inputType": "multiple_choice",
+      "optionsCount": 4,
+      "xpPerCorrect": 12,
+      "usesAudio": false,
+      "requiresExampleMatch": false
+    },
+    {
+      "id": "pinyin_to_hanzi",
+      "label": "Trắc nghiệm Pinyin → Hán",
+      "description": "Nhìn Pinyin có dấu thanh và phân biệt chữ Hán đúng (tránh nhầm từ đồng âm).",
+      "inputType": "multiple_choice",
+      "optionsCount": 4,
+      "xpPerCorrect": 12,
+      "usesAudio": false,
+      "requiresExampleMatch": false
+    },
+    {
+      "id": "listening_choice",
+      "label": "Nghe chọn chữ",
+      "description": "Nghe phát âm zh-CN (có nút phát chậm) và chọn chữ Hán đúng.",
+      "inputType": "audio_multiple_choice",
+      "optionsCount": 4,
+      "xpPerCorrect": 14,
+      "usesAudio": true,
+      "requiresExampleMatch": false
+    },
+    {
+      "id": "cloze_example",
+      "label": "Điền từ vào câu ví dụ (Cloze)",
+      "description": "Ẩn từ mục tiêu trong câu ví dụ thực tế (đạt 4.961/5.002 từ khớp trực tiếp) để chọn đáp án đúng ngữ cảnh.",
+      "inputType": "cloze_multiple_choice",
+      "optionsCount": 4,
+      "xpPerCorrect": 15,
+      "usesAudio": false,
+      "requiresExampleMatch": true,
+      "fallbackMode": "hanzi_to_vi"
+    },
+    {
+      "id": "matching_pairs",
+      "label": "Ghép cặp nhanh",
+      "description": "Ghép 6 cặp chữ Hán với nghĩa Việt tương ứng trong thời gian ngắn nhất.",
+      "inputType": "pair_matching",
+      "pairsPerBoard": 6,
+      "xpPerCorrect": 8,
+      "boardClearBonusXp": 25,
+      "usesAudio": false,
+      "requiresExampleMatch": false
+    }
+  ],
+  "quizScopes": [
+    {
+      "id": "level",
+      "label": "Theo cấp HSK"
+    },
+    {
+      "id": "lesson",
+      "label": "Theo bài học (20 từ)"
+    },
+    {
+      "id": "learned",
+      "label": "Chỉ từ đã học"
+    },
+    {
+      "id": "weak",
+      "label": "Từ hay sai (wrongCount/lapses)"
+    },
+    {
+      "id": "favorite",
+      "label": "Từ yêu thích"
+    }
+  ],
+  "quizLengths": [
+    10,
+    20,
+    30
+  ],
+  "placementTest": {
+    "enabled": true,
+    "questionsPerLevel": 3,
+    "totalQuestions": 18,
+    "passThresholdPerLevel": 2,
+    "xpReward": 50
+  },
+  "audioConfig": {
+    "lang": "zh-CN",
+    "speeds": [
+      0.7,
+      0.9,
+      1.0,
+      1.2
+    ],
+    "defaultSpeed": 1.0,
+    "autoAdvanceDefault": false,
+    "autoAdvanceDelayMs": 1800
+  },
+  "writingConfig": {
+    "gridModes": [
+      {
+        "id": "mi_zi_ge",
+        "label": "Ô chữ Mễ (米字格)"
+      },
+      {
+        "id": "tian_zi_ge",
+        "label": "Ô chữ Điền (田字格)"
+      },
+      {
+        "id": "blank",
+        "label": "Ô trống"
+      }
+    ],
+    "defaultGrid": "mi_zi_ge",
+    "defaultGuideOpacity": 0.28,
+    "minGuideOpacity": 0,
+    "maxGuideOpacity": 0.7,
+    "inkColors": [
+      "#1F1C18",
+      "#C93B2B",
+      "#1F7A6E",
+      "#2563EB"
+    ],
+    "defaultStrokeWidth": 8
+  },
+  "dictionaryConfig": {
+    "pageSize": 50,
+    "searchFields": [
+      "hanzi",
+      "hanziDisplay",
+      "pinyin",
+      "pinyinPlain",
+      "meaning",
+      "hanViet",
+      "note"
+    ],
+    "lessonGroupingSize": 20,
+    "showHanVietOnlyWhenPresent": true
+  },
+  "badges": [
+    {
+      "id": "first_step",
+      "name": "Khởi hành",
+      "icon": "Sparkles",
+      "condition": "totalReviewed >= 1",
+      "description": "Ôn tập thẻ từ đầu tiên."
+    },
+    {
+      "id": "words_50",
+      "name": "Tích tiểu thành đại",
+      "icon": "BookOpen",
+      "condition": "learnedWords >= 50",
+      "description": "Bắt đầu học từ thứ 50."
+    },
+    {
+      "id": "hsk1_done",
+      "name": "Chinh phục HSK 1",
+      "icon": "Award",
+      "condition": "hsk1MasteredOrLearned >= 149",
+      "description": "Hoàn thành toàn bộ 149 từ HSK 1."
+    },
+    {
+      "id": "hsk2_done",
+      "name": "Chinh phục HSK 2",
+      "icon": "Award",
+      "condition": "hsk2MasteredOrLearned >= 150",
+      "description": "Hoàn thành toàn bộ 150 từ HSK 2."
+    },
+    {
+      "id": "hsk3_done",
+      "name": "Vững vàng HSK 3",
+      "icon": "Trophy",
+      "condition": "hsk3MasteredOrLearned >= 295",
+      "description": "Hoàn thành toàn bộ 295 từ HSK 3."
+    },
+    {
+      "id": "hsk4_done",
+      "name": "Bứt phá HSK 4",
+      "icon": "Trophy",
+      "condition": "hsk4MasteredOrLearned >= 600",
+      "description": "Hoàn thành toàn bộ 600 từ HSK 4."
+    },
+    {
+      "id": "streak_3",
+      "name": "Bền bỉ 3 ngày",
+      "icon": "Flame",
+      "condition": "streak >= 3",
+      "description": "Duy trì chuỗi học tập 3 ngày liên tiếp."
+    },
+    {
+      "id": "streak_7",
+      "name": "Tuần lễ vàng",
+      "icon": "Flame",
+      "condition": "streak >= 7",
+      "description": "Duy trì chuỗi học tập 7 ngày liên tiếp."
+    },
+    {
+      "id": "streak_30",
+      "name": "Thói quen sắt đá",
+      "icon": "Crown",
+      "condition": "streak >= 30",
+      "description": "Duy trì chuỗi học tập 30 ngày liên tiếp."
+    },
+    {
+      "id": "quiz_ace",
+      "name": "Thiện xạ Quiz",
+      "icon": "Target",
+      "condition": "perfectQuizCount >= 1",
+      "description": "Đạt điểm tuyệt đối 100% trong một bài Quiz."
+    },
+    {
+      "id": "grammar_10",
+      "name": "Chắc ngữ pháp",
+      "icon": "GraduationCap",
+      "condition": "masteredGrammarCount >= 10",
+      "description": "Đánh dấu đã nắm từ 10 chủ điểm ngữ pháp."
+    },
+    {
+      "id": "master_500",
+      "name": "Kho báu 500 từ",
+      "icon": "Gem",
+      "condition": "masteredWords >= 500",
+      "description": "Có 500 từ đạt trạng thái Đã thuộc vững (mastered)."
+    }
+  ],
+  "navigation": [
+    {
+      "id": "dashboard",
+      "label": "Tổng quan",
+      "shortLabel": "Tổng quan",
+      "mobilePrimary": true
+    },
+    {
+      "id": "lessons",
+      "label": "Lộ trình bài học",
+      "shortLabel": "Lộ trình",
+      "mobilePrimary": true
+    },
+    {
+      "id": "flashcard",
+      "label": "Flashcard SRS",
+      "shortLabel": "Flashcard",
+      "mobilePrimary": true
+    },
+    {
+      "id": "vocab",
+      "label": "Kho 11.191 từ",
+      "shortLabel": "Từ điển",
+      "mobilePrimary": true
+    },
+    {
+      "id": "grammar",
+      "label": "Ngữ pháp HSK 1–6",
+      "shortLabel": "Ngữ pháp",
+      "mobilePrimary": false
+    },
+    {
+      "id": "quiz",
+      "label": "Đấu trường Quiz",
+      "shortLabel": "Quiz",
+      "mobilePrimary": true
+    },
+    {
+      "id": "writing",
+      "label": "Luyện viết chữ",
+      "shortLabel": "Viết chữ",
+      "mobilePrimary": false
+    },
+    {
+      "id": "listening",
+      "label": "Luyện nghe ví dụ",
+      "shortLabel": "Nghe",
+      "mobilePrimary": false
+    },
+    {
+      "id": "settings",
+      "label": "Tiến độ & Cài đặt",
+      "shortLabel": "Cài đặt",
+      "mobilePrimary": false
+    }
+  ],
+  "storageSchema": {
+    "localStorageKey": "hsk-studio-progress-v1",
+    "backupFormatVersion": 2,
+    "exportFilenamePrefix": "hsk-studio-backup",
+    "sections": [
+      "profile",
+      "srsMap",
+      "grammarMastered",
+      "favorites",
+      "quizHistory",
+      "dailyActivity",
+      "unlockedBadges",
+      "settings"
+    ]
+  },
+  "totalTopics": 24,
+  "standards": {
+    "hsk2": {
+      "label": "HSK 2.0 (Excel gốc)",
+      "wordCount": 5002,
+      "withExamples": 5002
+    },
+    "hsk3": {
+      "label": "HSK 3.0 (CLEC 11/2025)",
+      "wordCount": 10898,
+      "byLevel": {
+        "HSK1": 300,
+        "HSK2": 197,
+        "HSK3": 493,
+        "HSK4": 990,
+        "HSK5": 1579,
+        "HSK6": 1777,
+        "HSK7-9": 5562
+      }
+    }
+  },
+  "goalTracks": [
+    {
+      "id": "travel_survival",
+      "label": "Du lịch & Giao tiếp sinh tồn",
+      "shortLabel": "Du lịch",
+      "description": "Ưu tiên từ vựng và mẫu câu ngắn gọn cho đi lại, ăn uống, mua sắm, hỏi đường & sức khỏe cơ bản.",
+      "audience": "Người đi du lịch, công tác ngắn ngày",
+      "estimatedHours": "60–90 giờ",
+      "defaultTargetLevel": "HSK2",
+      "recommendedDailyGoal": "casual",
+      "minLevelNum": 1,
+      "maxLevelNum": 3,
+      "coreMinLevelNum": 1,
+      "coreMaxLevelNum": 2,
+      "includeBaseLevelCore": true,
+      "allowNoExampleCore": false,
+      "priorityTopics": [
+        "greeting-comm",
+        "food-drink",
+        "shopping-money",
+        "travel-transport",
+        "time-numbers",
+        "health-body"
+      ],
+      "priorityGrammarGroups": [
+        "tg-word-order",
+        "tg-questions",
+        "tg-negation",
+        "tg-classifiers-num",
+        "tg-prepositions"
+      ],
+      "preferredReadingTypes": [
+        "dialogue",
+        "story"
+      ],
+      "weights": {
+        "vocab": 0.4,
+        "grammar": 0.15,
+        "reading": 0.15,
+        "practice": 0.3
+      },
+      "requiresGrammarGate": true,
+      "color": "#1F7A6E"
+    },
+    {
+      "id": "work_business",
+      "label": "Công việc & Họp hành",
+      "shortLabel": "Công việc",
+      "description": "Tập trung từ vựng văn phòng, trao đổi công việc, kinh doanh, thời gian & câu chữ 把/被/liên từ.",
+      "audience": "Người đi làm, giao tiếp công sở",
+      "estimatedHours": "150–250 giờ",
+      "defaultTargetLevel": "HSK4",
+      "recommendedDailyGoal": "standard",
+      "minLevelNum": 1,
+      "maxLevelNum": 4,
+      "coreMinLevelNum": 2,
+      "coreMaxLevelNum": 4,
+      "includeBaseLevelCore": false,
+      "allowNoExampleCore": false,
+      "priorityTopics": [
+        "greeting-comm",
+        "work-career",
+        "economy-business",
+        "time-numbers",
+        "process-strategy",
+        "tech-media"
+      ],
+      "priorityGrammarGroups": [
+        "tg-special-ba-bei",
+        "tg-prepositions",
+        "tg-conjunctions",
+        "tg-adverbs",
+        "tg-comparison"
+      ],
+      "preferredReadingTypes": [
+        "dialogue",
+        "article"
+      ],
+      "weights": {
+        "vocab": 0.35,
+        "grammar": 0.2,
+        "reading": 0.25,
+        "practice": 0.2
+      },
+      "requiresGrammarGate": true,
+      "color": "#39557A"
+    },
+    {
+      "id": "exam_hsk",
+      "label": "Thi đậu chứng chỉ HSK",
+      "shortLabel": "Thi HSK",
+      "description": "Lộ trình tối ưu theo đúng cấp đích HSK 1–6 hoặc HSK 7–9 (chọn cân bằng đủ ví dụ hoặc HSK 3.0 nghiêm ngặt).",
+      "audience": "Học viên ôn thi HSK 2.0 / 3.0",
+      "estimatedHours": "60–1.400 giờ (tùy cấp)",
+      "defaultTargetLevel": "HSK3",
+      "recommendedDailyGoal": "standard",
+      "minLevelNum": 1,
+      "maxLevelNum": 7,
+      "coreMinLevelNum": 1,
+      "coreMaxLevelNum": 7,
+      "includeBaseLevelCore": true,
+      "allowNoExampleCore": false,
+      "priorityTopics": [
+        "function-words",
+        "core-verbs",
+        "core-adjectives"
+      ],
+      "priorityGrammarGroups": [],
+      "preferredReadingTypes": [
+        "dialogue",
+        "story",
+        "article"
+      ],
+      "weights": {
+        "vocab": 0.35,
+        "grammar": 0.25,
+        "reading": 0.25,
+        "practice": 0.15
+      },
+      "requiresGrammarGate": true,
+      "color": "#C93B2B"
+    },
+    {
+      "id": "reading_news",
+      "label": "Đọc hiểu Báo & Tài liệu",
+      "shortLabel": "Đọc báo",
+      "description": "Ưu tiên nhận diện mặt chữ, từ vựng xã hội/kinh tế/văn viết & liên từ; không ép luyện viết tay.",
+      "audience": "Người muốn đọc báo, sách, tài liệu",
+      "estimatedHours": "250–400 giờ",
+      "defaultTargetLevel": "HSK5",
+      "recommendedDailyGoal": "standard",
+      "minLevelNum": 1,
+      "maxLevelNum": 6,
+      "coreMinLevelNum": 2,
+      "coreMaxLevelNum": 5,
+      "includeBaseLevelCore": false,
+      "allowNoExampleCore": false,
+      "priorityTopics": [
+        "society-law",
+        "economy-business",
+        "tech-media",
+        "science-logic",
+        "process-strategy",
+        "idioms-written",
+        "function-words"
+      ],
+      "priorityGrammarGroups": [
+        "tg-advanced-written",
+        "tg-conjunctions",
+        "tg-structural",
+        "tg-prepositions",
+        "tg-adverbs"
+      ],
+      "preferredReadingTypes": [
+        "article",
+        "story"
+      ],
+      "weights": {
+        "vocab": 0.35,
+        "grammar": 0.25,
+        "reading": 0.4,
+        "practice": 0.0
+      },
+      "requiresGrammarGate": true,
+      "color": "#7C4D6E"
+    },
+    {
+      "id": "fast_speaking",
+      "label": "Nghe – Nói Cấp tốc",
+      "shortLabel": "Nghe–Nói",
+      "description": "Ưu tiên phản xạ tai nghe, thanh điệu, Shadowing, động từ cốt lõi & hội thoại đời sống (bỏ viết tay).",
+      "audience": "Người cần phản xạ giao tiếp nhanh",
+      "estimatedHours": "90–140 giờ",
+      "defaultTargetLevel": "HSK3",
+      "recommendedDailyGoal": "standard",
+      "minLevelNum": 1,
+      "maxLevelNum": 3,
+      "coreMinLevelNum": 1,
+      "coreMaxLevelNum": 3,
+      "includeBaseLevelCore": true,
+      "allowNoExampleCore": false,
+      "priorityTopics": [
+        "greeting-comm",
+        "family-people",
+        "food-drink",
+        "shopping-money",
+        "travel-transport",
+        "home-living",
+        "sport-leisure",
+        "emotion-character",
+        "core-verbs"
+      ],
+      "priorityGrammarGroups": [
+        "tg-word-order",
+        "tg-questions",
+        "tg-negation",
+        "tg-aspect",
+        "tg-verbs-separable",
+        "tg-complements"
+      ],
+      "preferredReadingTypes": [
+        "dialogue"
+      ],
+      "weights": {
+        "vocab": 0.35,
+        "grammar": 0.15,
+        "reading": 0.15,
+        "practice": 0.35
+      },
+      "requiresGrammarGate": true,
+      "color": "#B8862B"
+    },
+    {
+      "id": "weak_rescue",
+      "label": "Cứu điểm & Lấp lỗ hổng",
+      "shortLabel": "Cứu điểm",
+      "description": "Gom từ hay quên (Leech), thẻ đến hạn SRS và câu ngữ pháp từng sai để phục hồi trí nhớ nhanh.",
+      "audience": "Người học đã có dữ liệu cần dọn tồn đọng",
+      "estimatedHours": "15–20 phút / ngày",
+      "defaultTargetLevel": "HSK2",
+      "recommendedDailyGoal": "casual",
+      "minLevelNum": 1,
+      "maxLevelNum": 7,
+      "coreMinLevelNum": 1,
+      "coreMaxLevelNum": 7,
+      "includeBaseLevelCore": false,
+      "allowNoExampleCore": true,
+      "priorityTopics": [],
+      "priorityGrammarGroups": [],
+      "preferredReadingTypes": [
+        "dialogue",
+        "story",
+        "article"
+      ],
+      "weights": {
+        "vocab": 0.5,
+        "grammar": 0.25,
+        "reading": 0.0,
+        "practice": 0.25
+      },
+      "requiresGrammarGate": false,
+      "color": "#C9533B"
+    },
+    {
+      "id": "all_around_free",
+      "label": "Tự do toàn diện",
+      "shortLabel": "Tự do",
+      "description": "Không thu hẹp chủ đề — tự do khám phá toàn bộ 11.191 từ HSK 1–9, 24 chủ đề, 124 ngữ pháp và 24 bài đọc.",
+      "audience": "Mọi người học muốn học đầy đủ theo ý thích",
+      "estimatedHours": "Theo nhịp cá nhân",
+      "defaultTargetLevel": "HSK1",
+      "recommendedDailyGoal": "standard",
+      "minLevelNum": 1,
+      "maxLevelNum": 7,
+      "coreMinLevelNum": 1,
+      "coreMaxLevelNum": 7,
+      "includeBaseLevelCore": true,
+      "allowNoExampleCore": false,
+      "priorityTopics": [],
+      "priorityGrammarGroups": [],
+      "preferredReadingTypes": [
+        "dialogue",
+        "story",
+        "article"
+      ],
+      "weights": {
+        "vocab": 0.35,
+        "grammar": 0.25,
+        "reading": 0.2,
+        "practice": 0.2
+      },
+      "requiresGrammarGate": true,
+      "color": "#4E67A8"
+    }
+  ],
+  "grammarPrereqs": {
+    "tg-aspect": [
+      "tg-word-order",
+      "tg-negation"
+    ],
+    "tg-structural": [
+      "tg-word-order"
+    ],
+    "tg-complements": [
+      "tg-word-order",
+      "tg-aspect",
+      "tg-structural"
+    ],
+    "tg-special-ba-bei": [
+      "tg-word-order",
+      "tg-aspect",
+      "tg-complements"
+    ],
+    "tg-comparison": [
+      "tg-word-order",
+      "tg-negation"
+    ],
+    "tg-prepositions": [
+      "tg-word-order"
+    ],
+    "tg-adverbs": [
+      "tg-word-order",
+      "tg-negation"
+    ],
+    "tg-conjunctions": [
+      "tg-word-order",
+      "tg-questions"
+    ],
+    "tg-verbs-separable": [
+      "tg-aspect",
+      "tg-classifiers-num"
+    ],
+    "tg-advanced-written": [
+      "tg-conjunctions",
+      "tg-adverbs",
+      "tg-prepositions"
+    ]
+  }
+}

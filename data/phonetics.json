@@ -1,0 +1,3962 @@
+{
+  "version": 1,
+  "title": "Ngữ âm & Biến âm Tiếng Trung chuẩn (Pinyin & 变调)",
+  "subtitle": "21 thanh mẫu, 36+ vận mẫu, bảng ghép âm Pinyin bấm nghe, 4 thanh điệu + thanh nhẹ, 9 quy tắc biến âm và 36 câu luyện tập thực chiến cho người Việt.",
+  "standard": "Chuẩn Hán ngữ Phổ thông hiện đại (现代汉语普通话 · 汉语拼音方案)",
+  "noteForVietnamese": "Người Việt có lợi thế lớn về thanh điệu và từ Hán-Việt, nhưng dễ sai ở 4 nhóm: (1) phụ âm bật hơi vs không bật hơi (b/p, d/t, g/k, z/c, zh/ch, j/q), (2) nhóm uốn lưỡi zh/ch/sh/r vs thẳng lưỡi z/c/s vs mặt lưỡi j/q/x, (3) vận mẫu mũi -n vs -ng và nguyên âm tròn môi ü, (4) biến âm thực tế khi nói (bán tam thanh, 3+3, 一, 不, 轻声, 儿化).",
+  "meta": {
+    "initialCount": 21,
+    "zeroInitialCount": 2,
+    "finalCount": 37,
+    "toneCount": 5,
+    "sandhiRuleCount": 9,
+    "quizCount": 36,
+    "syllableCount": 402,
+    "uniqueSyllableCount": 402,
+    "tonePairCount": 20,
+    "spellingRuleCount": 7
+  },
+  "initialGroups": [
+    {
+      "id": "bilabial",
+      "name": "Âm hai môi",
+      "zhName": "双唇音",
+      "symbols": [
+        "b",
+        "p",
+        "m"
+      ],
+      "tip": "Khép hai môi lại rồi bật mở."
+    },
+    {
+      "id": "labiodental",
+      "name": "Âm môi – răng",
+      "zhName": "唇齿音",
+      "symbols": [
+        "f"
+      ],
+      "tip": "Răng cửa trên chạm nhẹ môi dưới."
+    },
+    {
+      "id": "alveolar",
+      "name": "Âm đầu lưỡi giữa",
+      "zhName": "舌尖中音",
+      "symbols": [
+        "d",
+        "t",
+        "n",
+        "l"
+      ],
+      "tip": "Đầu lưỡi chạm lợi răng cửa trên."
+    },
+    {
+      "id": "velar",
+      "name": "Âm cuống lưỡi",
+      "zhName": "舌根音",
+      "symbols": [
+        "g",
+        "k",
+        "h"
+      ],
+      "tip": "Cuống lưỡi nâng lên gần vòm mềm."
+    },
+    {
+      "id": "palatal",
+      "name": "Âm mặt lưỡi",
+      "zhName": "舌面音",
+      "symbols": [
+        "j",
+        "q",
+        "x"
+      ],
+      "tip": "Đầu lưỡi hạ xuống chạm mặt sau răng dưới, mặt lưỡi nâng sát ngạc cứng. Môi dẹt như đang mỉm cười."
+    },
+    {
+      "id": "retroflex",
+      "name": "Âm uốn lưỡi (đầu lưỡi sau)",
+      "zhName": "翘舌音 / 舌尖后音",
+      "symbols": [
+        "zh",
+        "ch",
+        "sh",
+        "r"
+      ],
+      "tip": "Uốn đầu lưỡi cong lên hướng về phần ngạc cứng phía sau lợi răng trên."
+    },
+    {
+      "id": "dental",
+      "name": "Âm đầu lưỡi trước (thẳng lưỡi)",
+      "zhName": "平舌音 / 舌尖前音",
+      "symbols": [
+        "z",
+        "c",
+        "s"
+      ],
+      "tip": "Duỗi thẳng đầu lưỡi, chạm hoặc sát mặt sau răng cửa trên/dưới."
+    }
+  ],
+  "specialOnsets": [
+    {
+      "symbol": "y",
+      "ipa": "[j / ɥ]",
+      "role": "Chữ đệm (bán nguyên âm) cho âm tiết không có thanh mẫu mở đầu bằng i hoặc ü",
+      "explanation": "y KHÔNG phải thanh mẫu trong 21 thanh mẫu chuẩn. Khi vận mẫu thuộc nhóm i hoặc ü đứng một mình thành âm tiết, người ta thêm hoặc đổi thành y để phân tách ranh giới âm tiết rõ ràng.",
+      "rules": [
+        "i, in, ing → yi, yin, ying (thêm y phía trước)",
+        "ia, ie, iao, iou, ian, iang, iong → ya, ye, yao, you, yan, yang, yong (đổi i thành y)",
+        "ü, üe, üan, ün → yu, yue, yuan, yun (thêm y và bỏ hai dấu chấm trên ü)"
+      ],
+      "examples": [
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "vi": "số một"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "vi": "có"
+        },
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "vi": "con cá"
+        }
+      ]
+    },
+    {
+      "symbol": "w",
+      "ipa": "[w]",
+      "role": "Chữ đệm (bán nguyên âm) cho âm tiết không có thanh mẫu mở đầu bằng u",
+      "explanation": "w KHÔNG phải thanh mẫu trong 21 thanh mẫu chuẩn. Nó đóng vai trò đánh dấu âm tiết bắt đầu bằng nhóm u khi đứng độc lập.",
+      "rules": [
+        "u → wu (thêm w phía trước)",
+        "ua, uo, uai, uei, uan, uen, uang, ueng → wa, wo, wai, wei, wan, wen, wang, weng (đổi u thành w)"
+      ],
+      "examples": [
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ",
+          "vi": "số năm"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "vi": "tôi"
+        },
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "vi": "hỏi"
+        }
+      ]
+    }
+  ],
+  "initials": [
+    {
+      "symbol": "b",
+      "ipa": "[p]",
+      "group": "bilabial",
+      "groupLabel": "Âm hai môi",
+      "aspirated": false,
+      "mouthGuide": "Khép chặt hai môi, nén nhẹ hơi rồi mở ra nhanh, không thổi hơi mạnh, dây thanh không rung.",
+      "vnComparison": "Gần với âm 'p' không bật hơi trong tiếng Việt (như trong 'ba' nhưng KHÔNG rung thanh đới). Tuyệt đối không đọc mềm thành 'bờ' tiếng Việt hay bật hơi mạnh như 'p'.",
+      "confusableWith": [
+        "p"
+      ],
+      "examples": [
+        {
+          "hanzi": "爸爸",
+          "pinyin": "bàba",
+          "vi": "bố"
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā",
+          "vi": "số tám"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "vi": "không"
+        }
+      ]
+    },
+    {
+      "symbol": "p",
+      "ipa": "[pʰ]",
+      "group": "bilabial",
+      "groupLabel": "Âm hai môi",
+      "aspirated": true,
+      "mouthGuide": "Khép hai môi giống 'b', nhưng khi mở môi phải bật mạnh một luồng hơi ra ngoài (thử đặt tờ giấy trước miệng sẽ thấy bay rõ).",
+      "vnComparison": "Mạnh hơn hẳn 'ph' và 'p' tiếng Việt. Người Việt hay đọc thiếu hơi nên nghe nhầm 'pà' (怕) thành 'bà' (爸).",
+      "confusableWith": [
+        "b"
+      ],
+      "examples": [
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou",
+          "vi": "bạn bè"
+        },
+        {
+          "hanzi": "怕",
+          "pinyin": "pà",
+          "vi": "sợ"
+        },
+        {
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ",
+          "vi": "quả táo"
+        }
+      ]
+    },
+    {
+      "symbol": "m",
+      "ipa": "[m]",
+      "group": "bilabial",
+      "groupLabel": "Âm hai môi",
+      "aspirated": null,
+      "mouthGuide": "Khép hai môi, hơi thoát qua mũi, dây thanh rung.",
+      "vnComparison": "Tương đương âm 'm' trong tiếng Việt, rất dễ phát âm chuẩn.",
+      "confusableWith": [],
+      "examples": [
+        {
+          "hanzi": "妈妈",
+          "pinyin": "māma",
+          "vi": "mẹ"
+        },
+        {
+          "hanzi": "猫",
+          "pinyin": "māo",
+          "vi": "con mèo"
+        },
+        {
+          "hanzi": "米饭",
+          "pinyin": "mǐfàn",
+          "vi": "cơm"
+        }
+      ]
+    },
+    {
+      "symbol": "f",
+      "ipa": "[f]",
+      "group": "labiodental",
+      "groupLabel": "Âm môi – răng",
+      "aspirated": null,
+      "mouthGuide": "Răng cửa trên chạm nhẹ vào môi dưới, thổi hơi xát nhẹ qua khe hở.",
+      "vnComparison": "Tương đương âm 'ph' trong tiếng Việt (như 'phở'), rất dễ đọc.",
+      "confusableWith": [
+        "h"
+      ],
+      "examples": [
+        {
+          "hanzi": "饭",
+          "pinyin": "fàn",
+          "vi": "cơm, bữa ăn"
+        },
+        {
+          "hanzi": "飞机",
+          "pinyin": "fēijī",
+          "vi": "máy bay"
+        },
+        {
+          "hanzi": "风",
+          "pinyin": "fēng",
+          "vi": "gió"
+        }
+      ]
+    },
+    {
+      "symbol": "d",
+      "ipa": "[t]",
+      "group": "alveolar",
+      "groupLabel": "Âm đầu lưỡi giữa",
+      "aspirated": false,
+      "mouthGuide": "Đầu lưỡi chạm chắc vào lợi răng cửa trên, bật ra nhanh, không bật hơi, không rung dây thanh.",
+      "vnComparison": "Gần với âm 't' không bật hơi trong tiếng Việt (như chữ 'tôi'), KHÔNG phải âm 'đ' (dễ đọc sai nếu nhìn mặt chữ tiếng Việt!).",
+      "confusableWith": [
+        "t"
+      ],
+      "examples": [
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "vi": "to, lớn"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "vi": "đọc"
+        },
+        {
+          "hanzi": "电话",
+          "pinyin": "diànhuà",
+          "vi": "điện thoại"
+        }
+      ]
+    },
+    {
+      "symbol": "t",
+      "ipa": "[tʰ]",
+      "group": "alveolar",
+      "groupLabel": "Âm đầu lưỡi giữa",
+      "aspirated": true,
+      "mouthGuide": "Đặt lưỡi giống 'd' nhưng khi buông ra bật mạnh luồng hơi.",
+      "vnComparison": "Gần với âm 'th' trong tiếng Việt (như 'thở') nhưng hơi gọn và mạnh hơn một chút. Người Việt hay đọc nhầm 他 (tā) với 搭 (dā).",
+      "confusableWith": [
+        "d"
+      ],
+      "examples": [
+        {
+          "hanzi": "他",
+          "pinyin": "tā",
+          "vi": "anh ấy"
+        },
+        {
+          "hanzi": "太",
+          "pinyin": "tài",
+          "vi": "quá, lắm"
+        },
+        {
+          "hanzi": "天气",
+          "pinyin": "tiānqì",
+          "vi": "thời tiết"
+        }
+      ]
+    },
+    {
+      "symbol": "n",
+      "ipa": "[n]",
+      "group": "alveolar",
+      "groupLabel": "Âm đầu lưỡi giữa",
+      "aspirated": null,
+      "mouthGuide": "Đầu lưỡi chạm lợi răng trên, hơi thoát qua mũi, dây thanh rung.",
+      "vnComparison": "Giống âm 'n' tiếng Việt. Học viên một số tỉnh miền Bắc cần chú ý KHÔNG lẫn n/l.",
+      "confusableWith": [
+        "l"
+      ],
+      "examples": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "vi": "bạn"
+        },
+        {
+          "hanzi": "牛奶",
+          "pinyin": "niúnǎi",
+          "vi": "sữa bò"
+        },
+        {
+          "hanzi": "男",
+          "pinyin": "nán",
+          "vi": "nam"
+        }
+      ]
+    },
+    {
+      "symbol": "l",
+      "ipa": "[l]",
+      "group": "alveolar",
+      "groupLabel": "Âm đầu lưỡi giữa",
+      "aspirated": null,
+      "mouthGuide": "Đầu lưỡi chạm lợi răng trên, luồng hơi thoát qua hai bên mép lưỡi.",
+      "vnComparison": "Giống âm 'l' tiếng Việt. Chú ý phân biệt rõ 女 (nǚ - phụ nữ) với 旅 (lǚ - du lịch).",
+      "confusableWith": [
+        "n"
+      ],
+      "examples": [
+        {
+          "hanzi": "老师",
+          "pinyin": "lǎoshī",
+          "vi": "giáo viên"
+        },
+        {
+          "hanzi": "来",
+          "pinyin": "lái",
+          "vi": "đến"
+        },
+        {
+          "hanzi": "路",
+          "pinyin": "lù",
+          "vi": "con đường"
+        }
+      ]
+    },
+    {
+      "symbol": "g",
+      "ipa": "[k]",
+      "group": "velar",
+      "groupLabel": "Âm cuống lưỡi",
+      "aspirated": false,
+      "mouthGuide": "Cuống lưỡi nâng lên chặn ngạc mềm rồi buông nhanh, không bật hơi.",
+      "vnComparison": "Giống âm 'c/k' trong tiếng Việt (như 'cá', 'kính'), KHÔNG phải âm 'gờ' mềm!",
+      "confusableWith": [
+        "k",
+        "h"
+      ],
+      "examples": [
+        {
+          "hanzi": "哥哥",
+          "pinyin": "gēge",
+          "vi": "anh trai"
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "vi": "cao"
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "vi": "công việc"
+        }
+      ]
+    },
+    {
+      "symbol": "k",
+      "ipa": "[kʰ]",
+      "group": "velar",
+      "groupLabel": "Âm cuống lưỡi",
+      "aspirated": true,
+      "mouthGuide": "Đặt cuống lưỡi giống 'g' nhưng bật mạnh luồng hơi từ cổ họng ra.",
+      "vnComparison": "Mạnh và bật hơi hơn âm 'kh' tiếng Việt (âm 'kh' tiếng Việt là âm xát, còn 'k' tiếng Trung có bước chặn rồi bật nổ kèm hơi!).",
+      "confusableWith": [
+        "g",
+        "h"
+      ],
+      "examples": [
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "vi": "xem, nhìn"
+        },
+        {
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "vi": "mở, lái xe"
+        },
+        {
+          "hanzi": "咖啡",
+          "pinyin": "kāfēi",
+          "vi": "cà phê"
+        }
+      ]
+    },
+    {
+      "symbol": "h",
+      "ipa": "[x]",
+      "group": "velar",
+      "groupLabel": "Âm cuống lưỡi",
+      "aspirated": null,
+      "mouthGuide": "Cuống lưỡi nâng gần ngạc mềm tạo khe hở nhỏ, đẩy hơi xát nhẹ ra ngoài.",
+      "vnComparison": "Lai giữa âm 'h' và 'kh' nhẹ trong tiếng Việt — hơi khàn nhẹ ở cuống lưỡi hơn 'h' tiếng Việt nhưng nhẹ hơn 'kh' nặng.",
+      "confusableWith": [
+        "k",
+        "f"
+      ],
+      "examples": [
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "vi": "tốt, khỏe"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "vi": "uống"
+        },
+        {
+          "hanzi": "汉字",
+          "pinyin": "Hànzì",
+          "vi": "chữ Hán"
+        }
+      ]
+    },
+    {
+      "symbol": "j",
+      "ipa": "[tɕ]",
+      "group": "palatal",
+      "groupLabel": "Âm mặt lưỡi",
+      "aspirated": false,
+      "mouthGuide": "Hạ đầu lưỡi chạm mặt sau răng dưới, nâng mặt lưỡi sát ngạc cứng, khóe miệng hơi dẹt (như cười mỉm), bật nhẹ không đẩy hơi.",
+      "vnComparison": "Không có âm giống hệt trong tiếng Việt; gần âm 'ch' nhẹ ở mặt lưỡi (hãy nói 'chi' nhưng kéo khóe miệng dẹt hơn và đẩy lưỡi về trước). KHÔNG cong lưỡi như zh!",
+      "confusableWith": [
+        "q",
+        "zh",
+        "z"
+      ],
+      "examples": [
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "vi": "nhà"
+        },
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "vi": "số chín"
+        },
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "vi": "hôm nay"
+        }
+      ]
+    },
+    {
+      "symbol": "q",
+      "ipa": "[tɕʰ]",
+      "group": "palatal",
+      "groupLabel": "Âm mặt lưỡi",
+      "aspirated": true,
+      "mouthGuide": "Vị trí lưỡi giống hệt 'j' (đầu lưỡi hạ xuống răng dưới, môi dẹt), nhưng bật mạnh luồng hơi.",
+      "vnComparison": "Tưởng tượng âm 'ch' dẹt môi + bật hơi mạnh. Người Việt hay đọc nhầm 七 (qī) thành 吃 (chī) hoặc 'k/kh'. Nhớ: q CHỈ đi với i và ü (viết u)!",
+      "confusableWith": [
+        "j",
+        "ch",
+        "c"
+      ],
+      "examples": [
+        {
+          "hanzi": "七",
+          "pinyin": "qī",
+          "vi": "số bảy"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "vi": "đi"
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng",
+          "vi": "xin mời"
+        }
+      ]
+    },
+    {
+      "symbol": "x",
+      "ipa": "[ɕ]",
+      "group": "palatal",
+      "groupLabel": "Âm mặt lưỡi",
+      "aspirated": null,
+      "mouthGuide": "Đầu lưỡi hạ chạm răng dưới, mặt lưỡi nâng gần ngạc cứng, môi dẹt, xì luồng hơi mảnh và êm.",
+      "vnComparison": "Mềm và mảnh hơn 'x/s' tiếng Việt. Tưởng tượng đọc 'xi' trong khi hơi mỉm cười, không uốn lưỡi. Phân biệt rõ 西 (xī - tây) vs 师 (shī - thầy).",
+      "confusableWith": [
+        "sh",
+        "s"
+      ],
+      "examples": [
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "vi": "cảm ơn"
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "vi": "học"
+        },
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "vi": "nhỏ"
+        }
+      ]
+    },
+    {
+      "symbol": "zh",
+      "ipa": "[ʈʂ]",
+      "group": "retroflex",
+      "groupLabel": "Âm uốn lưỡi",
+      "aspirated": false,
+      "mouthGuide": "Uốn đầu lưỡi cong lên gần phần ngạc cứng sau lợi răng trên, chạm rồi buông nhanh không bật hơi, môi hơi tròn nhẹ.",
+      "vnComparison": "Gần với âm 'tr' miền Bắc/Trung khi uốn lưỡi rõ, nhưng KHÔNG bật hơi. Người Việt hay đọc phẳng thành 'z'/'ch', khiến 知 (zhī) lẫn 资 (zī).",
+      "confusableWith": [
+        "ch",
+        "z",
+        "j"
+      ],
+      "examples": [
+        {
+          "hanzi": "中国",
+          "pinyin": "Zhōngguó",
+          "vi": "Trung Quốc"
+        },
+        {
+          "hanzi": "知道",
+          "pinyin": "zhīdào",
+          "vi": "biết"
+        },
+        {
+          "hanzi": "这",
+          "pinyin": "zhè",
+          "vi": "này"
+        }
+      ]
+    },
+    {
+      "symbol": "ch",
+      "ipa": "[ʈʂʰ]",
+      "group": "retroflex",
+      "groupLabel": "Âm uốn lưỡi",
+      "aspirated": true,
+      "mouthGuide": "Giữ vị trí uốn lưỡi giống 'zh', nhưng bật mạnh luồng hơi xát ra ngoài.",
+      "vnComparison": "Uốn lưỡi + bật hơi mạnh (khác 'ch' tiếng Việt vốn phẳng lưỡi và không bật hơi). Luyện phân biệt 吃 (chī - ăn) vs 七 (qī - bảy) vs 次 (cì - lần).",
+      "confusableWith": [
+        "zh",
+        "c",
+        "q"
+      ],
+      "examples": [
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "vi": "ăn"
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "vi": "trà"
+        },
+        {
+          "hanzi": "车",
+          "pinyin": "chē",
+          "vi": "xe"
+        }
+      ]
+    },
+    {
+      "symbol": "sh",
+      "ipa": "[ʂ]",
+      "group": "retroflex",
+      "groupLabel": "Âm uốn lưỡi",
+      "aspirated": null,
+      "mouthGuide": "Uốn đầu lưỡi lên phía sau lợi răng trên tạo khe hở nhỏ, đẩy luồng hơi dày và trầm hơn 'x'.",
+      "vnComparison": "Gần với âm 's' uốn lưỡi nặng (như trong phát âm chuẩn 'sông', 'sáng'). Đừng nhầm với 'x' (dẹt môi) hay 's' (thẳng lưỡi).",
+      "confusableWith": [
+        "s",
+        "x",
+        "r"
+      ],
+      "examples": [
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "vi": "sách"
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "vi": "nước"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "vi": "là"
+        }
+      ]
+    },
+    {
+      "symbol": "r",
+      "ipa": "[ʐ / ɻ]",
+      "group": "retroflex",
+      "groupLabel": "Âm uốn lưỡi",
+      "aspirated": null,
+      "mouthGuide": "Uốn lưỡi giống 'sh', đồng thời RUNG nhẹ dây thanh quản (không rung đầu lưỡi như tiếng Nga/Tây Ban Nha).",
+      "vnComparison": "Khác hẳn 'r' rung của tiếng Việt! Nói chữ 'gi' hoặc 'r' nhẹ kiểu miền Bắc trong khi uốn đầu lưỡi lên gần vòm miệng. Người Việt hay đọc 日 (rì) quá giống 'dị'.",
+      "confusableWith": [
+        "sh",
+        "l"
+      ],
+      "examples": [
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "vi": "người"
+        },
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "vi": "nóng"
+        },
+        {
+          "hanzi": "日",
+          "pinyin": "rì",
+          "vi": "ngày, mặt trời"
+        }
+      ]
+    },
+    {
+      "symbol": "z",
+      "ipa": "[ts]",
+      "group": "dental",
+      "groupLabel": "Âm đầu lưỡi trước",
+      "aspirated": false,
+      "mouthGuide": "Duỗi thẳng đầu lưỡi chạm mặt sau răng cửa trên rồi tách nhanh tạo tiếng xát nhẹ, không bật hơi.",
+      "vnComparison": "Gần như ghép nhanh 't' + 's' không bật hơi (không đọc thành 'd/z' tiếng Việt). Phân biệt 早 (zǎo - sớm) vs 找 (zhǎo - tìm).",
+      "confusableWith": [
+        "c",
+        "zh",
+        "j"
+      ],
+      "examples": [
+        {
+          "hanzi": "早",
+          "pinyin": "zǎo",
+          "vi": "sớm"
+        },
+        {
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "vi": "làm"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn",
+          "vi": "tạm biệt"
+        }
+      ]
+    },
+    {
+      "symbol": "c",
+      "ipa": "[tsʰ]",
+      "group": "dental",
+      "groupLabel": "Âm đầu lưỡi trước",
+      "aspirated": true,
+      "mouthGuide": "Vị trí lưỡi giống 'z' (thẳng lưỡi sát răng), nhưng bật MẠNH luồng hơi xì ra khe răng.",
+      "vnComparison": "Hoàn toàn KHÔNG giống chữ 'c/k' tiếng Việt! Đọc như 'ts' + bật hơi xì mạnh (như tiếng bánh xe xì hơi cực gọn).",
+      "confusableWith": [
+        "z",
+        "ch",
+        "q"
+      ],
+      "examples": [
+        {
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "vi": "món ăn, rau"
+        },
+        {
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "vi": "từ (mốc)"
+        },
+        {
+          "hanzi": "次",
+          "pinyin": "cì",
+          "vi": "lần"
+        }
+      ]
+    },
+    {
+      "symbol": "s",
+      "ipa": "[s]",
+      "group": "dental",
+      "groupLabel": "Âm đầu lưỡi trước",
+      "aspirated": null,
+      "mouthGuide": "Đầu lưỡi thẳng gần mặt sau răng trên/dưới, đẩy luồng hơi xát sắc và rõ qua kẽ răng.",
+      "vnComparison": "Gần với âm 'x/s' sắc nét tiếng Việt. Chú ý giữ lưỡi thẳng để phân biệt 四 (sì - số bốn) vs 十 (shí - số mười)!",
+      "confusableWith": [
+        "sh",
+        "x"
+      ],
+      "examples": [
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "vi": "số bốn"
+        },
+        {
+          "hanzi": "三",
+          "pinyin": "sān",
+          "vi": "số ba"
+        },
+        {
+          "hanzi": "岁",
+          "pinyin": "suì",
+          "vi": "tuổi"
+        }
+      ]
+    }
+  ],
+  "finals": [
+    {
+      "symbol": "a",
+      "ipa": "[a]",
+      "category": "simple",
+      "categoryLabel": "Vận mẫu đơn",
+      "mouthGuide": "Mở rộng miệng tự nhiên, lưỡi hạ thấp và ở giữa.",
+      "vnComparison": "Giống 'a' trong tiếng Việt nhưng mở khẩu hình hơi rõ và vang hơn.",
+      "spellingNotes": "",
+      "confusableWith": [],
+      "examples": [
+        {
+          "hanzi": "啊",
+          "pinyin": "ā",
+          "vi": "à, ôi"
+        },
+        {
+          "hanzi": "八",
+          "pinyin": "bā",
+          "vi": "số tám"
+        }
+      ]
+    },
+    {
+      "symbol": "o",
+      "ipa": "[o / uo]",
+      "category": "simple",
+      "categoryLabel": "Vận mẫu đơn",
+      "mouthGuide": "Môi tròn vừa, lưỡi hơi kéo về sau và nâng cao vừa.",
+      "vnComparison": "Gần âm 'ô' tiếng Việt; sau b/p/m/f thực tế nghe gần 'uô' nhẹ (bō gần 'puô', wǒ gần 'uổ').",
+      "spellingNotes": "Sau b, p, m, f chỉ viết 'o' (không viết 'uo').",
+      "confusableWith": [
+        "e",
+        "uo"
+      ],
+      "examples": [
+        {
+          "hanzi": "波",
+          "pinyin": "bō",
+          "vi": "sóng"
+        },
+        {
+          "hanzi": "我",
+          "pinyin": "wǒ",
+          "vi": "tôi"
+        }
+      ]
+    },
+    {
+      "symbol": "e",
+      "ipa": "[ɤ]",
+      "category": "simple",
+      "categoryLabel": "Vận mẫu đơn",
+      "mouthGuide": "Miệng hơi mở dẹt (KHÔNG tròn môi), lưỡi rút sâu về sau và nâng cao.",
+      "vnComparison": "Gần âm 'ơ' kết hợp hơi sâu như 'ưa/ơ' trong tiếng Việt — TUYỆT ĐỐI KHÔNG đọc thành 'ê' (chỉ đọc 'ê' khi nằm trong ie, üe, ei)!",
+      "spellingNotes": "Đứng riêng đọc [ɤ]; trong ie/üe/ei đọc gần [e]/[ɛ].",
+      "confusableWith": [
+        "o",
+        "ie"
+      ],
+      "examples": [
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "vi": "uống"
+        },
+        {
+          "hanzi": "饿",
+          "pinyin": "è",
+          "vi": "đói"
+        }
+      ]
+    },
+    {
+      "symbol": "ê",
+      "ipa": "[ɛ]",
+      "category": "special",
+      "categoryLabel": "Vận mẫu đặc biệt",
+      "mouthGuide": "Mở miệng vừa, khóe môi dẹt, đầu lưỡi chạm răng dưới.",
+      "vnComparison": "Giống âm 'ê' mở trong tiếng Việt. Hiếm khi đứng một mình (chủ yếu trong thán từ 诶/欸).",
+      "spellingNotes": "Trong âm tiết thực tế như ie, üe người ta bỏ dấu mũ ^.",
+      "confusableWith": [
+        "e"
+      ],
+      "examples": [
+        {
+          "hanzi": "欸",
+          "pinyin": "ê",
+          "vi": "ơ, này (thán từ)"
+        },
+        {
+          "hanzi": "诶",
+          "pinyin": "ếi",
+          "vi": "ủa, ơ (thán từ)"
+        }
+      ]
+    },
+    {
+      "symbol": "i",
+      "ipa": "[i / ɿ / ʅ]",
+      "category": "simple",
+      "categoryLabel": "Vận mẫu đơn",
+      "mouthGuide": "Môi dẹt ngang như mỉm cười, mặt lưỡi nâng cao sát ngạc cứng.",
+      "vnComparison": "Giống 'i' tiếng Việt trong hầu hết âm tiết. ĐẶC BIỆT: sau z/c/s đọc là [ɿ] (giữ nguyên lưỡi thẳng), sau zh/ch/sh/r đọc là [ʅ] (giữ nguyên lưỡi uốn) — KHÔNG mở thành 'i' tiếng Việt!",
+      "spellingNotes": "Đứng một mình viết 'yi'.",
+      "confusableWith": [
+        "ü"
+      ],
+      "examples": [
+        {
+          "hanzi": "一",
+          "pinyin": "yī",
+          "vi": "số một"
+        },
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "vi": "ăn (-i uốn lưỡi)"
+        },
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "vi": "số bốn (-i thẳng lưỡi)"
+        }
+      ]
+    },
+    {
+      "symbol": "u",
+      "ipa": "[u]",
+      "category": "simple",
+      "categoryLabel": "Vận mẫu đơn",
+      "mouthGuide": "Tròn môi và chu nhẹ về trước, cuống lưỡi nâng cao.",
+      "vnComparison": "Giống âm 'u' tròn môi trong tiếng Việt. Phân biệt kỹ với 'ü'!",
+      "spellingNotes": "Đứng một mình viết 'wu'. Sau j/q/x/y, chữ viết 'u' thực chất là 'ü'!",
+      "confusableWith": [
+        "ü"
+      ],
+      "examples": [
+        {
+          "hanzi": "五",
+          "pinyin": "wǔ",
+          "vi": "số năm"
+        },
+        {
+          "hanzi": "书",
+          "pinyin": "shū",
+          "vi": "sách"
+        }
+      ]
+    },
+    {
+      "symbol": "ü",
+      "ipa": "[y]",
+      "category": "simple",
+      "categoryLabel": "Vận mẫu đơn",
+      "mouthGuide": "Phát âm 'i' kéo dài, GIỮ NGUYÊN vị trí lưỡi rồi chu tròn hai môi như đang huýt sáo.",
+      "vnComparison": "Gần với âm 'uy' đọc chập thành MỘT nguyên âm tròn môi duy nhất (nhưng không lướt từ u sang i!). Người Việt hay đọc nhầm thành 'u' hoặc 'uy'.",
+      "spellingNotes": "BỎ hai dấu chấm sau j, q, x, y (ju, qu, xu, yu). GIỮ dấu chấm sau n, l (nǚ, lǜ).",
+      "confusableWith": [
+        "u",
+        "i"
+      ],
+      "examples": [
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "vi": "con cá"
+        },
+        {
+          "hanzi": "女",
+          "pinyin": "nǚ",
+          "vi": "phụ nữ"
+        },
+        {
+          "hanzi": "绿",
+          "pinyin": "lǜ",
+          "vi": "màu xanh lá"
+        }
+      ]
+    },
+    {
+      "symbol": "er",
+      "ipa": "[ɚ]",
+      "category": "special",
+      "categoryLabel": "Vận mẫu đặc biệt",
+      "mouthGuide": "Phát âm gần 'ơ' rồi uốn ngay đầu lưỡi cong ngược lên giữa khoang miệng.",
+      "vnComparison": "Gần với âm 'er' trong tiếng Anh Mỹ ('her', 'bird'). KHÔNG kết hợp với bất kỳ thanh mẫu nào khác (chỉ dùng độc lập hoặc làm hậu tố nhi hóa 儿化).",
+      "spellingNotes": "Không ghép với thanh mẫu; khi nhi hóa chỉ viết thêm 'r' cuối âm tiết gốc.",
+      "confusableWith": [
+        "e"
+      ],
+      "examples": [
+        {
+          "hanzi": "二",
+          "pinyin": "èr",
+          "vi": "số hai"
+        },
+        {
+          "hanzi": "耳朵",
+          "pinyin": "ěrduo",
+          "vi": "tai"
+        },
+        {
+          "hanzi": "儿子",
+          "pinyin": "érzi",
+          "vi": "con trai"
+        }
+      ]
+    },
+    {
+      "symbol": "ai",
+      "ipa": "[ai]",
+      "category": "compound",
+      "categoryLabel": "Vận mẫu kép",
+      "mouthGuide": "Trượt nhanh từ 'a' mở sang 'i' dẹt.",
+      "vnComparison": "Gần âm 'ai' tiếng Việt nhưng mở hơi gọn và rõ hơn.",
+      "spellingNotes": "Dấu thanh đặt trên 'a'.",
+      "confusableWith": [
+        "ei"
+      ],
+      "examples": [
+        {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "vi": "yêu"
+        },
+        {
+          "hanzi": "白",
+          "pinyin": "bái",
+          "vi": "trắng"
+        }
+      ]
+    },
+    {
+      "symbol": "ei",
+      "ipa": "[ei]",
+      "category": "compound",
+      "categoryLabel": "Vận mẫu kép",
+      "mouthGuide": "Trượt từ 'ê' khép sang 'i'.",
+      "vnComparison": "Gần âm 'ây' / 'êi' trong tiếng Việt (như 'đây' nhưng hơi dẹt hơn).",
+      "spellingNotes": "Dấu thanh đặt trên 'e'.",
+      "confusableWith": [
+        "ai",
+        "ie"
+      ],
+      "examples": [
+        {
+          "hanzi": "累",
+          "pinyin": "lèi",
+          "vi": "mệt"
+        },
+        {
+          "hanzi": "北",
+          "pinyin": "běi",
+          "vi": "phía bắc"
+        }
+      ]
+    },
+    {
+      "symbol": "ao",
+      "ipa": "[ɑu]",
+      "category": "compound",
+      "categoryLabel": "Vận mẫu kép",
+      "mouthGuide": "Trượt từ 'a' sâu sang 'o/u' tròn môi.",
+      "vnComparison": "Gần âm 'ao' tiếng Việt nhưng âm cuối hơi tròn môi hơn (gần 'aô').",
+      "spellingNotes": "Dấu thanh đặt trên 'a'.",
+      "confusableWith": [
+        "ou",
+        "uo"
+      ],
+      "examples": [
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "vi": "tốt"
+        },
+        {
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "vi": "cao"
+        }
+      ]
+    },
+    {
+      "symbol": "ou",
+      "ipa": "[ou]",
+      "category": "compound",
+      "categoryLabel": "Vận mẫu kép",
+      "mouthGuide": "Trượt từ 'ô' sang 'u' tròn môi.",
+      "vnComparison": "Gần âm 'âu' / 'ôu' trong tiếng Việt (tròn môi hơn 'âu' Việt).",
+      "spellingNotes": "Dấu thanh đặt trên 'o'.",
+      "confusableWith": [
+        "ao",
+        "uo"
+      ],
+      "examples": [
+        {
+          "hanzi": "口",
+          "pinyin": "kǒu",
+          "vi": "miệng"
+        },
+        {
+          "hanzi": "走",
+          "pinyin": "zǒu",
+          "vi": "đi bộ"
+        }
+      ]
+    },
+    {
+      "symbol": "ia",
+      "ipa": "[ia]",
+      "category": "compound",
+      "categoryLabel": "Vận mẫu kép",
+      "mouthGuide": "Lướt nhanh 'i' rồi mở sang 'a'.",
+      "vnComparison": "Đọc nối 'i-a' thành 1 âm tiết duy nhất.",
+      "spellingNotes": "Đứng một mình viết 'ya'.",
+      "confusableWith": [
+        "ie"
+      ],
+      "examples": [
+        {
+          "hanzi": "家",
+          "pinyin": "jiā",
+          "vi": "nhà"
+        },
+        {
+          "hanzi": "下",
+          "pinyin": "xià",
+          "vi": "dưới, xuống"
+        }
+      ]
+    },
+    {
+      "symbol": "ie",
+      "ipa": "[iɛ]",
+      "category": "compound",
+      "categoryLabel": "Vận mẫu kép",
+      "mouthGuide": "Lướt nhanh từ 'i' sang 'ê' mở.",
+      "vnComparison": "Giống vần 'iê' / 'ia' nhẹ — chú ý đuôi là [ɛ] (gần 'ê/e'), KHÔNG phải 'i-ơ'!",
+      "spellingNotes": "Đứng một mình viết 'ye'.",
+      "confusableWith": [
+        "ia",
+        "ei",
+        "üe"
+      ],
+      "examples": [
+        {
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "vi": "viết"
+        },
+        {
+          "hanzi": "姐姐",
+          "pinyin": "jiějie",
+          "vi": "chị gái"
+        }
+      ]
+    },
+    {
+      "symbol": "iao",
+      "ipa": "[iɑu]",
+      "category": "compound",
+      "categoryLabel": "Vận mẫu kép",
+      "mouthGuide": "Lướt 'i' → 'a' → 'o/u' liền mạch.",
+      "vnComparison": "Giống 'i-ao' đọc gộp nhanh trong 1 nhịp.",
+      "spellingNotes": "Đứng một mình viết 'yao'. Dấu thanh đặt trên 'a'.",
+      "confusableWith": [
+        "iu"
+      ],
+      "examples": [
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "vi": "nhỏ"
+        },
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "vi": "gọi, tên là"
+        }
+      ]
+    },
+    {
+      "symbol": "iu",
+      "ipa": "[iou]",
+      "category": "compound",
+      "categoryLabel": "Vận mẫu kép (viết tắt của iou)",
+      "mouthGuide": "Lướt 'i' → 'ô' nhẹ (đặc biệt rõ ở thanh 3/4) → 'u'.",
+      "vnComparison": "ĐỪNG đọc phẳng là 'iu' như tiếng Việt ('líu lo')! Âm chuẩn là 'i-ô-u' (rất rõ chữ 'ô' ở giữa, ví dụ 牛 niú nghe gần 'ni-ôu').",
+      "spellingNotes": "Viết tắt của iou khi ghép sau thanh mẫu. Đứng riêng viết 'you'. Dấu thanh đặt trên 'u' (liù, jiǔ).",
+      "confusableWith": [
+        "ui",
+        "iao"
+      ],
+      "examples": [
+        {
+          "hanzi": "六",
+          "pinyin": "liù",
+          "vi": "số sáu"
+        },
+        {
+          "hanzi": "牛",
+          "pinyin": "niú",
+          "vi": "con bò"
+        },
+        {
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "vi": "số chín"
+        }
+      ]
+    },
+    {
+      "symbol": "ua",
+      "ipa": "[ua]",
+      "category": "compound",
+      "categoryLabel": "Vận mẫu kép",
+      "mouthGuide": "Môi tròn ở 'u' rồi mở rộng sang 'a'.",
+      "vnComparison": "Giống vần 'oa/ua' gọn trong tiếng Việt.",
+      "spellingNotes": "Đứng một mình viết 'wa'.",
+      "confusableWith": [
+        "uo"
+      ],
+      "examples": [
+        {
+          "hanzi": "花",
+          "pinyin": "huā",
+          "vi": "hoa"
+        },
+        {
+          "hanzi": "说话",
+          "pinyin": "shuōhuà",
+          "vi": "nói chuyện"
+        }
+      ]
+    },
+    {
+      "symbol": "uo",
+      "ipa": "[uo]",
+      "category": "compound",
+      "categoryLabel": "Vận mẫu kép",
+      "mouthGuide": "Từ 'u' tròn môi trượt sang 'o' (ô).",
+      "vnComparison": "Gần vần 'uô' tiếng Việt — chú ý đừng nhầm thành 'ao' (người Việt dễ nghe nhầm 说 shuō với 少 shǎo).",
+      "spellingNotes": "Đứng một mình viết 'wo'. Sau b/p/m/f chỉ viết 'o'.",
+      "confusableWith": [
+        "o",
+        "ao",
+        "ou"
+      ],
+      "examples": [
+        {
+          "hanzi": "国",
+          "pinyin": "guó",
+          "vi": "quốc gia"
+        },
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "vi": "nhiều"
+        }
+      ]
+    },
+    {
+      "symbol": "uai",
+      "ipa": "[uai]",
+      "category": "compound",
+      "categoryLabel": "Vận mẫu kép",
+      "mouthGuide": "Trượt nhanh 'u' → 'a' → 'i'.",
+      "vnComparison": "Giống vần 'oai' tiếng Việt.",
+      "spellingNotes": "Đứng một mình viết 'wai'. Dấu thanh đặt trên 'a'.",
+      "confusableWith": [
+        "ui"
+      ],
+      "examples": [
+        {
+          "hanzi": "快",
+          "pinyin": "kuài",
+          "vi": "nhanh"
+        },
+        {
+          "hanzi": "外",
+          "pinyin": "wài",
+          "vi": "bên ngoài"
+        }
+      ]
+    },
+    {
+      "symbol": "ui",
+      "ipa": "[uei]",
+      "category": "compound",
+      "categoryLabel": "Vận mẫu kép (viết tắt của uei)",
+      "mouthGuide": "Trượt nhanh 'u' → 'ê' nhẹ → 'i'.",
+      "vnComparison": "KHÔNG đọc là 'ui' tiếng Việt ('túi')! Phải có âm 'ê' ở giữa (gần 'u-êi', như 水 shuǐ nghe gần 'suẩy/suêi').",
+      "spellingNotes": "Viết tắt của uei khi ghép sau thanh mẫu. Đứng riêng viết 'wei'. Dấu thanh đặt trên 'i' (duì, shuǐ).",
+      "confusableWith": [
+        "iu",
+        "uai"
+      ],
+      "examples": [
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "vi": "nước"
+        },
+        {
+          "hanzi": "对",
+          "pinyin": "duì",
+          "vi": "đúng"
+        },
+        {
+          "hanzi": "贵",
+          "pinyin": "guì",
+          "vi": "đắt"
+        }
+      ]
+    },
+    {
+      "symbol": "üe",
+      "ipa": "[yɛ]",
+      "category": "compound",
+      "categoryLabel": "Vận mẫu kép",
+      "mouthGuide": "Tròn môi phát 'ü' rồi mở nhẹ sang 'ê' [ɛ].",
+      "vnComparison": "Đọc nối nhanh 'ü' + 'ê' (gần 'uy-ê' không tách nhịp). Đừng đọc thành 'u-ê'!",
+      "spellingNotes": "Bỏ dấu chấm sau j, q, x, y (jue, que, xue, yue). Giữ dấu chấm sau n, l (nüe, lüe).",
+      "confusableWith": [
+        "ie",
+        "uo"
+      ],
+      "examples": [
+        {
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "vi": "tháng, mặt trăng"
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "vi": "học"
+        },
+        {
+          "hanzi": "略",
+          "pinyin": "lüè",
+          "vi": "lược bớt"
+        }
+      ]
+    },
+    {
+      "symbol": "an",
+      "ipa": "[an]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi trước (-n)",
+      "mouthGuide": "Mở 'a' rồi đưa ĐẦU lưỡi chạm lợi răng trên để khép âm 'n'.",
+      "vnComparison": "Gần 'an' tiếng Việt nhưng đầu lưỡi khép rõ ở trước.",
+      "spellingNotes": "",
+      "confusableWith": [
+        "ang"
+      ],
+      "examples": [
+        {
+          "hanzi": "三",
+          "pinyin": "sān",
+          "vi": "số ba"
+        },
+        {
+          "hanzi": "饭",
+          "pinyin": "fàn",
+          "vi": "cơm"
+        }
+      ]
+    },
+    {
+      "symbol": "en",
+      "ipa": "[ən]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi trước (-n)",
+      "mouthGuide": "Phát 'ơ' ngắn rồi khép đầu lưỡi vào lợi trên.",
+      "vnComparison": "Gần vần 'ân' trong tiếng Việt.",
+      "spellingNotes": "",
+      "confusableWith": [
+        "eng",
+        "in"
+      ],
+      "examples": [
+        {
+          "hanzi": "人",
+          "pinyin": "rén",
+          "vi": "người"
+        },
+        {
+          "hanzi": "门",
+          "pinyin": "mén",
+          "vi": "cửa"
+        }
+      ]
+    },
+    {
+      "symbol": "in",
+      "ipa": "[in]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi trước (-n)",
+      "mouthGuide": "Phát 'i' gọn rồi khép đầu lưỡi chạm lợi trên (KHÔNG mở cuống lưỡi).",
+      "vnComparison": "Giống 'in' tiếng Việt. Người Việt hay đọc lơ lửng dễ lẫn với 'ing'!",
+      "spellingNotes": "Đứng một mình viết 'yin'.",
+      "confusableWith": [
+        "ing",
+        "en"
+      ],
+      "examples": [
+        {
+          "hanzi": "心",
+          "pinyin": "xīn",
+          "vi": "trái tim"
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "vi": "mới"
+        }
+      ]
+    },
+    {
+      "symbol": "un",
+      "ipa": "[uən]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi trước (-n, viết tắt của uen)",
+      "mouthGuide": "Trượt 'u' → 'ơ' nhẹ → khép đầu lưỡi '-n'.",
+      "vnComparison": "Đừng đọc là 'un' tiếng Việt ('chún')! Âm chuẩn là 'u-ân' (ví dụ 春 chūn nghe gần 'chuân', 村 cūn gần 'tsuân').",
+      "spellingNotes": "Viết tắt của uen sau thanh mẫu. Đứng riêng viết 'wen'.",
+      "confusableWith": [
+        "ün",
+        "ong"
+      ],
+      "examples": [
+        {
+          "hanzi": "春",
+          "pinyin": "chūn",
+          "vi": "mùa xuân"
+        },
+        {
+          "hanzi": "轮",
+          "pinyin": "lún",
+          "vi": "bánh xe, lượt"
+        }
+      ]
+    },
+    {
+      "symbol": "ün",
+      "ipa": "[yn]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi trước (-n)",
+      "mouthGuide": "Phát nguyên âm tròn môi 'ü' rồi nâng đầu lưỡi khép '-n'.",
+      "vnComparison": "Nghe gần 'uyn' tròn môi liên tục. Rất khác với 'un' [uən]!",
+      "spellingNotes": "Sau j, q, x, y bỏ hai dấu chấm (jun, qun, xun, yun).",
+      "confusableWith": [
+        "un",
+        "in"
+      ],
+      "examples": [
+        {
+          "hanzi": "云",
+          "pinyin": "yún",
+          "vi": "mây"
+        },
+        {
+          "hanzi": "军",
+          "pinyin": "jūn",
+          "vi": "quân đội"
+        }
+      ]
+    },
+    {
+      "symbol": "ian",
+      "ipa": "[iɛn]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi trước (-n)",
+      "mouthGuide": "Lướt 'i' → 'ê/e' mở [ɛ] → khép đầu lưỡi '-n'.",
+      "vnComparison": "CỰC KỲ HAY ĐỌC SAI: 'a' trong ian KHÔNG đọc là 'a' mà đọc gần 'ê/e' ('yên/iên')! Ví dụ 天 tiān đọc gần 'thiên', KHÔNG đọc 'thi-an'.",
+      "spellingNotes": "Đứng một mình viết 'yan'.",
+      "confusableWith": [
+        "iang",
+        "in"
+      ],
+      "examples": [
+        {
+          "hanzi": "天",
+          "pinyin": "tiān",
+          "vi": "trời, ngày"
+        },
+        {
+          "hanzi": "面",
+          "pinyin": "miàn",
+          "vi": "mặt, mì"
+        }
+      ]
+    },
+    {
+      "symbol": "uan",
+      "ipa": "[uan]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi trước (-n)",
+      "mouthGuide": "Tròn môi 'u' → mở 'a' → khép đầu lưỡi '-n'.",
+      "vnComparison": "Giống vần 'oan/uan' tiếng Việt.",
+      "spellingNotes": "Đứng một mình viết 'wan'. Sau j/q/x/y là 'üan'!",
+      "confusableWith": [
+        "uang",
+        "üan"
+      ],
+      "examples": [
+        {
+          "hanzi": "晚",
+          "pinyin": "wǎn",
+          "vi": "buổi tối, muộn"
+        },
+        {
+          "hanzi": "关",
+          "pinyin": "guān",
+          "vi": "đóng"
+        }
+      ]
+    },
+    {
+      "symbol": "üan",
+      "ipa": "[yɛn]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi trước (-n)",
+      "mouthGuide": "Tròn môi 'ü' → 'ê/e' mở [ɛ] → khép '-n'.",
+      "vnComparison": "Giống 'uy-ên' trong tiếng Việt! Nhớ: chữ 'a' ở đây cũng đọc gần [ɛ] ('yên'), KHÔNG đọc 'uy-an'!",
+      "spellingNotes": "Sau j, q, x, y bỏ dấu chấm (juan, quan, xuan, yuan).",
+      "confusableWith": [
+        "uan",
+        "ian"
+      ],
+      "examples": [
+        {
+          "hanzi": "元",
+          "pinyin": "yuán",
+          "vi": "tệ (đơn vị tiền)"
+        },
+        {
+          "hanzi": "全",
+          "pinyin": "quán",
+          "vi": "toàn bộ"
+        }
+      ]
+    },
+    {
+      "symbol": "ang",
+      "ipa": "[ɑŋ]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi sau (-ng)",
+      "mouthGuide": "Mở sâu 'a', rút cuống lưỡi lên chạm ngạc mềm để âm vang sâu trong mũi sau.",
+      "vnComparison": "Rộng và sâu hơn 'ang' tiếng Việt. Người học cần tách rõ 半 (bàn) vs 帮 (bāng).",
+      "spellingNotes": "",
+      "confusableWith": [
+        "an"
+      ],
+      "examples": [
+        {
+          "hanzi": "帮",
+          "pinyin": "bāng",
+          "vi": "giúp đỡ"
+        },
+        {
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "vi": "bận"
+        }
+      ]
+    },
+    {
+      "symbol": "eng",
+      "ipa": "[əŋ]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi sau (-ng)",
+      "mouthGuide": "Phát 'ơ' hơi trầm rồi đẩy cuống lưỡi khép '-ng' (sau b/p/m/f hơi tròn môi nhẹ).",
+      "vnComparison": "Gần vần 'âng' / 'ưng' sâu trong họng. Khác xa 'en' (-n trước)!",
+      "spellingNotes": "",
+      "confusableWith": [
+        "en",
+        "ing",
+        "ong"
+      ],
+      "examples": [
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "vi": "lạnh"
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "vi": "chờ đợi"
+        }
+      ]
+    },
+    {
+      "symbol": "ing",
+      "ipa": "[iŋ]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi sau (-ng)",
+      "mouthGuide": "Phát 'i' rồi hạ cuống lưỡi khép vang '-ng' phía sau (có thể lướt rất nhẹ 'ơ' trước '-ng').",
+      "vnComparison": "Gần vần 'inh' tiếng Việt nhưng âm mũi ngân sâu ở cuống lưỡi hơn. Phân biệt 新 (xīn - mới) vs 星 (xīng - sao).",
+      "spellingNotes": "Đứng một mình viết 'ying'.",
+      "confusableWith": [
+        "in",
+        "eng"
+      ],
+      "examples": [
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "vi": "nghe"
+        },
+        {
+          "hanzi": "名",
+          "pinyin": "míng",
+          "vi": "tên"
+        }
+      ]
+    },
+    {
+      "symbol": "ong",
+      "ipa": "[uŋ]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi sau (-ng)",
+      "mouthGuide": "Tròn môi gần 'u/ô' rồi ngân sâu cuống lưỡi '-ng'.",
+      "vnComparison": "Gần 'ung' pha nhẹ 'ông' (khẩu hình tròn hơn 'ong' tiếng Việt!).",
+      "spellingNotes": "Không đứng độc lập thành âm tiết.",
+      "confusableWith": [
+        "eng",
+        "un",
+        "iong"
+      ],
+      "examples": [
+        {
+          "hanzi": "东",
+          "pinyin": "dōng",
+          "vi": "phía đông"
+        },
+        {
+          "hanzi": "红",
+          "pinyin": "hóng",
+          "vi": "màu đỏ"
+        }
+      ]
+    },
+    {
+      "symbol": "iang",
+      "ipa": "[iɑŋ]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi sau (-ng)",
+      "mouthGuide": "Lướt 'i' sang 'a' sâu rồi khép cuống lưỡi '-ng'.",
+      "vnComparison": "Giống 'i-ang' vang trong mũi.",
+      "spellingNotes": "Đứng một mình viết 'yang'.",
+      "confusableWith": [
+        "ian"
+      ],
+      "examples": [
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "vi": "nghĩ, muốn"
+        },
+        {
+          "hanzi": "亮",
+          "pinyin": "liàng",
+          "vi": "sáng"
+        }
+      ]
+    },
+    {
+      "symbol": "uang",
+      "ipa": "[uɑŋ]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi sau (-ng)",
+      "mouthGuide": "Tròn môi 'u' → mở sâu 'a' → ngân cuống lưỡi '-ng'.",
+      "vnComparison": "Giống 'oang/uang' vang sâu.",
+      "spellingNotes": "Đứng một mình viết 'wang'.",
+      "confusableWith": [
+        "uan"
+      ],
+      "examples": [
+        {
+          "hanzi": "黄",
+          "pinyin": "huáng",
+          "vi": "màu vàng"
+        },
+        {
+          "hanzi": "窗",
+          "pinyin": "chuāng",
+          "vi": "cửa sổ"
+        }
+      ]
+    },
+    {
+      "symbol": "ueng",
+      "ipa": "[uəŋ]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi sau (-ng)",
+      "mouthGuide": "Tròn môi 'u' → 'ơ' → ngân cuống lưỡi '-ng'.",
+      "vnComparison": "Gần 'u-âng' vang mũi.",
+      "spellingNotes": "KHÔNG ghép với thanh mẫu nào; chỉ đứng riêng và viết thành 'weng' (翁 wēng).",
+      "confusableWith": [
+        "ong"
+      ],
+      "examples": [
+        {
+          "hanzi": "翁",
+          "pinyin": "wēng",
+          "vi": "ông lão (họ Ông)"
+        },
+        {
+          "hanzi": "嗡嗡",
+          "pinyin": "wēngwēng",
+          "vi": "tiếng vo ve"
+        }
+      ]
+    },
+    {
+      "symbol": "iong",
+      "ipa": "[iuŋ]",
+      "category": "nasal",
+      "categoryLabel": "Vận mẫu mũi sau (-ng)",
+      "mouthGuide": "Bắt đầu gần 'i/ü' rồi tròn môi ngân sâu 'uŋ'.",
+      "vnComparison": "Gần 'yung' / 'i-ung' đọc liền một nhịp (chỉ đi với j, q, x và đứng riêng 'yong').",
+      "spellingNotes": "Đứng một mình viết 'yong'.",
+      "confusableWith": [
+        "ong"
+      ],
+      "examples": [
+        {
+          "hanzi": "用",
+          "pinyin": "yòng",
+          "vi": "dùng"
+        },
+        {
+          "hanzi": "穷",
+          "pinyin": "qióng",
+          "vi": "nghèo"
+        }
+      ]
+    }
+  ],
+  "spellingRules": [
+    {
+      "id": "y-w-padding",
+      "title": "Quy tắc chữ đệm y và w (âm tiết không thanh mẫu)",
+      "summary": "Thêm hoặc đổi i/ü thành y, và u thành w khi vận mẫu đứng độc lập tạo âm tiết.",
+      "details": [
+        "Nhóm i (chỉ 1 nguyên âm / -n / -ng): i → yi, in → yin, ing → ying.",
+        "Nhóm i (có nguyên âm khác theo sau): ia → ya, ie → ye, iao → yao, iou → you, ian → yan, iang → yang, iong → yong.",
+        "Nhóm u: u → wu; ua → wa, uo → wo, uai → wai, uei → wei, uan → wan, uen → wen, uang → wang, ueng → weng.",
+        "Nhóm ü: ü → yu, üe → yue, üan → yuan, ün → yun (bỏ hai dấu chấm trên ü)."
+      ],
+      "examples": [
+        {
+          "raw": "i + n",
+          "spelled": "yin",
+          "hanzi": "音",
+          "vi": "âm thanh"
+        },
+        {
+          "raw": "iou",
+          "spelled": "you",
+          "hanzi": "有",
+          "vi": "có"
+        },
+        {
+          "raw": "üan",
+          "spelled": "yuan",
+          "hanzi": "远",
+          "vi": "xa"
+        },
+        {
+          "raw": "ueng",
+          "spelled": "weng",
+          "hanzi": "翁",
+          "vi": "ông lão"
+        }
+      ]
+    },
+    {
+      "id": "u-dots-rule",
+      "title": "Quy tắc bỏ / giữ hai dấu chấm trên ü",
+      "summary": "Gặp j, q, x, y thì bỏ dấu chấm; gặp n, l thì BẮT BUỘC giữ dấu chấm.",
+      "details": [
+        "Vì j, q, x, y KHÔNG BAO GIỜ đi với 'u' thường nên viết ju, qu, xu, yu vẫn chắc chắn đọc là ü.",
+        "Ngược lại, n và l đi được với CẢ 'u' lẫn 'ü' (nǔ vs nǚ, lù vs lǜ) nên phải giữ nguyên hai dấu chấm trên ü để tránh hiểu nhầm."
+      ],
+      "examples": [
+        {
+          "raw": "j + ü",
+          "spelled": "ju",
+          "hanzi": "居",
+          "vi": "cư trú"
+        },
+        {
+          "raw": "q + üe",
+          "spelled": "que",
+          "hanzi": "却",
+          "vi": "nhưng mà"
+        },
+        {
+          "raw": "n + ü",
+          "spelled": "nü",
+          "hanzi": "女",
+          "vi": "phụ nữ (giữ dấu)"
+        },
+        {
+          "raw": "l + ü",
+          "spelled": "lü",
+          "hanzi": "绿",
+          "vi": "màu xanh (giữ dấu)"
+        }
+      ]
+    },
+    {
+      "id": "abbreviations",
+      "title": "Quy tắc viết tắt iou → iu, uei → ui, uen → un",
+      "summary": "Khi có thanh mẫu đứng trước, 3 vận mẫu 3 chữ cái này bỏ nguyên âm giữa trong chữ viết — NHƯNG khi đọc vẫn phải có âm đệm nhẹ!",
+      "details": [
+        "iou → iu (sau thanh mẫu): liù (l+iou), niú (n+iou), jiǔ (j+iou).",
+        "uei → ui (sau thanh mẫu): duì (d+uei), shuǐ (sh+uei), guì (g+uei).",
+        "uen → un (sau thanh mẫu): chūn (ch+uen), lún (l+uen), cūn (c+uen).",
+        "Khi đứng độc lập KHÔNG có thanh mẫu: viết đầy đủ you, wei, wen."
+      ],
+      "examples": [
+        {
+          "raw": "l + iou",
+          "spelled": "liù",
+          "hanzi": "六",
+          "vi": "số sáu"
+        },
+        {
+          "raw": "d + uei",
+          "spelled": "duì",
+          "hanzi": "对",
+          "vi": "đúng"
+        },
+        {
+          "raw": "ch + uen",
+          "spelled": "chūn",
+          "hanzi": "春",
+          "vi": "mùa xuân"
+        }
+      ]
+    },
+    {
+      "id": "tone-mark-placement",
+      "title": "Quy tắc đặt dấu thanh điệu",
+      "summary": "Thứ tự ưu tiên nguyên âm: a > o / e > i / u / ü. Ngoại lệ duy nhất: iu và ui luôn đặt ở chữ đứng SAU.",
+      "details": [
+        "Có 'a' → luôn đặt trên 'a' (hǎo, jiā, kuài, tiān).",
+        "Không có 'a', có 'o' hoặc 'e' → đặt trên 'o' hoặc 'e' (duō, lèi, xiě, gǒu).",
+        "Cặp 'iu' và 'ui' (ngang hàng i/u) → đặt trên nguyên âm đứng SAU (liù, jiǔ, duì, shuǐ).",
+        "Đặt dấu thanh trên 'i' → BỎ dấu chấm trên chữ i (nǐ, mīng, jīng)."
+      ],
+      "examples": [
+        {
+          "raw": "l + i + u (thanh 4)",
+          "spelled": "liù",
+          "hanzi": "六",
+          "vi": "đặt trên u"
+        },
+        {
+          "raw": "d + u + i (thanh 4)",
+          "spelled": "duì",
+          "hanzi": "对",
+          "vi": "đặt trên i (bỏ chấm)"
+        },
+        {
+          "raw": "h + a + o (thanh 3)",
+          "spelled": "hǎo",
+          "hanzi": "好",
+          "vi": "ưu tiên a"
+        }
+      ]
+    },
+    {
+      "id": "apostrophe-divider",
+      "title": "Quy tắc dấu cách âm (隔音符号 ')",
+      "summary": "Đặt dấu nháy đơn ' trước âm tiết bắt đầu bằng a, o, e khi ghép sau âm tiết khác để tránh đọc dính nhầm.",
+      "details": [
+        "Ví dụ kinh điển: Xī'ān (西安 - Tây An) vs xiān (先 - trước tiên).",
+        "pí'ǎo (皮袄 - áo da) vs piǎo (漂 - tẩy/trôi).",
+        "hǎi'ōu (海鸥 - hải âu), nǚ'ér (女儿 - con gái), Tiān'ānmén (天安门)."
+      ],
+      "examples": [
+        {
+          "raw": "xi + an",
+          "spelled": "Xī'ān",
+          "hanzi": "西安",
+          "vi": "thành phố Tây An"
+        },
+        {
+          "raw": "pi + ao",
+          "spelled": "pí'ǎo",
+          "hanzi": "皮袄",
+          "vi": "áo khoác da"
+        },
+        {
+          "raw": "nu + er",
+          "spelled": "nǚ'ér",
+          "hanzi": "女儿",
+          "vi": "con gái"
+        }
+      ]
+    },
+    {
+      "id": "apical-i-rule",
+      "title": "Quy tắc âm '-i' đặc biệt sau z/c/s và zh/ch/sh/r",
+      "summary": "Chữ 'i' ở 7 thanh mẫu này KHÔNG đọc là 'i' như 'yi', mà giữ nguyên vị trí lưỡi của thanh mẫu trước đó.",
+      "details": [
+        "zi, ci, si: đầu lưỡi duỗi thẳng sát răng, đọc kéo dài âm xát [ɿ].",
+        "zhi, chi, shi, ri: đầu lưỡi giữ nguyên uốn cong lên ngạc cứng [ʅ].",
+        "Phân biệt 100%: 资 (zī) ≠ 知 (zhī) ≠ 基 (jī)."
+      ],
+      "examples": [
+        {
+          "raw": "z + i",
+          "spelled": "zì",
+          "hanzi": "字",
+          "vi": "chữ viết"
+        },
+        {
+          "raw": "zh + i",
+          "spelled": "zhī",
+          "hanzi": "知",
+          "vi": "biết"
+        },
+        {
+          "raw": "j + i",
+          "spelled": "jī",
+          "hanzi": "鸡",
+          "vi": "con gà"
+        }
+      ]
+    },
+    {
+      "id": "erhua-spelling",
+      "title": "Quy tắc viết Pinyin nhi hóa (儿化)",
+      "summary": "Gắn thêm chữ 'r' ngay sau vận mẫu gốc trong Pinyin khi từ đó phát âm cuốn lưỡi.",
+      "details": [
+        "Trong chữ Hán: thêm ký tự 儿 ở cuối từ (哪儿, 一点儿, 玩儿).",
+        "Trong Pinyin: chỉ gắn 'r' vào cuối âm tiết trước đó, không tách thành 'er' rời (nǎr, yìdiǎnr, wánr)."
+      ],
+      "examples": [
+        {
+          "raw": "nǎ + er",
+          "spelled": "nǎr",
+          "hanzi": "哪儿",
+          "vi": "ở đâu"
+        },
+        {
+          "raw": "yìdiǎn + er",
+          "spelled": "yìdiǎnr",
+          "hanzi": "一点儿",
+          "vi": "một chút"
+        },
+        {
+          "raw": "wán + er",
+          "spelled": "wánr",
+          "hanzi": "玩儿",
+          "vi": "chơi"
+        }
+      ]
+    }
+  ],
+  "tones": {
+    "items": [
+      {
+        "id": 1,
+        "code": "T1",
+        "name": "Thanh 1 (Âm bình / 阴平)",
+        "contour": "55",
+        "mark": "ā",
+        "pathPoints": [
+          5,
+          5
+        ],
+        "description": "Cao và phẳng đều từ đầu đến cuối (cao độ 5 → 5).",
+        "vnTip": "Cao hơn và phẳng hơn thanh ngang tiếng Việt — giữ đều giọng ở mức cao, không để bị tụt dần xuống cuối âm!",
+        "examples": [
+          {
+            "hanzi": "妈",
+            "pinyin": "mā",
+            "vi": "mẹ"
+          },
+          {
+            "hanzi": "书",
+            "pinyin": "shū",
+            "vi": "sách"
+          },
+          {
+            "hanzi": "天",
+            "pinyin": "tiān",
+            "vi": "trời"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "code": "T2",
+        "name": "Thanh 2 (Dương bình / 阳平)",
+        "contour": "35",
+        "mark": "á",
+        "pathPoints": [
+          3,
+          5
+        ],
+        "description": "Đi lên mượt và nhanh từ tầm trung lên cao (3 → 5).",
+        "vnTip": "Khá giống thanh sắc tiếng Việt nhưng đi dứt khoát từ giữa lên cao (như hỏi ngược \"Hả?\" / \"Gì?\").",
+        "examples": [
+          {
+            "hanzi": "麻",
+            "pinyin": "má",
+            "vi": "cây gai / tê"
+          },
+          {
+            "hanzi": "茶",
+            "pinyin": "chá",
+            "vi": "trà"
+          },
+          {
+            "hanzi": "人",
+            "pinyin": "rén",
+            "vi": "người"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "code": "T3",
+        "name": "Thanh 3 (Thượng thanh / 上声)",
+        "contour": "214",
+        "mark": "ǎ",
+        "pathPoints": [
+          2,
+          1,
+          4
+        ],
+        "description": "Hạ thấp xuống đáy rồi uốn nhẹ lên (2 → 1 → 4) khi đọc riêng hoặc cuối câu; trong câu thường đọc Bán tam thanh (2 → 1).",
+        "vnTip": "Dễ sai nhất của người Việt! KHÔNG đọc cao vút thành thanh hỏi tiếng Việt — thực tế nghe trầm, hơi khàn ở đáy (gần thanh nặng/hỏi trầm). Khi đứng trước thanh 1/2/4/nhẹ chỉ đọc phần đi xuống thấp (21) rồi chuyển ngay!",
+        "examples": [
+          {
+            "hanzi": "马",
+            "pinyin": "mǎ",
+            "vi": "con ngựa"
+          },
+          {
+            "hanzi": "好",
+            "pinyin": "hǎo",
+            "vi": "tốt"
+          },
+          {
+            "hanzi": "你",
+            "pinyin": "nǐ",
+            "vi": "bạn"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "code": "T4",
+        "name": "Thanh 4 (Khứ thanh / 去声)",
+        "contour": "51",
+        "mark": "à",
+        "pathPoints": [
+          5,
+          1
+        ],
+        "description": "Bắt đầu cao nhất rồi rơi mạnh, dứt khoát xuống đáy (5 → 1).",
+        "vnTip": "Người Việt hay đọc nhẹ thành thanh huyền hoặc lẫn với Thanh 1! Hãy đọc thật cao rồi chặt mạnh xuống nhanh (giống quát gọn \"Đi!\", \"Không!\").",
+        "examples": [
+          {
+            "hanzi": "骂",
+            "pinyin": "mà",
+            "vi": "mắng"
+          },
+          {
+            "hanzi": "去",
+            "pinyin": "qù",
+            "vi": "đi"
+          },
+          {
+            "hanzi": "大",
+            "pinyin": "dà",
+            "vi": "to, lớn"
+          }
+        ]
+      },
+      {
+        "id": 0,
+        "code": "T0",
+        "name": "Thanh nhẹ (轻声)",
+        "contour": "neutral",
+        "mark": "a",
+        "pathPoints": [
+          3
+        ],
+        "description": "Ngắn, nhẹ, không có dấu thanh điệu; cao độ tự đổi theo thanh của âm tiết đứng trước.",
+        "vnTip": "Cao độ thực tế: sau Thanh 1 → thấp (2), sau Thanh 2 → trung (3), sau Thanh 3 → cao hơn một chút (4), sau Thanh 4 → thấp nhất (1). Rất hay xuất hiện ở trợ từ (的/了/吗) và từ thân tộc lặp (妈妈/爸爸).",
+        "examples": [
+          {
+            "hanzi": "吗",
+            "pinyin": "ma",
+            "vi": "phải không?"
+          },
+          {
+            "hanzi": "爸爸",
+            "pinyin": "bàba",
+            "vi": "bố"
+          },
+          {
+            "hanzi": "桌子",
+            "pinyin": "zhuōzi",
+            "vi": "cái bàn"
+          }
+        ]
+      }
+    ],
+    "minimalSet": [
+      {
+        "hanzi": "妈",
+        "pinyin": "mā",
+        "tone": 1,
+        "vi": "mẹ"
+      },
+      {
+        "hanzi": "麻",
+        "pinyin": "má",
+        "tone": 2,
+        "vi": "cây gai / tê"
+      },
+      {
+        "hanzi": "马",
+        "pinyin": "mǎ",
+        "tone": 3,
+        "vi": "con ngựa"
+      },
+      {
+        "hanzi": "骂",
+        "pinyin": "mà",
+        "tone": 4,
+        "vi": "mắng"
+      },
+      {
+        "hanzi": "吗",
+        "pinyin": "ma",
+        "tone": 0,
+        "vi": "không? (trợ từ hỏi)"
+      }
+    ],
+    "tonePairs": [
+      {
+        "pair": "1+1",
+        "hanzi": "咖啡",
+        "writtenPinyin": "kāfēi",
+        "spokenPinyin": "kāfēi",
+        "vi": "cà phê",
+        "tip": "Giữ cả hai đều cao ngang 55-55."
+      },
+      {
+        "pair": "1+2",
+        "hanzi": "中国",
+        "writtenPinyin": "Zhōngguó",
+        "spokenPinyin": "Zhōngguó",
+        "vi": "Trung Quốc",
+        "tip": "Cao đều rồi vút lên 35."
+      },
+      {
+        "pair": "1+3",
+        "hanzi": "听写",
+        "writtenPinyin": "tīngxiě",
+        "spokenPinyin": "tīngxiě",
+        "vi": "chép chính tả",
+        "tip": "Cao đều rồi hạ trầm đáy."
+      },
+      {
+        "pair": "1+4",
+        "hanzi": "书店",
+        "writtenPinyin": "shūdiàn",
+        "spokenPinyin": "shūdiàn",
+        "vi": "hiệu sách",
+        "tip": "Cặp hay nhầm: âm 1 phẳng, âm 2 rơi dứt khoát!"
+      },
+      {
+        "pair": "2+1",
+        "hanzi": "明天",
+        "writtenPinyin": "míngtiān",
+        "spokenPinyin": "míngtiān",
+        "vi": "ngày mai",
+        "tip": "Đi lên cao rồi giữ phẳng ngay ở đỉnh."
+      },
+      {
+        "pair": "2+2",
+        "hanzi": "学习",
+        "writtenPinyin": "xuéxí",
+        "spokenPinyin": "xuéxí",
+        "vi": "học tập",
+        "tip": "Hai nhịp lên giống nhau 35-35."
+      },
+      {
+        "pair": "2+3",
+        "hanzi": "牛奶",
+        "writtenPinyin": "niúnǎi",
+        "spokenPinyin": "niúnǎi",
+        "vi": "sữa bò",
+        "tip": "Lên cao rồi thả sâu xuống đáy."
+      },
+      {
+        "pair": "2+4",
+        "hanzi": "学校",
+        "writtenPinyin": "xuéxiào",
+        "spokenPinyin": "xuéxiào",
+        "vi": "trường học",
+        "tip": "Đi lên đến đỉnh rồi rơi mạnh xuống."
+      },
+      {
+        "pair": "3+1",
+        "hanzi": "北京",
+        "writtenPinyin": "Běijīng",
+        "spokenPinyin": "Běi(21) jīng",
+        "vi": "Bắc Kinh",
+        "tip": "Bán tam thanh: Běi chỉ hạ thấp 21 rồi vọt lên cao jīng."
+      },
+      {
+        "pair": "3+2",
+        "hanzi": "美国",
+        "writtenPinyin": "Měiguó",
+        "spokenPinyin": "Měi(21) guó",
+        "vi": "nước Mỹ",
+        "tip": "Bán tam thanh 21 rồi lên dứt khoát guó."
+      },
+      {
+        "pair": "3+3",
+        "hanzi": "你好",
+        "writtenPinyin": "nǐ hǎo",
+        "spokenPinyin": "ní hǎo",
+        "vi": "xin chào",
+        "tip": "BIẾN ÂM: thanh 3 đầu đổi thành thanh 2!"
+      },
+      {
+        "pair": "3+4",
+        "hanzi": "米饭",
+        "writtenPinyin": "mǐfàn",
+        "spokenPinyin": "mǐ(21) fàn",
+        "vi": "cơm",
+        "tip": "Bán tam thanh 21 rồi nhảy lên cao rơi mạnh fàn."
+      },
+      {
+        "pair": "4+1",
+        "hanzi": "大家",
+        "writtenPinyin": "dàjiā",
+        "spokenPinyin": "dàjiā",
+        "vi": "mọi người",
+        "tip": "Rơi xuống xong bật ngay lại mức cao 55."
+      },
+      {
+        "pair": "4+2",
+        "hanzi": "问题",
+        "writtenPinyin": "wèntí",
+        "spokenPinyin": "wèntí",
+        "vi": "vấn đề, câu hỏi",
+        "tip": "Rơi mạnh xuống đáy rồi bật lên."
+      },
+      {
+        "pair": "4+3",
+        "hanzi": "汉语",
+        "writtenPinyin": "Hànyǔ",
+        "spokenPinyin": "Hànyǔ",
+        "vi": "tiếng Hán",
+        "tip": "Rơi mạnh rồi chạm đáy trầm."
+      },
+      {
+        "pair": "4+4",
+        "hanzi": "再见",
+        "writtenPinyin": "zàijiàn",
+        "spokenPinyin": "zàijiàn",
+        "vi": "tạm biệt",
+        "tip": "Hai nhịp rơi 51–51 rõ ràng và dứt khoát (chú ý 谢谢 xièxie thực tế là 4+0!)."
+      },
+      {
+        "pair": "1+0",
+        "hanzi": "桌子",
+        "writtenPinyin": "zhuōzi",
+        "spokenPinyin": "zhuō·zi (cao độ 2)",
+        "vi": "cái bàn",
+        "tip": "Sau T1, thanh nhẹ rơi xuống khá thấp."
+      },
+      {
+        "pair": "2+0",
+        "hanzi": "朋友",
+        "writtenPinyin": "péngyou",
+        "spokenPinyin": "péng·you (cao độ 3)",
+        "vi": "bạn bè",
+        "tip": "Sau T2, thanh nhẹ nằm tầm trung."
+      },
+      {
+        "pair": "3+0",
+        "hanzi": "喜欢",
+        "writtenPinyin": "xǐhuan",
+        "spokenPinyin": "xǐ(21)·huan (cao độ 4)",
+        "vi": "thích",
+        "tip": "Sau T3 (bán tam thanh 21), thanh nhẹ nảy lên cao hơn một chút."
+      },
+      {
+        "pair": "4+0",
+        "hanzi": "爸爸",
+        "writtenPinyin": "bàba",
+        "spokenPinyin": "bà·ba (cao độ 1)",
+        "vi": "bố",
+        "tip": "Sau T4, thanh nhẹ rất thấp và ngắn gọn."
+      }
+    ]
+  },
+  "sandhiRules": [
+    {
+      "id": "third-tone-double",
+      "title": "Biến âm hai Thanh 3 liền nhau",
+      "badge": "Bắt buộc",
+      "formula": "3 + 3 → 2 + 3",
+      "summary": "Khi hai âm tiết Thanh 3 đi liền nhau, âm tiết đầu BẮT BUỘC đọc thành Thanh 2 (chỉ đổi khi NÓI, viết Pinyin vẫn giữ dấu Thanh 3!).",
+      "rules": [
+        "Áp dụng tự động cho cả từ ghép lẫn cụm từ liền hơi: 你好 → ní hǎo, 可以 → kéyǐ.",
+        "Chính tả chuẩn HSK và từ điển vẫn viết nǐ hǎo, không viết ní hǎo."
+      ],
+      "vnPitfall": "Người Việt hay đọc 'nỉ hảo' hoặc biến CẢ HAI thành thanh sắc/hỏi. Hãy nhớ: chữ đầu đọc mượt lên như Thanh 2, chữ sau hạ trầm đáy Thanh 3!",
+      "examples": [
+        {
+          "hanzi": "你好",
+          "writtenPinyin": "nǐ hǎo",
+          "spokenPinyin": "ní hǎo",
+          "vi": "xin chào",
+          "note": "Kinh điển nhất"
+        },
+        {
+          "hanzi": "可以",
+          "writtenPinyin": "kěyǐ",
+          "spokenPinyin": "kéyǐ",
+          "vi": "có thể",
+          "note": "Từ đơn ghép"
+        },
+        {
+          "hanzi": "水果",
+          "writtenPinyin": "shuǐguǒ",
+          "spokenPinyin": "shuíguǒ",
+          "vi": "trái cây",
+          "note": ""
+        },
+        {
+          "hanzi": "很好",
+          "writtenPinyin": "hěn hǎo",
+          "spokenPinyin": "hén hǎo",
+          "vi": "rất tốt",
+          "note": ""
+        },
+        {
+          "hanzi": "老虎",
+          "writtenPinyin": "lǎohǔ",
+          "spokenPinyin": "láohǔ",
+          "vi": "con hổ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "third-tone-triple",
+      "title": "Biến âm ba Thanh 3 liền nhau",
+      "badge": "Rất hay gặp",
+      "formula": "3 + 3 + 3 → (2 + 2 + 3) hoặc (21 + 2 + 3)",
+      "summary": "Tùy cách NGẮT NHÓM NGHĨA (2+1 hay 1+2) mà biến âm khác nhau.",
+      "rules": [
+        "Cấu trúc [2 + 1] (ví dụ 展览馆 = 展览 + 馆): 2 chữ đầu gắn chặt nghĩa nên thường đọc 2 + 2 + 3 (zhánlán guǎn).",
+        "Cấu trúc [1 + 2] (ví dụ 我很好 = 我 + 很好, 纸老虎 = 纸 + 老虎, 想买表 = 想 + 买表): đọc chậm ngắt nhịp giữ chữ đầu bán tam thanh (21 + 2 + 3, ví dụ wǒ(21) hén hǎo); đọc liền hơi nhanh có thể lên cả 2 + 2 + 3 (wó hén hǎo)."
+      ],
+      "vnPitfall": "Đừng máy móc đổi hết cả ba thành Thanh 2. Cứ tách đúng cụm từ có nghĩa trước rồi mới áp quy tắc 3+3.",
+      "examples": [
+        {
+          "hanzi": "我很好",
+          "writtenPinyin": "wǒ hěn hǎo",
+          "spokenPinyin": "wǒ(21) hén hǎo",
+          "vi": "tôi rất khỏe",
+          "note": "Nhóm 1+2 (phổ biến nhất)"
+        },
+        {
+          "hanzi": "展览馆",
+          "writtenPinyin": "zhǎnlǎnguǎn",
+          "spokenPinyin": "zhánlán guǎn",
+          "vi": "nhà triển lãm",
+          "note": "Nhóm 2+1"
+        },
+        {
+          "hanzi": "纸老虎",
+          "writtenPinyin": "zhǐlǎohǔ",
+          "spokenPinyin": "zhǐ(21) láohǔ",
+          "vi": "hổ giấy",
+          "note": "Nhóm 1+2"
+        },
+        {
+          "hanzi": "想买表",
+          "writtenPinyin": "xiǎng mǎi biǎo",
+          "spokenPinyin": "xiǎng(21) mái biǎo",
+          "vi": "muốn mua đồng hồ",
+          "note": "Nhóm 1+2"
+        }
+      ]
+    },
+    {
+      "id": "half-third-tone",
+      "title": "Bán tam thanh (半三声)",
+      "badge": "Bí quyết nói tự nhiên",
+      "formula": "3 + (1 / 2 / 4 / nhẹ) → 21 + (1 / 2 / 4 / nhẹ)",
+      "summary": "Thực tế hơn 80% thời gian khi nói câu, Thanh 3 KHÔNG có phần đi lên '4'! Nó chỉ hạ xuống đáy (2 → 1) rồi chuyển ngay sang chữ sau.",
+      "rules": [
+        "Trước Thanh 1, Thanh 2, Thanh 4 và Thanh nhẹ: chỉ đọc nửa đầu đi xuống thấp (21).",
+        "Chỉ đọc đầy đủ 214 khi đứng một mình, cuối câu, hoặc nhấn mạnh đặc biệt."
+      ],
+      "vnPitfall": "Hầu hết người mới cố đọc 214 ở mọi nơi khiến câu tiếng Trung nghe chậm, giật cục và rất mệt! Áp dụng bán tam thanh sẽ giúp bạn nghe giống người bản xứ tức thì.",
+      "examples": [
+        {
+          "hanzi": "北京",
+          "writtenPinyin": "Běijīng",
+          "spokenPinyin": "Běi(21) jīng",
+          "vi": "Bắc Kinh",
+          "note": "3 + 1"
+        },
+        {
+          "hanzi": "老师",
+          "writtenPinyin": "lǎoshī",
+          "spokenPinyin": "lǎo(21) shī",
+          "vi": "giáo viên",
+          "note": "3 + 1"
+        },
+        {
+          "hanzi": "美国",
+          "writtenPinyin": "Měiguó",
+          "spokenPinyin": "Měi(21) guó",
+          "vi": "nước Mỹ",
+          "note": "3 + 2"
+        },
+        {
+          "hanzi": "晚上",
+          "writtenPinyin": "wǎnshang",
+          "spokenPinyin": "wǎn(21) shang",
+          "vi": "buổi tối",
+          "note": "3 + nhẹ"
+        },
+        {
+          "hanzi": "米饭",
+          "writtenPinyin": "mǐfàn",
+          "spokenPinyin": "mǐ(21) fàn",
+          "vi": "cơm",
+          "note": "3 + 4"
+        }
+      ]
+    },
+    {
+      "id": "yi-sandhi",
+      "title": "Biến âm của 一 (yī)",
+      "badge": "Bắt buộc",
+      "formula": "一 → yī | yí (+T4) | yì (+T1/2/3) | yi (kẹp động từ)",
+      "summary": "Chữ 一 có 4 cách đọc tùy theo vị trí và thanh điệu chữ đứng ngay sau nó.",
+      "rules": [
+        "Đọc yī (Thanh 1): đứng một mình, số đếm (一二三), số thứ tự/ngày/tầng/số điện thoại (第一, 一月, 一楼).",
+        "Đọc yí (Thanh 2): đứng trước âm tiết Thanh 4 (一样 → yíyàng, 一定 → yídìng, 一块 → yíkuài).",
+        "Đọc yì (Thanh 4): đứng trước âm tiết Thanh 1, 2 hoặc 3 (一天 → yìtiān, 一年 → yìnián, 一起 → yìqǐ).",
+        "Đọc yi (Thanh nhẹ): kẹp giữa động từ lặp (看一看 → kànyikàn, 想一想 → xiǎngyixiǎng)."
+      ],
+      "vnPitfall": "Lưu ý: ở '一年 (yìnián)' và '一起 (yìqǐ)' đều đọc Thanh 4 yì — rất nhiều người nhầm sang yí! Nhớ mẹo: CHỈ trước T4 mới thành yí (ngược chiều để dễ đọc).",
+      "examples": [
+        {
+          "hanzi": "第一",
+          "writtenPinyin": "dì-yī",
+          "spokenPinyin": "dì-yī",
+          "vi": "thứ nhất",
+          "note": "Số thứ tự → giữ yī"
+        },
+        {
+          "hanzi": "一样",
+          "writtenPinyin": "yīyàng",
+          "spokenPinyin": "yíyàng",
+          "vi": "giống nhau",
+          "note": "Trước T4 → yí"
+        },
+        {
+          "hanzi": "一个",
+          "writtenPinyin": "yīgè",
+          "spokenPinyin": "yígè",
+          "vi": "một cái",
+          "note": "Trước T4 → yí"
+        },
+        {
+          "hanzi": "一定",
+          "writtenPinyin": "yīdìng",
+          "spokenPinyin": "yídìng",
+          "vi": "nhất định",
+          "note": "Trước T4 → yí"
+        },
+        {
+          "hanzi": "一天",
+          "writtenPinyin": "yītiān",
+          "spokenPinyin": "yìtiān",
+          "vi": "một ngày",
+          "note": "Trước T1 → yì"
+        },
+        {
+          "hanzi": "一年",
+          "writtenPinyin": "yīnián",
+          "spokenPinyin": "yìnián",
+          "vi": "một năm",
+          "note": "Trước T2 → yì"
+        },
+        {
+          "hanzi": "一起",
+          "writtenPinyin": "yīqǐ",
+          "spokenPinyin": "yìqǐ",
+          "vi": "cùng nhau",
+          "note": "Trước T3 → yì"
+        },
+        {
+          "hanzi": "看一看",
+          "writtenPinyin": "kàn yī kàn",
+          "spokenPinyin": "kànyikàn",
+          "vi": "xem thử chút",
+          "note": "Kẹp động từ lặp → nhẹ yi"
+        }
+      ]
+    },
+    {
+      "id": "bu-sandhi",
+      "title": "Biến âm của 不 (bù)",
+      "badge": "Bắt buộc",
+      "formula": "不 → bù (mặc định / +T1,2,3) | bú (+T4) | bu (kẹp V-不-V)",
+      "summary": "Chữ 不 giữ nguyên bù trước Thanh 1, 2, 3 và đứng cuối câu; đổi thành bú khi đứng trước Thanh 4.",
+      "rules": [
+        "Đọc bù (Thanh 4): đứng riêng, cuối câu, hoặc trước Thanh 1/2/3 (不高, 不来, 不好).",
+        "Đọc bú (Thanh 2): đứng trước âm tiết Thanh 4 (不是 → búshì, 不要 → búyào, 不错 → búcuò, 不对 → búduì).",
+        "Đọc bu (Thanh nhẹ): kẹp giữa câu hỏi chính phản A不A hoặc bổ ngữ khả năng (去不去 → qùbuqù, 看不明白 → kànbumíngbai)."
+      ],
+      "vnPitfall": "Khác với 一, chữ 不 KHÔNG đổi trước T1/T2/T3! Hãy nhớ quy luật cực dễ: 'Không (bù) gặp bốn (T4) thì lên hai (bú)'.",
+      "examples": [
+        {
+          "hanzi": "不好",
+          "writtenPinyin": "bù hǎo",
+          "spokenPinyin": "bù hǎo",
+          "vi": "không tốt",
+          "note": "Trước T3 → giữ bù"
+        },
+        {
+          "hanzi": "不是",
+          "writtenPinyin": "bù shì",
+          "spokenPinyin": "bú shì",
+          "vi": "không phải",
+          "note": "Trước T4 → bú"
+        },
+        {
+          "hanzi": "不去",
+          "writtenPinyin": "bù qù",
+          "spokenPinyin": "bú qù",
+          "vi": "không đi",
+          "note": "Trước T4 → bú"
+        },
+        {
+          "hanzi": "不要",
+          "writtenPinyin": "bù yào",
+          "spokenPinyin": "bú yào",
+          "vi": "đừng / không muốn",
+          "note": "Trước T4 → bú"
+        },
+        {
+          "hanzi": "去不去",
+          "writtenPinyin": "qù bù qù",
+          "spokenPinyin": "qùbuqù",
+          "vi": "có đi không?",
+          "note": "Câu hỏi chính phản → nhẹ bu"
+        }
+      ]
+    },
+    {
+      "id": "qi-ba-note",
+      "title": "Ghi chú biến âm 七 (qī) và 八 (bā)",
+      "badge": "Phân biệt chuẩn hiện đại",
+      "formula": "Hiện đại: giữ qī / bā | Cổ điển/phương ngữ: qí / bá trước T4",
+      "summary": "Trong chuẩn Phổ thông và đề thi HSK hiện đại, 七 và 八 KHÔNG biến âm thành Thanh 2 nữa — luôn đọc chuẩn qī và bā.",
+      "rules": [
+        "Tài liệu cổ (thập niên trước) hay vùng Đài Loan/một số người lớn tuổi đôi khi đọc qí/bá trước Thanh 4 (七个 → qígè, 八岁 → básuì).",
+        "Chuẩn Putonghua hiện nay (giáo trình HSK, CCTV, từ điển Hiện Đại Hán Ngữ) chỉ giữ qī và bā cố định trong mọi ngữ cảnh."
+      ],
+      "vnPitfall": "Khi nghe audio phim/đài cũ thấy 'básuì' thì hiểu đó là biến thể cũ — còn khi bạn tự nói và thi HSK cứ đọc thẳng qīgè, bāsuì.",
+      "examples": [
+        {
+          "hanzi": "七个",
+          "writtenPinyin": "qī gè",
+          "spokenPinyin": "qī gè (cũ: qí gè)",
+          "vi": "bảy cái",
+          "note": "Chuẩn HSK giữ qī"
+        },
+        {
+          "hanzi": "八岁",
+          "writtenPinyin": "bā suì",
+          "spokenPinyin": "bā suì (cũ: bá suì)",
+          "vi": "tám tuổi",
+          "note": "Chuẩn HSK giữ bā"
+        }
+      ]
+    },
+    {
+      "id": "neutral-tone",
+      "title": "Thanh nhẹ (轻声) & cặp từ đổi nghĩa",
+      "badge": "Dễ mất điểm nghe",
+      "formula": "Sau T1 → thấp(2) | Sau T2 → trung(3) | Sau T3 → cao nhẹ(4) | Sau T4 → rất thấp(1)",
+      "summary": "Thanh nhẹ không chỉ là đọc nhỏ lại mà có cao độ phụ thuộc trực tiếp vào thanh đứng trước — thậm chí quyết định nghĩa của từ!",
+      "rules": [
+        "Nhóm bắt buộc đọc nhẹ: trợ từ ngữ khí/kết cấu (吗, 呢, 吧, 的, 了, 着, 过), hậu tố 子/头/们 (桌子, 我们), từ thân tộc lặp (爸爸, 妈妈, 哥哥, 姐姐).",
+        "Cặp phân biệt nghĩa cực quan trọng: đọc thanh gốc vs đọc thanh nhẹ là hai nghĩa hoàn toàn khác nhau!"
+      ],
+      "vnPitfall": "Đọc quá mạnh mọi chữ (ví dụ 'mā-mā', 'dōng-xī' cho 'đồ vật') sẽ khiến câu rất cứng và gây hiểu nhầm nghĩa.",
+      "examples": [
+        {
+          "hanzi": "东西 (đồ vật)",
+          "writtenPinyin": "dōngxi",
+          "spokenPinyin": "dōng·xi",
+          "vi": "đồ đạc",
+          "note": "Khác với 东西 dōngxī (Đông và Tây)!"
+        },
+        {
+          "hanzi": "大意 (cẩu thả)",
+          "writtenPinyin": "dàyi",
+          "spokenPinyin": "dà·yi",
+          "vi": "bất cẩn, sơ suất",
+          "note": "Khác với 大意 dàyì (ý chính)!"
+        },
+        {
+          "hanzi": "地道 (chuẩn vị)",
+          "writtenPinyin": "dìdao",
+          "spokenPinyin": "dì·dao",
+          "vi": "đúng điệu, bản xứ",
+          "note": "Khác với 地道 dìdào (đường hầm)!"
+        },
+        {
+          "hanzi": "买卖 (buôn bán)",
+          "writtenPinyin": "mǎimai",
+          "spokenPinyin": "mǎi(21)·mai",
+          "vi": "việc làm ăn, buôn bán",
+          "note": "Khác với 买卖 mǎimài (mua và bán)!"
+        }
+      ]
+    },
+    {
+      "id": "a-sandhi",
+      "title": "Biến âm thán từ 啊 (a)",
+      "badge": "Giao tiếp tự nhiên",
+      "formula": "Âm cuối chữ trước + 啊 → ya / wa / na / nga / za / ra",
+      "summary": "Khi thán từ 啊 đứng cuối câu, nó biến âm hòa vào âm cuối của chữ đứng ngay trước cho trơn miệng.",
+      "rules": [
+        "Sau a, o, e, ê, i, ü → đọc ya (呀): 他啊 → tā ya, 你啊 → nǐ ya, 写啊 → xiě ya.",
+        "Sau u, ao, ou → đọc wa (哇): 好啊 → hǎo wa, 走啊 → zǒu wa (lưu ý 好 kết thúc bằng âm u/o!).",
+        "Sau -n → đọc na (哪): 天啊 → tiān na, 快看啊 → kuài kàn na.",
+        "Sau -ng → đọc nga: 唱啊 → chàng nga, 忙啊 → máng nga.",
+        "Sau zi/ci/si (âm -i thẳng lưỡi) → đọc za: 字啊 → zì za.",
+        "Sau zhi/chi/shi/r/er → đọc ra: 吃啊 → chī ra, 是啊 → shì ra."
+      ],
+      "vnPitfall": "Không cần gồng nhớ thuộc lòng từng chữ — chỉ cần hiểu để khi nghe phim/người Trung nói 'hǎo wa!' hay 'shì ra!' không tưởng họ nói sai từ.",
+      "examples": [
+        {
+          "hanzi": "好啊！",
+          "writtenPinyin": "hǎo a",
+          "spokenPinyin": "hǎo wa",
+          "vi": "Được đấy!",
+          "note": "Sau ao (đuôi u) → wa"
+        },
+        {
+          "hanzi": "天啊！",
+          "writtenPinyin": "tiān a",
+          "spokenPinyin": "tiān na",
+          "vi": "Trời ơi!",
+          "note": "Sau -n → na"
+        },
+        {
+          "hanzi": "你啊！",
+          "writtenPinyin": "nǐ a",
+          "spokenPinyin": "nǐ ya",
+          "vi": "Cậu này!",
+          "note": "Sau i → ya"
+        },
+        {
+          "hanzi": "是啊！",
+          "writtenPinyin": "shì a",
+          "spokenPinyin": "shì ra",
+          "vi": "Đúng vậy!",
+          "note": "Sau shi → ra"
+        },
+        {
+          "hanzi": "唱啊！",
+          "writtenPinyin": "chàng a",
+          "spokenPinyin": "chàng nga",
+          "vi": "Hát đi!",
+          "note": "Sau -ng → nga"
+        }
+      ]
+    },
+    {
+      "id": "erhua",
+      "title": "Nhi hóa (儿化 — thêm -r cuối âm tiết)",
+      "badge": "Đặc trưng Bắc Kinh & HSK",
+      "formula": "Âm tiết + 儿 → gộp làm MỘT âm tiết cuốn lưỡi (-r)",
+      "summary": "Âm 'er' KHÔNG đọc tách thành 2 âm tiết mà cuốn lưỡi hòa thẳng vào nguyên âm của âm tiết ngay trước (nhất là trong hội thoại miền Bắc và đề nghe HSK).",
+      "rules": [
+        "Nếu âm trước kết thúc bằng nguyên âm (a, o, e, u) → giữ nguyên âm rồi cuốn lưỡi ngay: 哪儿 nǎr, 花儿 huār.",
+        "Nếu âm trước kết thúc bằng -i hoặc -n → rụng -i / -n rồi cuốn lưỡi: 一点儿 yìdiǎnr (đọc gần yìdiǎr), 玩儿 wánr (gần wár), 门儿 ménr (gần mér).",
+        "Nếu âm trước kết thúc bằng -ng → rụng -ng và mũi hóa nguyên âm kèm cuốn lưỡi: 电影儿 diànyǐngr.",
+        "Phân biệt nghĩa thường gặp: 哪 (nǎ - nào) vs 哪儿 (nǎr - ở đâu); 一点 (yìdiǎn - hơi/một điểm) vs 一点儿 (yìdiǎnr - một chút)."
+      ],
+      "vnPitfall": "Lỗi phổ biến nhất: đọc tách 2 chữ 'nǎ-ér' hoặc 'yì-diǎn-ér'! Hãy nuốt 'n' cuối và uốn ngay lưỡi lên ở chữ 'diǎ(r)'.",
+      "examples": [
+        {
+          "hanzi": "哪儿",
+          "writtenPinyin": "nǎr",
+          "spokenPinyin": "nǎr (1 âm tiết)",
+          "vi": "ở đâu",
+          "note": "Không đọc nǎ-ér"
+        },
+        {
+          "hanzi": "一点儿",
+          "writtenPinyin": "yìdiǎnr",
+          "spokenPinyin": "yìdiǎr (rụng -n)",
+          "vi": "một chút",
+          "note": "Rất hay gặp trong HSK1–3"
+        },
+        {
+          "hanzi": "玩儿",
+          "writtenPinyin": "wánr",
+          "spokenPinyin": "wár (rụng -n)",
+          "vi": "chơi",
+          "note": "Rụng n, cuốn lưỡi"
+        },
+        {
+          "hanzi": "花儿",
+          "writtenPinyin": "huār",
+          "spokenPinyin": "huār",
+          "vi": "bông hoa",
+          "note": ""
+        },
+        {
+          "hanzi": "门儿",
+          "writtenPinyin": "ménr",
+          "spokenPinyin": "mér (rụng -n)",
+          "vi": "cửa / mẹo",
+          "note": ""
+        },
+        {
+          "hanzi": "聊天儿",
+          "writtenPinyin": "liáotiānr",
+          "spokenPinyin": "liáotiār (rụng -n)",
+          "vi": "tán gẫu, trò chuyện",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "pinyinChart": {
+    "description": "Ma trận ghép âm hợp lệ giữa 21 thanh mẫu (+ không thanh mẫu ∅) và 36 vận mẫu. Các ô hiển thị chính tả Pinyin chuẩn (đã áp quy tắc y/w, viết tắt iu/ui/un và bỏ chấm ü sau j/q/x/y).",
+    "finalGroups": [
+      {
+        "id": "all",
+        "label": "Tất cả",
+        "finals": null
+      },
+      {
+        "id": "open",
+        "label": "Nhóm mở (a/o/e)",
+        "finals": [
+          "a",
+          "o",
+          "e",
+          "ai",
+          "ei",
+          "ao",
+          "ou",
+          "an",
+          "en",
+          "ang",
+          "eng",
+          "ong",
+          "er"
+        ]
+      },
+      {
+        "id": "i",
+        "label": "Nhóm i",
+        "finals": [
+          "i",
+          "ia",
+          "ie",
+          "iao",
+          "iu",
+          "ian",
+          "in",
+          "iang",
+          "ing",
+          "iong"
+        ]
+      },
+      {
+        "id": "u",
+        "label": "Nhóm u",
+        "finals": [
+          "u",
+          "ua",
+          "uo",
+          "uai",
+          "ui",
+          "uan",
+          "un",
+          "uang",
+          "ueng"
+        ]
+      },
+      {
+        "id": "ü",
+        "label": "Nhóm ü",
+        "finals": [
+          "ü",
+          "üe",
+          "üan",
+          "ün"
+        ]
+      }
+    ],
+    "columns": [
+      "a",
+      "o",
+      "e",
+      "ai",
+      "ei",
+      "ao",
+      "ou",
+      "an",
+      "en",
+      "ang",
+      "eng",
+      "ong",
+      "er",
+      "i",
+      "ia",
+      "ie",
+      "iao",
+      "iu",
+      "ian",
+      "in",
+      "iang",
+      "ing",
+      "iong",
+      "u",
+      "ua",
+      "uo",
+      "uai",
+      "ui",
+      "uan",
+      "un",
+      "uang",
+      "ueng",
+      "ü",
+      "üe",
+      "üan",
+      "ün"
+    ],
+    "rows": [
+      {
+        "key": "∅",
+        "label": "∅ (y/w)",
+        "group": "zero"
+      },
+      {
+        "key": "b",
+        "label": "b",
+        "group": "bilabial"
+      },
+      {
+        "key": "p",
+        "label": "p",
+        "group": "bilabial"
+      },
+      {
+        "key": "m",
+        "label": "m",
+        "group": "bilabial"
+      },
+      {
+        "key": "f",
+        "label": "f",
+        "group": "labiodental"
+      },
+      {
+        "key": "d",
+        "label": "d",
+        "group": "alveolar"
+      },
+      {
+        "key": "t",
+        "label": "t",
+        "group": "alveolar"
+      },
+      {
+        "key": "n",
+        "label": "n",
+        "group": "alveolar"
+      },
+      {
+        "key": "l",
+        "label": "l",
+        "group": "alveolar"
+      },
+      {
+        "key": "g",
+        "label": "g",
+        "group": "velar"
+      },
+      {
+        "key": "k",
+        "label": "k",
+        "group": "velar"
+      },
+      {
+        "key": "h",
+        "label": "h",
+        "group": "velar"
+      },
+      {
+        "key": "j",
+        "label": "j",
+        "group": "palatal"
+      },
+      {
+        "key": "q",
+        "label": "q",
+        "group": "palatal"
+      },
+      {
+        "key": "x",
+        "label": "x",
+        "group": "palatal"
+      },
+      {
+        "key": "zh",
+        "label": "zh",
+        "group": "retroflex"
+      },
+      {
+        "key": "ch",
+        "label": "ch",
+        "group": "retroflex"
+      },
+      {
+        "key": "sh",
+        "label": "sh",
+        "group": "retroflex"
+      },
+      {
+        "key": "r",
+        "label": "r",
+        "group": "retroflex"
+      },
+      {
+        "key": "z",
+        "label": "z",
+        "group": "dental"
+      },
+      {
+        "key": "c",
+        "label": "c",
+        "group": "dental"
+      },
+      {
+        "key": "s",
+        "label": "s",
+        "group": "dental"
+      }
+    ],
+    "matrix": {
+      "∅": {
+        "a": "a",
+        "o": "o",
+        "e": "e",
+        "ai": "ai",
+        "ei": "ei",
+        "ao": "ao",
+        "ou": "ou",
+        "an": "an",
+        "en": "en",
+        "ang": "ang",
+        "eng": "eng",
+        "er": "er",
+        "i": "yi",
+        "ia": "ya",
+        "ie": "ye",
+        "iao": "yao",
+        "iu": "you",
+        "ian": "yan",
+        "in": "yin",
+        "iang": "yang",
+        "ing": "ying",
+        "iong": "yong",
+        "u": "wu",
+        "ua": "wa",
+        "uo": "wo",
+        "uai": "wai",
+        "ui": "wei",
+        "uan": "wan",
+        "un": "wen",
+        "uang": "wang",
+        "ueng": "weng",
+        "ü": "yu",
+        "üe": "yue",
+        "üan": "yuan",
+        "ün": "yun"
+      },
+      "b": {
+        "a": "ba",
+        "o": "bo",
+        "ai": "bai",
+        "ei": "bei",
+        "ao": "bao",
+        "an": "ban",
+        "en": "ben",
+        "ang": "bang",
+        "eng": "beng",
+        "i": "bi",
+        "ie": "bie",
+        "iao": "biao",
+        "ian": "bian",
+        "in": "bin",
+        "ing": "bing",
+        "u": "bu"
+      },
+      "p": {
+        "a": "pa",
+        "o": "po",
+        "ai": "pai",
+        "ei": "pei",
+        "ao": "pao",
+        "ou": "pou",
+        "an": "pan",
+        "en": "pen",
+        "ang": "pang",
+        "eng": "peng",
+        "i": "pi",
+        "ie": "pie",
+        "iao": "piao",
+        "ian": "pian",
+        "in": "pin",
+        "ing": "ping",
+        "u": "pu"
+      },
+      "m": {
+        "a": "ma",
+        "o": "mo",
+        "e": "me",
+        "ai": "mai",
+        "ei": "mei",
+        "ao": "mao",
+        "ou": "mou",
+        "an": "man",
+        "en": "men",
+        "ang": "mang",
+        "eng": "meng",
+        "i": "mi",
+        "ie": "mie",
+        "iao": "miao",
+        "iu": "miu",
+        "ian": "mian",
+        "in": "min",
+        "ing": "ming",
+        "u": "mu"
+      },
+      "f": {
+        "a": "fa",
+        "o": "fo",
+        "ei": "fei",
+        "ou": "fou",
+        "an": "fan",
+        "en": "fen",
+        "ang": "fang",
+        "eng": "feng",
+        "u": "fu"
+      },
+      "d": {
+        "a": "da",
+        "e": "de",
+        "ai": "dai",
+        "ei": "dei",
+        "ao": "dao",
+        "ou": "dou",
+        "an": "dan",
+        "ang": "dang",
+        "eng": "deng",
+        "ong": "dong",
+        "i": "di",
+        "ie": "die",
+        "iao": "diao",
+        "iu": "diu",
+        "ian": "dian",
+        "ing": "ding",
+        "u": "du",
+        "uo": "duo",
+        "ui": "dui",
+        "uan": "duan",
+        "un": "dun"
+      },
+      "t": {
+        "a": "ta",
+        "e": "te",
+        "ai": "tai",
+        "ao": "tao",
+        "ou": "tou",
+        "an": "tan",
+        "ang": "tang",
+        "eng": "teng",
+        "ong": "tong",
+        "i": "ti",
+        "ie": "tie",
+        "iao": "tiao",
+        "ian": "tian",
+        "ing": "ting",
+        "u": "tu",
+        "uo": "tuo",
+        "ui": "tui",
+        "uan": "tuan",
+        "un": "tun"
+      },
+      "n": {
+        "a": "na",
+        "e": "ne",
+        "ai": "nai",
+        "ei": "nei",
+        "ao": "nao",
+        "an": "nan",
+        "en": "nen",
+        "ang": "nang",
+        "eng": "neng",
+        "ong": "nong",
+        "i": "ni",
+        "ie": "nie",
+        "iao": "niao",
+        "iu": "niu",
+        "ian": "nian",
+        "in": "nin",
+        "iang": "niang",
+        "ing": "ning",
+        "u": "nu",
+        "uo": "nuo",
+        "uan": "nuan",
+        "ü": "nü",
+        "üe": "nüe"
+      },
+      "l": {
+        "a": "la",
+        "e": "le",
+        "ai": "lai",
+        "ei": "lei",
+        "ao": "lao",
+        "ou": "lou",
+        "an": "lan",
+        "ang": "lang",
+        "eng": "leng",
+        "ong": "long",
+        "i": "li",
+        "ia": "lia",
+        "ie": "lie",
+        "iao": "liao",
+        "iu": "liu",
+        "ian": "lian",
+        "in": "lin",
+        "iang": "liang",
+        "ing": "ling",
+        "u": "lu",
+        "uo": "luo",
+        "uan": "luan",
+        "un": "lun",
+        "ü": "lü",
+        "üe": "lüe"
+      },
+      "g": {
+        "a": "ga",
+        "e": "ge",
+        "ai": "gai",
+        "ei": "gei",
+        "ao": "gao",
+        "ou": "gou",
+        "an": "gan",
+        "en": "gen",
+        "ang": "gang",
+        "eng": "geng",
+        "ong": "gong",
+        "u": "gu",
+        "ua": "gua",
+        "uo": "guo",
+        "uai": "guai",
+        "ui": "gui",
+        "uan": "guan",
+        "un": "gun",
+        "uang": "guang"
+      },
+      "k": {
+        "a": "ka",
+        "e": "ke",
+        "ai": "kai",
+        "ao": "kao",
+        "ou": "kou",
+        "an": "kan",
+        "en": "ken",
+        "ang": "kang",
+        "eng": "keng",
+        "ong": "kong",
+        "u": "ku",
+        "ua": "kua",
+        "uo": "kuo",
+        "uai": "kuai",
+        "ui": "kui",
+        "uan": "kuan",
+        "un": "kun",
+        "uang": "kuang"
+      },
+      "h": {
+        "a": "ha",
+        "e": "he",
+        "ai": "hai",
+        "ei": "hei",
+        "ao": "hao",
+        "ou": "hou",
+        "an": "han",
+        "en": "hen",
+        "ang": "hang",
+        "eng": "heng",
+        "ong": "hong",
+        "u": "hu",
+        "ua": "hua",
+        "uo": "huo",
+        "uai": "huai",
+        "ui": "hui",
+        "uan": "huan",
+        "un": "hun",
+        "uang": "huang"
+      },
+      "j": {
+        "i": "ji",
+        "ia": "jia",
+        "ie": "jie",
+        "iao": "jiao",
+        "iu": "jiu",
+        "ian": "jian",
+        "in": "jin",
+        "iang": "jiang",
+        "ing": "jing",
+        "iong": "jiong",
+        "ü": "ju",
+        "üe": "jue",
+        "üan": "juan",
+        "ün": "jun"
+      },
+      "q": {
+        "i": "qi",
+        "ia": "qia",
+        "ie": "qie",
+        "iao": "qiao",
+        "iu": "qiu",
+        "ian": "qian",
+        "in": "qin",
+        "iang": "qiang",
+        "ing": "qing",
+        "iong": "qiong",
+        "ü": "qu",
+        "üe": "que",
+        "üan": "quan",
+        "ün": "qun"
+      },
+      "x": {
+        "i": "xi",
+        "ia": "xia",
+        "ie": "xie",
+        "iao": "xiao",
+        "iu": "xiu",
+        "ian": "xian",
+        "in": "xin",
+        "iang": "xiang",
+        "ing": "xing",
+        "iong": "xiong",
+        "ü": "xu",
+        "üe": "xue",
+        "üan": "xuan",
+        "ün": "xun"
+      },
+      "zh": {
+        "a": "zha",
+        "e": "zhe",
+        "ai": "zhai",
+        "ei": "zhei",
+        "ao": "zhao",
+        "ou": "zhou",
+        "an": "zhan",
+        "en": "zhen",
+        "ang": "zhang",
+        "eng": "zheng",
+        "ong": "zhong",
+        "i": "zhi",
+        "u": "zhu",
+        "ua": "zhua",
+        "uo": "zhuo",
+        "uai": "zhuai",
+        "ui": "zhui",
+        "uan": "zhuan",
+        "un": "zhun",
+        "uang": "zhuang"
+      },
+      "ch": {
+        "a": "cha",
+        "e": "che",
+        "ai": "chai",
+        "ao": "chao",
+        "ou": "chou",
+        "an": "chan",
+        "en": "chen",
+        "ang": "chang",
+        "eng": "cheng",
+        "ong": "chong",
+        "i": "chi",
+        "u": "chu",
+        "uo": "chuo",
+        "uai": "chuai",
+        "ui": "chui",
+        "uan": "chuan",
+        "un": "chun",
+        "uang": "chuang"
+      },
+      "sh": {
+        "a": "sha",
+        "e": "she",
+        "ai": "shai",
+        "ei": "shei",
+        "ao": "shao",
+        "ou": "shou",
+        "an": "shan",
+        "en": "shen",
+        "ang": "shang",
+        "eng": "sheng",
+        "i": "shi",
+        "u": "shu",
+        "ua": "shua",
+        "uo": "shuo",
+        "uai": "shuai",
+        "ui": "shui",
+        "uan": "shuan",
+        "un": "shun",
+        "uang": "shuang"
+      },
+      "r": {
+        "e": "re",
+        "ao": "rao",
+        "ou": "rou",
+        "an": "ran",
+        "en": "ren",
+        "ang": "rang",
+        "eng": "reng",
+        "ong": "rong",
+        "i": "ri",
+        "u": "ru",
+        "uo": "ruo",
+        "ui": "rui",
+        "uan": "ruan",
+        "un": "run"
+      },
+      "z": {
+        "a": "za",
+        "e": "ze",
+        "ai": "zai",
+        "ei": "zei",
+        "ao": "zao",
+        "ou": "zou",
+        "an": "zan",
+        "en": "zen",
+        "ang": "zang",
+        "eng": "zeng",
+        "ong": "zong",
+        "i": "zi",
+        "u": "zu",
+        "uo": "zuo",
+        "ui": "zui",
+        "uan": "zuan",
+        "un": "zun"
+      },
+      "c": {
+        "a": "ca",
+        "e": "ce",
+        "ai": "cai",
+        "ao": "cao",
+        "ou": "cou",
+        "an": "can",
+        "en": "cen",
+        "ang": "cang",
+        "eng": "ceng",
+        "ong": "cong",
+        "i": "ci",
+        "u": "cu",
+        "uo": "cuo",
+        "ui": "cui",
+        "uan": "cuan",
+        "un": "cun"
+      },
+      "s": {
+        "a": "sa",
+        "e": "se",
+        "ai": "sai",
+        "ao": "sao",
+        "ou": "sou",
+        "an": "san",
+        "en": "sen",
+        "ang": "sang",
+        "eng": "seng",
+        "ong": "song",
+        "i": "si",
+        "u": "su",
+        "uo": "suo",
+        "ui": "sui",
+        "uan": "suan",
+        "un": "sun"
+      }
+    },
+    "specialNotes": [
+      "j, q, x CHỈ ghép được với vận mẫu nhóm i và ü (khi viết bỏ 2 dấu chấm trên ü: ju, qu, xu, jue, que, xue, juan, quan, xuan, jun, qun, xun).",
+      "z, c, s và zh, ch, sh, r khi ghép với i không đọc thành 'i' tiếng Việt mà là âm chóp lưỡi ([ɿ] / [ʅ]).",
+      "b, p, m, f chỉ đi với 'o' (không đi với 'uo') và thực tế nghe có độ lướt môi nhẹ [uo].",
+      "Vận mẫu 'ueng' chỉ đứng độc lập thành 'weng', không ghép với thanh mẫu nào.",
+      "Vận mẫu 'er' đứng độc lập, không ghép với thanh mẫu nào."
+    ]
+  },
+  "quizQuestions": [
+    {
+      "id": "phq-01",
+      "type": "initial-pair",
+      "prompt": "Cặp thanh mẫu nào cùng vị trí hai môi nhưng phân biệt bởi KHÔNG bật hơi vs BẬT hơi mạnh?",
+      "targetHanzi": "爸爸 / 怕",
+      "writtenPinyin": "bàba / pà",
+      "options": [
+        "b và p",
+        "m và f",
+        "d và t",
+        "j và q"
+      ],
+      "answer": "b và p",
+      "explanation": "b [p] không bật hơi, p [pʰ] bật hơi mạnh. Cả hai đều là âm hai môi (双唇音)."
+    },
+    {
+      "id": "phq-02",
+      "type": "initial-pair",
+      "prompt": "Thanh mẫu nào đọc gần với âm 't' KHÔNG bật hơi tiếng Việt (tuyệt đối KHÔNG đọc là 'đ')?",
+      "targetHanzi": "大",
+      "writtenPinyin": "dà",
+      "options": [
+        "d",
+        "t",
+        "n",
+        "l"
+      ],
+      "answer": "d",
+      "explanation": "d [t] là âm đầu lưỡi giữa không bật hơi (nghe gần 'ta'), còn t [tʰ] bật hơi mạnh như 'tha'."
+    },
+    {
+      "id": "phq-03",
+      "type": "initial-pair",
+      "prompt": "Nhóm thanh mẫu nào thuộc nhóm UỐN LƯỠI (翘舌音)?",
+      "targetHanzi": "知道 / 吃 / 书 / 人",
+      "writtenPinyin": "zhī / chī / shū / rén",
+      "options": [
+        "zh, ch, sh, r",
+        "z, c, s",
+        "j, q, x",
+        "g, k, h"
+      ],
+      "answer": "zh, ch, sh, r",
+      "explanation": "zh, ch, sh, r đều đòi hỏi uốn đầu lưỡi cong lên gần ngạc cứng phía sau lợi răng trên."
+    },
+    {
+      "id": "phq-04",
+      "type": "initial-pair",
+      "prompt": "Chữ '四' (số bốn) và '十' (số mười) khác nhau ở cặp thanh mẫu nào?",
+      "targetHanzi": "四 / 十",
+      "writtenPinyin": "sì / shí",
+      "options": [
+        "s (thẳng lưỡi) vs sh (uốn lưỡi)",
+        "x vs sh",
+        "z vs zh",
+        "c vs ch"
+      ],
+      "answer": "s (thẳng lưỡi) vs sh (uốn lưỡi)",
+      "explanation": "s [s] để đầu lưỡi thẳng sát răng, còn sh [ʂ] uốn cong đầu lưỡi lên."
+    },
+    {
+      "id": "phq-05",
+      "type": "initial-pair",
+      "prompt": "Thanh mẫu 'c' trong 菜 (cài) phát âm đúng như thế nào?",
+      "targetHanzi": "菜",
+      "writtenPinyin": "cài",
+      "options": [
+        "Đầu lưỡi thẳng, 'ts' + bật hơi mạnh",
+        "Giống chữ 'c/k' trong 'cá' tiếng Việt",
+        "Uốn lưỡi + bật hơi mạnh",
+        "Mặt lưỡi dẹt môi không bật hơi"
+      ],
+      "answer": "Đầu lưỡi thẳng, 'ts' + bật hơi mạnh",
+      "explanation": "c [tsʰ] hoàn toàn khác 'c' tiếng Việt! Nó là cặp bật hơi của z [ts]."
+    },
+    {
+      "id": "phq-06",
+      "type": "initial-pair",
+      "prompt": "Thanh mẫu 'g' trong 哥哥 (gēge) phát âm gần với âm nào nhất của tiếng Việt?",
+      "targetHanzi": "哥哥",
+      "writtenPinyin": "gēge",
+      "options": [
+        "'c/k' không bật hơi (cá, kính)",
+        "'gờ' rung mềm (gà)",
+        "'kh' bật hơi",
+        "'h' xát cổ"
+      ],
+      "answer": "'c/k' không bật hơi (cá, kính)",
+      "explanation": "g [k] trong Pinyin là âm tắc vô thanh không bật hơi ở cuống lưỡi, tương đương 'c/k' tiếng Việt."
+    },
+    {
+      "id": "phq-07",
+      "type": "initial-pair",
+      "prompt": "Chữ 'q' trong 七 (qī) khác với 'ch' trong 吃 (chī) ở điểm cốt lõi nào?",
+      "targetHanzi": "七 / 吃",
+      "writtenPinyin": "qī / chī",
+      "options": [
+        "q mặt lưỡi dẹt môi; ch uốn đầu lưỡi",
+        "q không bật hơi; ch bật hơi",
+        "q đứng sau u; ch đứng sau i",
+        "Hai âm đọc giống hệt nhau"
+      ],
+      "answer": "q mặt lưỡi dẹt môi; ch uốn đầu lưỡi",
+      "explanation": "Cả hai đều bật hơi mạnh, nhưng q [tɕʰ] hạ đầu lưỡi xuống răng dưới & môi dẹt, còn ch [ʈʂʰ] uốn cong đầu lưỡi."
+    },
+    {
+      "id": "phq-08",
+      "type": "initial-pair",
+      "prompt": "Thanh mẫu 'r' trong 人 (rén) khác với 'r' tiếng Việt như thế nào?",
+      "targetHanzi": "人",
+      "writtenPinyin": "rén",
+      "options": [
+        "Uốn lưỡi gần 'sh' nhưng rung dây thanh, không rung đầu lưỡi",
+        "Rung mạnh đầu lưỡi nhiều lần",
+        "Bật hơi mạnh giống 'k'",
+        "Đọc giống hệt âm 'l'"
+      ],
+      "answer": "Uốn lưỡi gần 'sh' nhưng rung dây thanh, không rung đầu lưỡi",
+      "explanation": "r [ʐ / ɻ] là cặp hữu thanh của sh — giữ lưỡi uốn cố định và rung dây thanh quản."
+    },
+    {
+      "id": "phq-09",
+      "type": "initial-pair",
+      "prompt": "Trong 21 thanh mẫu chuẩn Pinyin, 'y' và 'w' đóng vai trò gì?",
+      "targetHanzi": "一 / 五",
+      "writtenPinyin": "yī / wǔ",
+      "options": [
+        "Là chữ đệm đánh dấu ranh giới âm tiết, không nằm trong 21 thanh mẫu",
+        "Là hai thanh mẫu uốn lưỡi",
+        "Là thanh mẫu môi–răng",
+        "Là ký hiệu kéo dài thanh điệu"
+      ],
+      "answer": "Là chữ đệm đánh dấu ranh giới âm tiết, không nằm trong 21 thanh mẫu",
+      "explanation": "y/w được dùng cho các vận mẫu nhóm i/ü và u khi đứng độc lập không có thanh mẫu."
+    },
+    {
+      "id": "phq-10",
+      "type": "final-pair",
+      "prompt": "Chữ 'e' đứng một mình trong 喝 (hē) và 饿 (è) phát âm gần với âm nào?",
+      "targetHanzi": "喝 / 饿",
+      "writtenPinyin": "hē / è",
+      "options": [
+        "Gần âm 'ơ' sâu (không tròn môi)",
+        "Âm 'ê' như tiếng Việt",
+        "Âm 'i' kéo dài",
+        "Âm 'a' mở rộng"
+      ],
+      "answer": "Gần âm 'ơ' sâu (không tròn môi)",
+      "explanation": "e đơn có IPA [ɤ] — lưỡi rút sâu, miệng dẹt; chỉ đọc gần 'ê' [ɛ] trong ie, üe, ei."
+    },
+    {
+      "id": "phq-11",
+      "type": "final-pair",
+      "prompt": "Vận mẫu 'ü' khác với 'u' ở điểm nào?",
+      "targetHanzi": "鱼 / 五",
+      "writtenPinyin": "yú / wǔ",
+      "options": [
+        "ü đọc lưỡi ở vị trí 'i' nhưng chu tròn hai môi",
+        "ü mở rộng miệng như 'a'",
+        "ü không tròn môi",
+        "u và ü phát âm giống nhau"
+      ],
+      "answer": "ü đọc lưỡi ở vị trí 'i' nhưng chu tròn hai môi",
+      "explanation": "Mẹo chuẩn: phát âm 'i' kéo dài rồi chu môi tròn lại như huýt sáo để ra [y] (ü)."
+    },
+    {
+      "id": "phq-12",
+      "type": "final-pair",
+      "prompt": "Chữ 'a' trong vận mẫu 'ian' (ví dụ 天 tiān) thực tế đọc gần giống âm nào?",
+      "targetHanzi": "天",
+      "writtenPinyin": "tiān",
+      "options": [
+        "Gần 'ê/e' mở [ɛ] (nghe giống 'thiên')",
+        "Gần 'a' rộng (nghe 'thi-an')",
+        "Gần 'o' tròn môi",
+        "Gần 'u' trầm"
+      ],
+      "answer": "Gần 'ê/e' mở [ɛ] (nghe giống 'thiên')",
+      "explanation": "ian có giá trị thực tế là [iɛn] — người Việt hay bị chữ 'a' đánh lừa đọc sai thành 'an'."
+    },
+    {
+      "id": "phq-13",
+      "type": "final-pair",
+      "prompt": "Vận mẫu viết tắt 'iu' trong 六 (liù) và 牛 (niú) thực chất đầy đủ là gì?",
+      "targetHanzi": "六 / 牛",
+      "writtenPinyin": "liù / niú",
+      "options": [
+        "iou (đọc có âm đệm 'ô' nhẹ ở giữa)",
+        "iau",
+        "ieu",
+        "io"
+      ],
+      "answer": "iou (đọc có âm đệm 'ô' nhẹ ở giữa)",
+      "explanation": "Khi có thanh mẫu đứng trước, iou viết tắt thành iu nhưng khi phát âm vẫn lướt qua [o]."
+    },
+    {
+      "id": "phq-14",
+      "type": "final-pair",
+      "prompt": "Vận mẫu 'ui' trong 水 (shuǐ) và 对 (duì) thực chất là viết tắt của vận mẫu nào?",
+      "targetHanzi": "水 / 对",
+      "writtenPinyin": "shuǐ / duì",
+      "options": [
+        "uei (nghe gần 'u-êi')",
+        "uai",
+        "uoi",
+        "üi"
+      ],
+      "answer": "uei (nghe gần 'u-êi')",
+      "explanation": "uei sau thanh mẫu viết gọn thành ui, đứng độc lập viết wei."
+    },
+    {
+      "id": "phq-15",
+      "type": "final-pair",
+      "prompt": "Vận mẫu 'un' trong 春 (chūn) phát âm chuẩn là gì?",
+      "targetHanzi": "春",
+      "writtenPinyin": "chūn",
+      "options": [
+        "u + ơ + n (viết tắt của uen, gần 'chuân')",
+        "'un' giống chữ 'chún' tiếng Việt",
+        "ü + n (gần 'chuyn')",
+        "u + ng (gần 'chung')"
+      ],
+      "answer": "u + ơ + n (viết tắt của uen, gần 'chuân')",
+      "explanation": "un là dạng viết tắt của uen [uən], rất khác với ün [yn] trong 军 (jūn)."
+    },
+    {
+      "id": "phq-16",
+      "type": "final-pair",
+      "prompt": "Cặp từ 新 (xīn - mới) và 星 (xīng - ngôi sao) phân biệt ở đâu?",
+      "targetHanzi": "新 / 星",
+      "writtenPinyin": "xīn / xīng",
+      "options": [
+        "Đuôi mũi trước -n (đầu lưỡi chạm lợi trên) vs mũi sau -ng (ngân cuống lưỡi)",
+        "Thanh mẫu x vs sh",
+        "Thanh điệu 1 vs 2",
+        "Không có khác biệt"
+      ],
+      "answer": "Đuôi mũi trước -n (đầu lưỡi chạm lợi trên) vs mũi sau -ng (ngân cuống lưỡi)",
+      "explanation": "-n khép ở đầu lưỡi, -ng mở sâu và ngân vang ở cuống lưỡi."
+    },
+    {
+      "id": "phq-17",
+      "type": "final-pair",
+      "prompt": "Vận mẫu nào sau đây KHÔNG ghép được với bất kỳ thanh mẫu nào (chỉ đứng độc lập hoặc làm hậu tố)?",
+      "targetHanzi": "二 / 哪儿",
+      "writtenPinyin": "èr / nǎr",
+      "options": [
+        "er (và ueng → weng)",
+        "an",
+        "ong",
+        "ie"
+      ],
+      "answer": "er (và ueng → weng)",
+      "explanation": "er [ɚ] đứng độc lập hoặc gắn cuối làm nhi hóa; ueng chỉ viết weng khi đứng riêng."
+    },
+    {
+      "id": "phq-18",
+      "type": "final-pair",
+      "prompt": "Âm 'i' trong 吃 (chī) và 四 (sì) khác gì so với 'i' trong 一 (yī)?",
+      "targetHanzi": "吃 / 四 / 一",
+      "writtenPinyin": "chī / sì / yī",
+      "options": [
+        "Sau ch/s giữ nguyên vị trí lưỡi của thanh mẫu ([ʅ]/[ɿ]), không đọc 'i' dẹt",
+        "Đều đọc giống hệt 'i' tiếng Việt",
+        "Đọc thành âm 'u' tròn môi",
+        "Đọc thành âm 'a'"
+      ],
+      "answer": "Sau ch/s giữ nguyên vị trí lưỡi của thanh mẫu ([ʅ]/[ɿ]), không đọc 'i' dẹt",
+      "explanation": "Đây là 2 biến thể âm chóp lưỡi đặc thù giúp phân biệt rõ zi/zhi/ji."
+    },
+    {
+      "id": "phq-19",
+      "type": "tone-sandhi",
+      "prompt": "Cách đọc thực tế (biến âm) chuẩn của 你好 là gì?",
+      "targetHanzi": "你好",
+      "writtenPinyin": "nǐ hǎo",
+      "options": [
+        "ní hǎo",
+        "nǐ hǎo",
+        "nǐ háo",
+        "ní háo"
+      ],
+      "answer": "ní hǎo",
+      "explanation": "Quy tắc 3 + 3 → 2 + 3: hai Thanh 3 liền nhau thì chữ đầu đổi thành Thanh 2 khi nói (viết vẫn giữ nǐ hǎo)."
+    },
+    {
+      "id": "phq-20",
+      "type": "tone-sandhi",
+      "prompt": "Cách đọc biến âm chuẩn của 一样 (giống nhau) là gì?",
+      "targetHanzi": "一样",
+      "writtenPinyin": "yīyàng",
+      "options": [
+        "yíyàng",
+        "yìyàng",
+        "yīyàng",
+        "yiyàng"
+      ],
+      "answer": "yíyàng",
+      "explanation": "样 (yàng) là Thanh 4 nên 一 đứng trước đổi thành Thanh 2: yíyàng."
+    },
+    {
+      "id": "phq-21",
+      "type": "tone-sandhi",
+      "prompt": "Cách đọc biến âm chuẩn của 一年 (một năm) và 一起 (cùng nhau) là gì?",
+      "targetHanzi": "一年 / 一起",
+      "writtenPinyin": "yīnián / yīqǐ",
+      "options": [
+        "yìnián / yìqǐ",
+        "yínián / yíqǐ",
+        "yīnián / yīqǐ",
+        "yìnián / yíqǐ"
+      ],
+      "answer": "yìnián / yìqǐ",
+      "explanation": "Trước Thanh 1, Thanh 2 và Thanh 3, chữ 一 đều đổi thành Thanh 4 (yì)."
+    },
+    {
+      "id": "phq-22",
+      "type": "tone-sandhi",
+      "prompt": "Cách đọc biến âm chuẩn của 不是 (không phải) là gì?",
+      "targetHanzi": "不是",
+      "writtenPinyin": "bù shì",
+      "options": [
+        "bú shì",
+        "bù shì",
+        "bū shì",
+        "bu shì"
+      ],
+      "answer": "bú shì",
+      "explanation": "是 (shì) là Thanh 4 nên 不 đứng trước biến thành Thanh 2: bú shì."
+    },
+    {
+      "id": "phq-23",
+      "type": "tone-sandhi",
+      "prompt": "Khi nói nhanh '不好' (không tốt), chữ 不 đọc như thế nào?",
+      "targetHanzi": "不好",
+      "writtenPinyin": "bù hǎo",
+      "options": [
+        "bù hǎo (giữ Thanh 4)",
+        "bú hǎo (đổi Thanh 2)",
+        "bū hǎo (đổi Thanh 1)",
+        "bu hǎo (thanh nhẹ)"
+      ],
+      "answer": "bù hǎo (giữ Thanh 4)",
+      "explanation": "好 (hǎo) là Thanh 3 (không phải Thanh 4) nên 不 giữ nguyên bù."
+    },
+    {
+      "id": "phq-24",
+      "type": "tone-sandhi",
+      "prompt": "Trong cụm 3 chữ Thanh 3 '我很好' (cấu trúc nghĩa 1+2: 我 + 很好), cách đọc tự nhiên nhất là gì?",
+      "targetHanzi": "我很好",
+      "writtenPinyin": "wǒ hěn hǎo",
+      "options": [
+        "wǒ(21) hén hǎo",
+        "wó hén háo",
+        "wǒ hěn hǎo (đều 214)",
+        "wò hěn hǎo"
+      ],
+      "answer": "wǒ(21) hén hǎo",
+      "explanation": "我 là bán tam thanh (21), còn cụm 很好 (3+3) biến thành hén hǎo (2+3)."
+    },
+    {
+      "id": "phq-25",
+      "type": "tone-sandhi",
+      "prompt": "Trong '看一看' (xem thử chút) và '去不去' (có đi không?), chữ 一 và 不 đọc thế nào?",
+      "targetHanzi": "看一看 / 去不去",
+      "writtenPinyin": "kàn yī kàn / qù bù qù",
+      "options": [
+        "Thanh nhẹ (kànyikàn / qùbuqù)",
+        "Thanh 2 (yí / bú)",
+        "Thanh 4 (yì / bù)",
+        "Thanh 1 (yī / bū)"
+      ],
+      "answer": "Thanh nhẹ (kànyikàn / qùbuqù)",
+      "explanation": "一 kẹp giữa động từ lặp và 不 kẹp giữa câu hỏi chính phản A不A đều đọc Thanh nhẹ."
+    },
+    {
+      "id": "phq-26",
+      "type": "tone-sandhi",
+      "prompt": "Bán tam thanh (半三声) được áp dụng khi Thanh 3 đứng trước thanh điệu nào?",
+      "targetHanzi": "北京 / 老师 / 米饭",
+      "writtenPinyin": "Běijīng / lǎoshī / mǐfàn",
+      "options": [
+        "Trước Thanh 1, Thanh 2, Thanh 4 hoặc Thanh nhẹ (đọc 21)",
+        "Chỉ trước Thanh 3 khác",
+        "Chỉ đứng ở cuối câu",
+        "Không bao giờ dùng khi nói"
+      ],
+      "answer": "Trước Thanh 1, Thanh 2, Thanh 4 hoặc Thanh nhẹ (đọc 21)",
+      "explanation": "Chỉ đọc phần hạ xuống thấp (21) rồi nối ngay sang chữ sau giúp câu mượt tự nhiên."
+    },
+    {
+      "id": "phq-27",
+      "type": "tone-sandhi",
+      "prompt": "Từ 东西 có nghĩa 'đồ đạc / đồ vật' được đọc thế nào?",
+      "targetHanzi": "东西",
+      "writtenPinyin": "dōngxi",
+      "options": [
+        "dōng·xi (chữ sau thanh nhẹ)",
+        "dōngxī (cả hai Thanh 1)",
+        "dóngxī (T2+T1)",
+        "dòngxì (T4+T4)"
+      ],
+      "answer": "dōng·xi (chữ sau thanh nhẹ)",
+      "explanation": "dōngxi (thanh nhẹ) = đồ vật; còn dōngxī (T1+T1) = phương Đông và phương Tây!"
+    },
+    {
+      "id": "phq-28",
+      "type": "tone-sandhi",
+      "prompt": "Cách phát âm đúng của từ nhi hóa 哪儿 (ở đâu) và 一点儿 (một chút) là gì?",
+      "targetHanzi": "哪儿 / 一点儿",
+      "writtenPinyin": "nǎr / yìdiǎnr",
+      "options": [
+        "Gộp làm 1 âm tiết cuốn lưỡi (nǎr / yìdiǎr)",
+        "Đọc tách 2 âm tiết nǎ-ér / yì-diǎn-ér",
+        "Bỏ hoàn toàn chữ 儿 không đọc",
+        "Đổi thành thanh 4"
+      ],
+      "answer": "Gộp làm 1 âm tiết cuốn lưỡi (nǎr / yìdiǎr)",
+      "explanation": "Nhi hóa cuốn lưỡi ngay vào âm tiết trước (rụng -n ở diǎn → diǎr)."
+    },
+    {
+      "id": "phq-29",
+      "type": "spelling-rule",
+      "prompt": "Cách viết Pinyin nào ĐÚNG cho âm tiết 'l + ü (thanh 4)' (绿 - màu xanh lá)?",
+      "targetHanzi": "绿",
+      "writtenPinyin": "lǜ",
+      "options": [
+        "lǜ",
+        "lù",
+        "lyù",
+        "lvù"
+      ],
+      "answer": "lǜ",
+      "explanation": "Sau n và l BẮT BUỘC giữ hai dấu chấm trên ü để phân biệt với lu (路 - đường)."
+    },
+    {
+      "id": "phq-30",
+      "type": "spelling-rule",
+      "prompt": "Cách viết Pinyin nào ĐÚNG cho âm tiết 'j + ü (thanh 4)' (句 - câu)?",
+      "targetHanzi": "句",
+      "writtenPinyin": "jù",
+      "options": [
+        "jù",
+        "jǜ",
+        "jyu",
+        "jìu"
+      ],
+      "answer": "jù",
+      "explanation": "Sau j, q, x, y luôn BỎ hai dấu chấm trên ü (viết ju, qu, xu, yu)."
+    },
+    {
+      "id": "phq-31",
+      "type": "spelling-rule",
+      "prompt": "Chữ '六' (liù - số 6) đặt dấu thanh điệu trên chữ cái nào là ĐÚNG?",
+      "targetHanzi": "六",
+      "writtenPinyin": "liù",
+      "options": [
+        "liù (đặt trên u)",
+        "líu",
+        "lìu",
+        "liǔ"
+      ],
+      "answer": "liù (đặt trên u)",
+      "explanation": "Quy tắc vàng: cặp 'iu' và 'ui' luôn đặt dấu thanh điệu trên nguyên âm đứng SAU."
+    },
+    {
+      "id": "phq-32",
+      "type": "spelling-rule",
+      "prompt": "Chữ '对' (duì - đúng) đặt dấu thanh điệu ở đâu là ĐÚNG?",
+      "targetHanzi": "对",
+      "writtenPinyin": "duì",
+      "options": [
+        "duì (trên i, bỏ chấm)",
+        "dùi (trên u)",
+        "duí",
+        "duī"
+      ],
+      "answer": "duì (trên i, bỏ chấm)",
+      "explanation": "ui đặt dấu ở nguyên âm đứng sau (i), đồng thời bỏ dấu chấm trên chữ i."
+    },
+    {
+      "id": "phq-33",
+      "type": "spelling-rule",
+      "prompt": "Khi vận mẫu 'üan' đứng độc lập không có thanh mẫu (远 - xa), viết Pinyin thế nào?",
+      "targetHanzi": "远",
+      "writtenPinyin": "yuǎn",
+      "options": [
+        "yuǎn",
+        "üǎn",
+        "yüǎn",
+        "wuǎn"
+      ],
+      "answer": "yuǎn",
+      "explanation": "Nhóm ü đứng độc lập thêm y phía trước và bỏ hai dấu chấm trên ü."
+    },
+    {
+      "id": "phq-34",
+      "type": "spelling-rule",
+      "prompt": "Vì sao tên thành phố 西安 phải viết có dấu nháy đơn Xī'ān?",
+      "targetHanzi": "西安",
+      "writtenPinyin": "Xī'ān",
+      "options": [
+        "Để tách 2 âm tiết trước nguyên âm a, tránh đọc nhầm thành xiān (先)",
+        "Vì đó là danh từ riêng nước ngoài",
+        "Để đánh dấu Thanh nhẹ",
+        "Vì có chữ Hán hiếm"
+      ],
+      "answer": "Để tách 2 âm tiết trước nguyên âm a, tránh đọc nhầm thành xiān (先)",
+      "explanation": "Dấu cách âm (隔音符号 ') đặt trước a, o, e khi ghép sau âm tiết khác để tránh dính âm."
+    },
+    {
+      "id": "phq-35",
+      "type": "spelling-rule",
+      "prompt": "Khi 'iou' đứng độc lập KHÔNG có thanh mẫu (有 - có), cách viết Pinyin nào đúng?",
+      "targetHanzi": "有",
+      "writtenPinyin": "yǒu",
+      "options": [
+        "yǒu",
+        "iǒu",
+        "yǐu",
+        "iǔ"
+      ],
+      "answer": "yǒu",
+      "explanation": "Đứng độc lập không có thanh mẫu phải viết đầy đủ 'you' (không viết tắt 'yu'!)."
+    },
+    {
+      "id": "phq-36",
+      "type": "spelling-rule",
+      "prompt": "Trong 7 thanh mẫu sau, nhóm nào KHÔNG ĐƯỢC viết thành 'qu, xu, ju' mà phải giữ chấm ü?",
+      "targetHanzi": "女 / 绿",
+      "writtenPinyin": "nǚ / lǜ",
+      "options": [
+        "n và l",
+        "j và q",
+        "x và y",
+        "z và c"
+      ],
+      "answer": "n và l",
+      "explanation": "Chỉ có n và l đi với cả u và ü nên phải giữ dấu chấm; j, q, x, y luôn bỏ dấu chấm."
+    }
+  ]
+}

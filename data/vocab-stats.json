@@ -1,0 +1,54 @@
+{
+  "total": 11191,
+  "uniqueHanzi": 11083,
+  "excelOriginal": 5002,
+  "newFromHsk30": 6189,
+  "withExamples": 5002,
+  "withTraditional": 11006,
+  "byLevel": {
+    "HSK1": 242,
+    "HSK2": 238,
+    "HSK3": 504,
+    "HSK4": 985,
+    "HSK5": 1880,
+    "HSK6": 3391,
+    "HSK7-9": 3951
+  },
+  "hsk2ByLevel": {
+    "HSK1": 149,
+    "HSK2": 150,
+    "HSK3": 295,
+    "HSK4": 600,
+    "HSK5": 1295,
+    "HSK6": 2513
+  },
+  "hsk3ByLevel": {
+    "HSK1": 300,
+    "HSK2": 197,
+    "HSK3": 493,
+    "HSK4": 990,
+    "HSK5": 1579,
+    "HSK6": 1777,
+    "HSK7-9": 5562
+  },
+  "hsk3TotalUnique": 10898,
+  "hsk2Total": 5002,
+  "changeStatus": {
+    "same_level": 2480,
+    "hsk2_only": 185,
+    "moved_up": 1913,
+    "moved_down": 424,
+    "new_hsk3": 6189
+  },
+  "cvdictMatch": {
+    "cvdict-exact": 6130,
+    "cvdict-simp": 47,
+    "curated": 12
+  },
+  "missingViFallback": 0,
+  "sources": [
+    "Excel gốc: FULL TỪ VỰNG HSK1- HSK6 (2).xlsx (5.002 mục, HSK 2.0 + ví dụ tiếng Việt)",
+    "HSK 3.0 chính thức (CLEC 11/2025): bezlant/hsk-3-vocabulary (10.898 từ)",
+    "Từ điển Trung-Việt: ph0ngp/CVDICT (CC BY-SA 4.0, 122.597 mục)"
+  ]
+}

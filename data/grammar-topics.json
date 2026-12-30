@@ -1,0 +1,757 @@
+{
+  "topics": [
+    {
+      "id": "tg-word-order",
+      "order": 1,
+      "name": "Trật tự câu & Thành phần câu cơ bản",
+      "shortName": "Trật tự câu",
+      "icon": "LayoutList",
+      "color": "#2563eb",
+      "description": "Khung xương sống của câu tiếng Trung: câu phán đoán 是, vị ngữ tính từ, tồn tại 有/在/是, trật tự thời gian–địa điểm, chủ đề–bình luận và trạng ngữ nhiều tầng.",
+      "goal": "Đặt đúng vị trí thành phần câu tự nhiên như người bản xứ, triệt tiêu thói quen dịch từng chữ tiếng Việt.",
+      "levelRange": "HSK1–HSK3",
+      "recommendedHsk": [
+        "HSK1",
+        "HSK2",
+        "HSK3"
+      ],
+      "grammarCount": 8,
+      "grammarIds": [
+        "g-hsk1-01",
+        "g-hsk1-02",
+        "g-hsk1-07",
+        "g-wo-01",
+        "g-wo-02",
+        "g-wo-03",
+        "g-wo-04",
+        "g-wo-05"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "是 vs 很 vs 在 vs 有",
+          "summary": "是 nối danh từ, 很 nối tính từ, 在 chỉ vị trí, 有 chỉ sở hữu/tồn tại.",
+          "grammarIds": [
+            "g-hsk1-01",
+            "g-hsk1-02",
+            "g-wo-01"
+          ]
+        },
+        {
+          "pair": "以前/以后 vs 前边/后边",
+          "summary": "以前/以后 chỉ thời gian đặt sau mệnh đề; 前边/后边 chỉ không gian đặt sau danh từ mốc.",
+          "grammarIds": [
+            "g-wo-05",
+            "g-cln-03"
+          ]
+        }
+      ],
+      "studyTip": "Luôn thuộc câu thần chú 6 nhịp: AI – KHI NÀO – Ở ĐÂU – VỚI AI – THẾ NÀO – LÀM GÌ."
+    },
+    {
+      "id": "tg-questions",
+      "order": 2,
+      "name": "Hệ thống câu hỏi",
+      "shortName": "Câu hỏi",
+      "icon": "HelpCircle",
+      "color": "#7c3aed",
+      "description": "Toàn bộ hệ thống hỏi trong tiếng Trung từ cơ bản đến tu từ: 吗/呢/吧, đại từ nghi vấn, câu hỏi chính phản A不A/A没A, lựa chọn 还是 vs 或者, phiếm chỉ và phản vấn nâng cao.",
+      "goal": "Hỏi đúng sắc thái (chưa biết / đoán trước / lựa chọn / chất vấn) và không bao giờ trộn 2 dấu hiệu hỏi trong 1 câu.",
+      "levelRange": "HSK1–HSK5",
+      "recommendedHsk": [
+        "HSK1",
+        "HSK2",
+        "HSK3",
+        "HSK4",
+        "HSK5"
+      ],
+      "grammarCount": 8,
+      "grammarIds": [
+        "g-hsk1-04",
+        "g-hsk1-05",
+        "g-q-01",
+        "g-q-02",
+        "g-hsk3-08",
+        "g-q-03",
+        "g-hsk4-06",
+        "g-q-04"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "吗 vs 吧 vs 呢",
+          "summary": "吗 hỏi thật chưa biết; 吧 xác nhận/đề nghị; 呢 hỏi lược/chất vấn nhẹ.",
+          "grammarIds": [
+            "g-hsk1-04",
+            "g-q-01"
+          ]
+        },
+        {
+          "pair": "还是 vs 或者",
+          "summary": "还是 dùng trong câu hỏi/lựa chọn ẩn; 或者 dùng trong câu trần thuật.",
+          "grammarIds": [
+            "g-hsk3-08"
+          ]
+        },
+        {
+          "pair": "难道 vs 何必 vs 岂不是",
+          "summary": "Đều phản vấn nhưng 难道 hỏi ngược chất vấn, 何必 khuyên thôi, 岂不是 lập luận sắc bén.",
+          "grammarIds": [
+            "g-hsk4-06",
+            "g-q-04"
+          ]
+        }
+      ],
+      "studyTip": "Mỗi câu hỏi tiếng Trung chỉ giữ DUY NHẤT một cơ chế hỏi (đã có từ hỏi/A不A/还是 thì bỏ 吗)."
+    },
+    {
+      "id": "tg-negation",
+      "order": 3,
+      "name": "Hệ thống phủ định",
+      "shortName": "Phủ định",
+      "icon": "Ban",
+      "color": "#dc2626",
+      "description": "Hệ thống phủ định xuyên suốt HSK 1–6: 不 vs 没, mệnh lệnh 别/不要/不用, 还没……呢, phủ định toàn phần vs bộ phận (都不 vs 不都), phủ định văn viết (非/无/绝不/毫不) và phủ định kép (不得不/无不/无非).",
+      "goal": "Chọn đúng từ phủ định theo thời gian, ngữ khí và văn phong — không bao giờ nhầm 不/没 hay hiểu ngược phạm vi phủ định.",
+      "levelRange": "HSK1–HSK6",
+      "recommendedHsk": [
+        "HSK1",
+        "HSK2",
+        "HSK3",
+        "HSK4",
+        "HSK5",
+        "HSK6"
+      ],
+      "grammarCount": 8,
+      "grammarIds": [
+        "g-hsk1-03",
+        "g-neg-01",
+        "g-neg-02",
+        "g-neg-03",
+        "g-hsk5-04",
+        "g-hsk5-07",
+        "g-neg-04",
+        "g-neg-05"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "不 vs 没",
+          "summary": "不 phủ định ý chí/thói quen/hiện tại–tương lai; 没 phủ định quá khứ và 有.",
+          "grammarIds": [
+            "g-hsk1-03",
+            "g-neg-02"
+          ]
+        },
+        {
+          "pair": "别/不要 vs 不用/不必",
+          "summary": "别/不要 cấm đoán/khuyên dừng; 不用/不必 miễn nhu cầu ('không cần').",
+          "grammarIds": [
+            "g-neg-01"
+          ]
+        },
+        {
+          "pair": "都不 vs 不都",
+          "summary": "都不 = 0% (không ai cả); 不都 = không phải tất cả đều.",
+          "grammarIds": [
+            "g-neg-03"
+          ]
+        }
+      ],
+      "studyTip": "Phân tích vị trí từ đứng trước: [Phó từ phủ định] luôn bao trùm phạm vi đứng ngay sau nó."
+    },
+    {
+      "id": "tg-aspect",
+      "order": 4,
+      "name": "Trợ từ động thái & Thời thể",
+      "shortName": "Thời thể & 了着过",
+      "icon": "Clock",
+      "color": "#0891b2",
+      "description": "Giải mã triệt để thời thể tiếng Trung (không chia thì động từ): 了1 vs 了2, 了……了 kép, tương lai gần 快要/就要……了, 过 trải nghiệm, 正在/在/着 tiếp diễn, V着V着 và 一直/来着.",
+      "goal": "Phân biệt chính xác từng sắc thái hoàn thành, biến đổi, tiếp diễn và từng trải để nói/viết chuẩn xác.",
+      "levelRange": "HSK1–HSK4",
+      "recommendedHsk": [
+        "HSK1",
+        "HSK2",
+        "HSK3",
+        "HSK4"
+      ],
+      "grammarCount": 9,
+      "grammarIds": [
+        "g-hsk1-09",
+        "g-hsk2-02",
+        "g-hsk2-03",
+        "g-asp-01",
+        "g-asp-02",
+        "g-asp-03",
+        "g-asp-04",
+        "g-asp-05",
+        "g-asp-06"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "了1 (động thái) vs 了2 (ngữ khí)",
+          "summary": "了1 sau động từ báo hoàn thành; 了2 cuối câu báo biến đổi trạng thái ('rồi/nữa rồi').",
+          "grammarIds": [
+            "g-hsk1-09",
+            "g-asp-01",
+            "g-asp-03"
+          ]
+        },
+        {
+          "pair": "过 vs 了",
+          "summary": "过 nhấn mạnh trải nghiệm đã khép lại; 了 nhấn mạnh sự hoàn tất cụ thể.",
+          "grammarIds": [
+            "g-hsk2-02",
+            "g-asp-04"
+          ]
+        },
+        {
+          "pair": "快要……了 vs 就要……了",
+          "summary": "Có mốc thời gian cụ thể phía trước bắt buộc chọn 就要……了.",
+          "grammarIds": [
+            "g-asp-02"
+          ]
+        }
+      ],
+      "studyTip": "Tuyệt đối bỏ thói quen đặt 了 trước động từ để dịch chữ 'đã' của tiếng Việt."
+    },
+    {
+      "id": "tg-structural",
+      "order": 5,
+      "name": "Trợ từ kết cấu & Định-Trạng-Bổ",
+      "shortName": "的 / 地 / 得",
+      "icon": "Layers",
+      "color": "#4f46e5",
+      "description": "Chuyên đề kết cấu danh ngữ và động ngữ: nền tảng 的, bộ ba 的/地/得, cụm chữ 的 lược danh từ, định ngữ nhiều tầng, quy tắc bắt buộc/lược bỏ 的, và định ngữ văn viết với 所/之.",
+      "goal": "Viết đúng cả 3 chữ de, xếp gọn định ngữ dài nhiều tầng và biết lúc nào nên lược 的 cho tự nhiên.",
+      "levelRange": "HSK1–HSK5",
+      "recommendedHsk": [
+        "HSK1",
+        "HSK2",
+        "HSK3",
+        "HSK4",
+        "HSK5"
+      ],
+      "grammarCount": 7,
+      "grammarIds": [
+        "g-hsk1-06",
+        "g-str-01",
+        "g-hsk3-06",
+        "g-str-02",
+        "g-str-03",
+        "g-str-04",
+        "g-str-05"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "的 vs 地 vs 得",
+          "summary": "的 + Danh từ; 地 + Động từ (cách thức); Động từ + 得 + Bổ ngữ (mức độ/khả năng).",
+          "grammarIds": [
+            "g-hsk1-06",
+            "g-hsk3-06",
+            "g-str-04"
+          ]
+        },
+        {
+          "pair": "Bắt buộc 的 vs Lược 的",
+          "summary": "Có 很/非常/cụm động từ → bắt buộc 的; thân tộc/từ 1 âm tiết cố định → lược 的.",
+          "grammarIds": [
+            "g-str-03"
+          ]
+        }
+      ],
+      "studyTip": "Cả 3 chữ đều đọc thanh nhẹ `de` — khi gõ tiếng Trung hãy nhìn từ ngay TRƯỚC hoặc SAU ô trống."
+    },
+    {
+      "id": "tg-complements",
+      "order": 6,
+      "name": "Hệ thống Bổ ngữ toàn tập",
+      "shortName": "Hệ thống Bổ ngữ",
+      "icon": "Target",
+      "color": "#0d9488",
+      "description": "Chuyên đề đồ sộ và quan trọng nhất của trình độ trung cấp: kết quả, xu hướng đơn/kép (nghĩa đen & mở rộng), thời lượng, động lượng, khả năng (thường & đặc biệt), trạng thái 得 và mức độ cao cấp.",
+      "goal": "Làm chủ toàn bộ 6–7 loại bổ ngữ giúp diễn đạt trọn vẹn kết quả, hướng, thời gian, tần suất và mức độ hành động.",
+      "levelRange": "HSK3–HSK5",
+      "recommendedHsk": [
+        "HSK3",
+        "HSK4",
+        "HSK5"
+      ],
+      "grammarCount": 10,
+      "grammarIds": [
+        "g-hsk3-03",
+        "g-hsk3-04",
+        "g-cmp-01",
+        "g-cmp-02",
+        "g-hsk4-01",
+        "g-hsk4-02",
+        "g-cmp-03",
+        "g-cmp-04",
+        "g-cmp-05",
+        "g-cmp-06"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "BN kết quả vs BN khả năng",
+          "summary": "Kết quả: 没听懂 (thực tế chưa hiểu); Khả năng: 听不懂 (không thể hiểu nổi).",
+          "grammarIds": [
+            "g-hsk3-03",
+            "g-hsk4-01"
+          ]
+        },
+        {
+          "pair": "V得懂 (khả năng) vs V得好 (trạng thái)",
+          "summary": "Khả năng không chèn 很, phủ định V不R; trạng thái chèn 很, phủ định V得不Adj.",
+          "grammarIds": [
+            "g-hsk4-02",
+            "g-cmp-05"
+          ]
+        },
+        {
+          "pair": "想起来 vs 想出来",
+          "summary": "想起来 nhớ lại điều đã biết; 想出来 nghĩ ra ý tưởng mới.",
+          "grammarIds": [
+            "g-cmp-03"
+          ]
+        }
+      ],
+      "studyTip": "Gom học theo cặp câu đối lập khẳng định–phủ định sẽ nhớ nhanh gấp 3 lần học rời rạc từng công thức."
+    },
+    {
+      "id": "tg-special-ba-bei",
+      "order": 7,
+      "name": "Câu chữ 把, 被, Kiêm ngữ, Liên động & Tồn hiện",
+      "shortName": "把 / 被 / Kiêm ngữ",
+      "icon": "GitMerge",
+      "color": "#d97706",
+      "description": "Toàn bộ 5 mẫu câu đặc biệt cốt lõi: câu chữ 把 (cơ bản, lỗi cấm, kết hợp xu hướng kép), bị động 被/叫/让/给/受/遭/为…所…, câu liên động, câu kiêm ngữ, câu tồn hiện và khiến động văn viết 使/导致/造成.",
+      "goal": "Vận dụng đúng câu chữ 把/被/kiêm ngữ/tồn hiện và tránh triệt để các câu sai trong phần thi sửa lỗi HSK 4–6.",
+      "levelRange": "HSK2–HSK5",
+      "recommendedHsk": [
+        "HSK2",
+        "HSK3",
+        "HSK4",
+        "HSK5"
+      ],
+      "grammarCount": 10,
+      "grammarIds": [
+        "g-sp-01",
+        "g-hsk3-01",
+        "g-hsk3-02",
+        "g-sp-02",
+        "g-sp-03",
+        "g-sp-04",
+        "g-sp-05",
+        "g-sp-06",
+        "g-hsk5-05",
+        "g-sp-07"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "Câu chữ 把 vs Câu chữ 被",
+          "summary": "把 nhấn mạnh tác động làm đổi vật; 被 nhấn mạnh vật chịu tác động.",
+          "grammarIds": [
+            "g-hsk3-01",
+            "g-hsk3-02",
+            "g-sp-04"
+          ]
+        },
+        {
+          "pair": "Câu liên động vs Câu kiêm ngữ",
+          "summary": "Liên động 1 chủ thể làm cả 2 việc; Kiêm ngữ 2 chủ thể nối qua tân ngữ giữa.",
+          "grammarIds": [
+            "g-sp-01",
+            "g-sp-02"
+          ]
+        },
+        {
+          "pair": "被 vs 叫/让 vs 为……所……",
+          "summary": "叫/让 bắt buộc có tác nhân; 被 bỏ được tác nhân; 为…所… dùng văn viết trang trọng.",
+          "grammarIds": [
+            "g-sp-05",
+            "g-sp-07"
+          ]
+        }
+      ],
+      "studyTip": "Thuộc lòng 5 điều cấm của câu chữ 把 trước khi mở rộng sang 把 + xu hướng kép."
+    },
+    {
+      "id": "tg-comparison",
+      "order": 8,
+      "name": "Hệ thống So sánh",
+      "shortName": "So sánh",
+      "icon": "Scale",
+      "color": "#e11d48",
+      "description": "Trọn bộ các cấp độ so sánh: hơn 比 (+ chênh lệch cụ thể), phủ định 没有/不如/不比, bằng 一样, nhất 最/更, động tác V得比, đối chiếu 与…相比, và tăng tiến 越来越/越…越…/日益/无比.",
+      "goal": "So sánh chính xác từ giao tiếp cơ bản tới báo cáo số liệu, không chèn sai 很/非常 sau 比.",
+      "levelRange": "HSK2–HSK5",
+      "recommendedHsk": [
+        "HSK2",
+        "HSK3",
+        "HSK4",
+        "HSK5"
+      ],
+      "grammarCount": 7,
+      "grammarIds": [
+        "g-hsk2-04",
+        "g-hsk2-05",
+        "g-hsk3-07",
+        "g-com-01",
+        "g-com-02",
+        "g-com-03",
+        "g-com-04"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "没有 vs 不如 vs 不比",
+          "summary": "没有/不如 = A kém B; 不比 = phản bác nhận định A hơn B.",
+          "grammarIds": [
+            "g-hsk2-04",
+            "g-com-02"
+          ]
+        },
+        {
+          "pair": "越来越 vs 日益 / 愈发",
+          "summary": "越来越 phổ thông cho mọi tính từ; 日益 trang trọng cho từ 2 âm tiết trừu tượng.",
+          "grammarIds": [
+            "g-hsk3-07",
+            "g-com-04"
+          ]
+        }
+      ],
+      "studyTip": "Mức chênh lệch (一点儿, 得多, ba tuổi, 50 tệ) luôn đặt ở CUỐI câu so sánh 比."
+    },
+    {
+      "id": "tg-classifiers-num",
+      "order": 9,
+      "name": "Lượng từ, Số từ, Thời gian & Phương vị từ",
+      "shortName": "Lượng từ & Số từ",
+      "icon": "Hash",
+      "color": "#059669",
+      "description": "Lượng từ cơ bản & chuyên dụng, lượng từ tập hợp, động lượng từ (次/遍/趟/下), ngày giờ & 二/两, ước lượng/phân số/bội số, vị trí 半/多 và phương vị từ chỉ không gian.",
+      "goal": "Đếm, đo, chỉ vị trí, nói giờ/ngày/tỷ lệ chuẩn xác và bỏ thói quen dùng 个 cho mọi danh từ.",
+      "levelRange": "HSK1–HSK4",
+      "recommendedHsk": [
+        "HSK1",
+        "HSK2",
+        "HSK3",
+        "HSK4"
+      ],
+      "grammarCount": 8,
+      "grammarIds": [
+        "g-hsk1-08",
+        "g-cln-01",
+        "g-cln-02",
+        "g-cln-03",
+        "g-cln-04",
+        "g-cln-05",
+        "g-cln-06",
+        "g-cln-07"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "二 vs 两",
+          "summary": "Trước lượng từ dùng 两; số đếm/thứ tự/ngày tháng/hàng chục dùng 二.",
+          "grammarIds": [
+            "g-cln-01"
+          ]
+        },
+        {
+          "pair": "次 vs 遍 vs 趟 vs 下",
+          "summary": "次 số lần chung; 遍 trọn từ đầu tới cuối; 趟 chuyến đi–về; 下 động tác nhanh nhẹ.",
+          "grammarIds": [
+            "g-cln-06"
+          ]
+        },
+        {
+          "pair": "多 với số lẻ vs số chẵn",
+          "summary": "Số < 10 đặt 多 sau LT (三个多小时); số tròn chục đặt trước LT (三十多个人).",
+          "grammarIds": [
+            "g-cln-07"
+          ]
+        }
+      ],
+      "studyTip": "Học lượng từ theo hình dáng (phẳng 张, dài 条, có cán 把, xe 辆, đôi 双) để đoán trúng kể cả từ mới."
+    },
+    {
+      "id": "tg-prepositions",
+      "order": 10,
+      "name": "Giới từ hay nhầm",
+      "shortName": "Giới từ",
+      "icon": "Compass",
+      "color": "#ea580c",
+      "description": "Chuyên đề gỡ rối toàn bộ giới từ hay nhầm nhất: 从/离/到, 向/往/朝, 给/为/为了, 跟/和/与, 对/对于/关于, 按照/根据/依据, 随着/通过, 针对/作为/凭/趁/靠 và 至于/自从/出于.",
+      "goal": "Chọn chuẩn giới từ theo hướng, đối tượng, chủ đề, căn cứ và văn phong công việc–học thuật.",
+      "levelRange": "HSK2–HSK5",
+      "recommendedHsk": [
+        "HSK2",
+        "HSK3",
+        "HSK4",
+        "HSK5"
+      ],
+      "grammarCount": 9,
+      "grammarIds": [
+        "g-hsk2-09",
+        "g-prp-01",
+        "g-prp-02",
+        "g-prp-03",
+        "g-hsk4-09",
+        "g-prp-04",
+        "g-prp-05",
+        "g-hsk5-06",
+        "g-prp-06"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "对 vs 对于 vs 关于",
+          "summary": "对 chỉ đối tượng trực tiếp; 对于 trang trọng; 关于 chỉ chủ đề/làm định ngữ.",
+          "grammarIds": [
+            "g-hsk4-09",
+            "g-prp-04"
+          ]
+        },
+        {
+          "pair": "按照 vs 根据 vs 依据",
+          "summary": "按照 theo quy trình/quy định; 根据 dựa dữ kiện/dự báo; 依据 căn cứ pháp lý.",
+          "grammarIds": [
+            "g-prp-05"
+          ]
+        },
+        {
+          "pair": "自从 vs 从",
+          "summary": "自从 chỉ mốc quá khứ; 从 dùng cho cả quá khứ, hiện tại, tương lai.",
+          "grammarIds": [
+            "g-prp-06"
+          ]
+        }
+      ],
+      "studyTip": "Nhớ cấu trúc vàng: cụm giới từ [Giới từ + N] luôn đứng TRƯỚC động từ chính."
+    },
+    {
+      "id": "tg-adverbs",
+      "order": 11,
+      "name": "Phó từ sắc thái & Cặp phó từ kinh điển",
+      "shortName": "Phó từ sắc thái",
+      "icon": "Sparkles",
+      "color": "#9333ea",
+      "description": "Tất cả cặp phó từ kinh điển của đề thi HSK 2–6: 就/才, 还/再/又, 都/也/只, 已经/终于/马上/立刻, 刚/刚才, 原来/本来, 往往/经常, 几乎/差不多, 到底/究竟, 居然/竟然, 逐渐/逐步, 难免/未免, 不禁/偏偏, 一再/屡次.",
+      "goal": "Bắt trọn sắc thái chủ quan, thời gian, tần suất, khen–chê và phân biệt chính xác các từ gần nghĩa trong 选词填空.",
+      "levelRange": "HSK2–HSK6",
+      "recommendedHsk": [
+        "HSK2",
+        "HSK3",
+        "HSK4",
+        "HSK5",
+        "HSK6"
+      ],
+      "grammarCount": 11,
+      "grammarIds": [
+        "g-hsk2-01",
+        "g-hsk2-07",
+        "g-adv-01",
+        "g-adv-02",
+        "g-hsk4-05",
+        "g-hsk4-07",
+        "g-hsk4-08",
+        "g-hsk5-08",
+        "g-hsk6-04",
+        "g-hsk6-06",
+        "g-hsk6-07"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "就 vs 才",
+          "summary": "就 sớm/nhanh/thuận (đi được với 了); 才 muộn/khó (không đi với 了 cuối câu).",
+          "grammarIds": [
+            "g-hsk2-01"
+          ]
+        },
+        {
+          "pair": "再 vs 又",
+          "summary": "再 lặp lại chưa xảy ra; 又 lặp lại đã xảy ra.",
+          "grammarIds": [
+            "g-hsk2-07"
+          ]
+        },
+        {
+          "pair": "难免 vs 未免",
+          "summary": "难免 khách quan khó tránh; 未免 nhận xét nhẹ là hơi quá.",
+          "grammarIds": [
+            "g-hsk6-04"
+          ]
+        },
+        {
+          "pair": "一再/再三 vs 屡次",
+          "summary": "一再/再三 khuyên/đề nghị trung tính–tốt; 屡次 sai phạm lặp lại (tiêu cực).",
+          "grammarIds": [
+            "g-hsk6-07"
+          ]
+        }
+      ],
+      "studyTip": "Khi học phó từ HSK 4–6, luôn ghi kèm 2 nhãn: (1) Sắc thái khen/chê? (2) Vị trí trước hay sau chủ ngữ?"
+    },
+    {
+      "id": "tg-conjunctions",
+      "order": 12,
+      "name": "Liên từ & Cặp câu phức",
+      "shortName": "Liên từ & Câu phức",
+      "icon": "Link2",
+      "color": "#0284c7",
+      "description": "Đầy đủ 7 quan hệ câu phức: nhân quả (因为/由于/从而/以致), chuyển ngoặt (虽然/尽管/固然), tăng tiến (不但/不仅/甚至/何况), điều kiện (只要/只有/除非/一旦), giả thiết (如果/即使/哪怕), lựa chọn (与其…不如/宁可…也不) và phòng ngừa (以免/免得/鉴于).",
+      "goal": "Ghép câu phức chặt chẽ đúng cặp, đúng vị trí chủ ngữ và phân biệt khẩu ngữ với liên từ văn viết.",
+      "levelRange": "HSK2–HSK6",
+      "recommendedHsk": [
+        "HSK2",
+        "HSK3",
+        "HSK4",
+        "HSK5",
+        "HSK6"
+      ],
+      "grammarCount": 10,
+      "grammarIds": [
+        "g-hsk2-06",
+        "g-hsk3-09",
+        "g-cnj-01",
+        "g-hsk4-03",
+        "g-hsk4-04",
+        "g-cnj-02",
+        "g-hsk5-01",
+        "g-hsk5-02",
+        "g-hsk5-03",
+        "g-hsk6-03"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "只要…就… vs 只有…才…",
+          "summary": "只要 điều kiện đủ (dễ đạt); 只有 điều kiện cần duy nhất.",
+          "grammarIds": [
+            "g-hsk4-03"
+          ]
+        },
+        {
+          "pair": "与其…不如… vs 宁可…也不…",
+          "summary": "与其…不如 khuyên chọn B hợp lý; 宁可…也不 chấp nhận thiệt A vì nguyên tắc.",
+          "grammarIds": [
+            "g-hsk5-02"
+          ]
+        },
+        {
+          "pair": "从而 vs 以致",
+          "summary": "从而 dẫn hệ quả tích cực; 以致 dẫn hậu quả tiêu cực không mong muốn.",
+          "grammarIds": [
+            "g-hsk5-01",
+            "g-hsk6-03"
+          ]
+        }
+      ],
+      "studyTip": "Quy tắc chủ ngữ vạn năng: 2 vế CÙNG 1 chủ ngữ → đặt S TRƯỚC liên từ; 2 chủ ngữ KHÁC → đặt S SAU liên từ."
+    },
+    {
+      "id": "tg-verbs-separable",
+      "order": 13,
+      "name": "Động từ ly hợp, Trùng lặp & Năng nguyện",
+      "shortName": "Ly hợp & Năng nguyện",
+      "icon": "Repeat",
+      "color": "#ca8a04",
+      "description": "Chuyên sâu về động từ: nhóm năng nguyện (想/要/打算, 会/能/可以, 应该/必须/得/需要), trùng lặp động từ (ABAB) vs tính từ (AABB), từ ly hợp cơ bản & nâng cao (AAB, chèn thời lượng/sở hữu) và nối tiếp nhanh 一……就…….",
+      "goal": "Chấm dứt lỗi sai phổ biến nhất của người Việt với từ ly hợp, dùng chuẩn độ mạnh năng nguyện và trùng lặp tự nhiên.",
+      "levelRange": "HSK1–HSK4",
+      "recommendedHsk": [
+        "HSK1",
+        "HSK2",
+        "HSK3",
+        "HSK4"
+      ],
+      "grammarCount": 8,
+      "grammarIds": [
+        "g-vs-01",
+        "g-vs-02",
+        "g-vs-04",
+        "g-hsk3-05",
+        "g-vs-03",
+        "g-vs-05",
+        "g-vs-07",
+        "g-vs-06"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "会 vs 能 vs 可以",
+          "summary": "会 kỹ năng học được/dự đoán; 能 điều kiện khách quan; 可以 cho phép/đề xuất.",
+          "grammarIds": [
+            "g-vs-02"
+          ]
+        },
+        {
+          "pair": "ABAB (V) vs AABB (Adj) vs AAB (Ly hợp)",
+          "summary": "休息休息 (động từ), 干干净净 (tính từ), 聊聊天 (từ ly hợp).",
+          "grammarIds": [
+            "g-vs-04",
+            "g-vs-05",
+            "g-vs-06"
+          ]
+        }
+      ],
+      "studyTip": "Gặp từ ly hợp có tân ngữ người (gặp anh ấy, giận cô ấy), luôn kéo người ra trước bằng 跟/为/给 hoặc chèn sở hữu vào giữa (帮他的忙)."
+    },
+    {
+      "id": "tg-advanced-written",
+      "order": 14,
+      "name": "Văn viết, Cấu trúc cố định HSK 4–6 & Tu từ",
+      "shortName": "Văn viết & Tu từ",
+      "icon": "BookOpenCheck",
+      "color": "#334155",
+      "description": "Kho cấu trúc cố định & tu từ nâng cao điểm số HSK 4–6: 是……的 nhấn mạnh, 对…来说/在…看来/在…方面, 以…为…/由…组成/为…而…, 一方面…另一方面…, hư từ văn ngôn 之/所/而, động từ công văn 予以/得以/加以/足以, tổng kết 反之/况且/则 và tu từ 何尝/岂不/无不/莫过于.",
+      "goal": "Đọc hiểu nhanh báo chí–văn bản chính thức và viết bài nghị luận HSK 5–6 súc tích, mạch lạc, đúng văn phong.",
+      "levelRange": "HSK2–HSK6",
+      "recommendedHsk": [
+        "HSK4",
+        "HSK5",
+        "HSK6"
+      ],
+      "grammarCount": 11,
+      "grammarIds": [
+        "g-hsk2-08",
+        "g-advw-01",
+        "g-hsk5-09",
+        "g-advw-02",
+        "g-advw-03",
+        "g-hsk6-01",
+        "g-hsk6-02",
+        "g-hsk6-05",
+        "g-hsk6-08",
+        "g-hsk6-09",
+        "g-advw-04"
+      ],
+      "confusablePairs": [
+        {
+          "pair": "对……来说 vs 在……看来",
+          "summary": "对…来说 từ hoàn cảnh/lợi ích chủ thể; 在…看来 từ góc nhìn nhận định.",
+          "grammarIds": [
+            "g-advw-01"
+          ]
+        },
+        {
+          "pair": "予以/加以 vs 得以",
+          "summary": "予以/加以 tác động lên tân ngữ; 得以 chủ ngữ có cơ hội đạt kết quả tốt.",
+          "grammarIds": [
+            "g-hsk6-05"
+          ]
+        },
+        {
+          "pair": "何尝不 vs 岂不",
+          "summary": "何尝不 khẳng định đồng cảm ('đâu phải không'); 岂不 kết luận hiển nhiên ('há chẳng… sao').",
+          "grammarIds": [
+            "g-advw-04"
+          ]
+        }
+      ],
+      "studyTip": "Học theo 'cụm đóng băng' 4–6 chữ nguyên vẹn để vừa đọc lướt nhanh vừa áp dụng thẳng vào bài viết."
+    }
+  ],
+  "meta": {
+    "version": 2,
+    "topicCount": 14,
+    "totalGrammarPoints": 124,
+    "preservedV1Ids": 54,
+    "newGrammarPoints": 70,
+    "generatedAt": "2026-12-26T06:24:45Z"
+  }
+}

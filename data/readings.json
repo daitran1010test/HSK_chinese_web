@@ -1,0 +1,3506 @@
+{
+  "meta": {
+    "version": 1,
+    "totalArticles": 24,
+    "totalSentences": 195,
+    "totalClozeBlanks": 92,
+    "totalQuestions": 51,
+    "levelCounts": {
+      "HSK1": 4,
+      "HSK2": 4,
+      "HSK3": 4,
+      "HSK4": 4,
+      "HSK5": 4,
+      "HSK6": 2,
+      "HSK7-9": 2
+    },
+    "generatedAt": "2026-12-26T07:08:39.971276Z",
+    "copyrightNote": "Toàn bộ 24 bài đọc/hội thoại/bài luận được biên soạn gốc 100% phục vụ học tập trên Hán Ngữ HSK Studio, không sao chép nguyên văn nguồn trả phí."
+  },
+  "articles": [
+    {
+      "id": "r-hsk1-01",
+      "level": "HSK1",
+      "levelNum": 1,
+      "type": "dialogue",
+      "topicId": "greeting-comm",
+      "title": "你好，我是小明",
+      "titlePinyin": "Nǐ hǎo, wǒ shì Xiǎomíng",
+      "titleVi": "Xin chào, tôi là Tiểu Minh",
+      "estimatedMinutes": 2,
+      "summaryVi": "Tiểu Minh và An Na gặp nhau lần đầu ở trường, chào hỏi và giới thiệu tên, quốc tịch, nghề nghiệp.",
+      "grammarIds": [
+        "g-hsk1-01",
+        "g-hsk1-04",
+        "g-hsk1-05"
+      ],
+      "keyVocab": [
+        "你好",
+        "名字",
+        "学生",
+        "老师",
+        "朋友",
+        "认识",
+        "高兴"
+      ],
+      "sentences": [
+        {
+          "speaker": "A",
+          "hanzi": "你好！请问，你叫什么名字？",
+          "pinyin": "Nǐ hǎo! Qǐngwèn, nǐ jiào shénme míngzi?",
+          "vi": "Xin chào! Cho hỏi bạn tên là gì?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你好！我叫安娜，我是越南人。",
+          "pinyin": "Nǐ hǎo! Wǒ jiào Ānnà, wǒ shì Yuènánrén.",
+          "vi": "Xin chào! Tôi tên là An Na, tôi là người Việt Nam."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我叫小明，我是中国人。你是学生吗？",
+          "pinyin": "Wǒ jiào Xiǎomíng, wǒ shì Zhōngguórén. Nǐ shì xuéshēng ma?",
+          "vi": "Tôi tên là Tiểu Minh, tôi là người Trung Quốc. Bạn là học sinh phải không?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对，我是大学生，在这儿学习汉语。",
+          "pinyin": "Duì, wǒ shì dàxuéshēng, zài zhèr xuéxí Hànyǔ.",
+          "vi": "Đúng rồi, tôi là sinh viên đại học, học tiếng Trung ở đây."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "太好了！我也学汉语，认识你很高兴。",
+          "pinyin": "Tài hǎo le! Wǒ yě xué Hànyǔ, rènshi nǐ hěn gāoxìng.",
+          "vi": "Tuyệt quá! Tôi cũng học tiếng Trung, rất vui được quen bạn."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "认识你我也很高兴，我们是好朋友吧！",
+          "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng, wǒmen shì hǎo péngyou ba!",
+          "vi": "Tôi cũng rất vui được quen bạn, chúng mình làm bạn tốt nhé!"
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 0,
+          "target": "名字",
+          "options": [
+            "名字",
+            "苹果",
+            "医院",
+            "天气"
+          ],
+          "hint": "danh từ chỉ tên gọi của một người",
+          "explanation": "Cụm cố định '你叫什么名字？' dùng để hỏi tên người đối diện."
+        },
+        {
+          "sentenceIndex": 2,
+          "target": "学生",
+          "options": [
+            "学生",
+            "米饭",
+            "桌子",
+            "椅子"
+          ],
+          "hint": "danh từ chỉ người đi học",
+          "explanation": "'你是学生吗？' là câu hỏi có/không về nghề nghiệp/vai trò là học sinh."
+        },
+        {
+          "sentenceIndex": 4,
+          "target": "高兴",
+          "options": [
+            "高兴",
+            "便宜",
+            "漂亮",
+            "冷"
+          ],
+          "hint": "tính từ chỉ tâm trạng vui vẻ",
+          "explanation": "'认识你很高兴' là câu xã giao kinh điển khi mới làm quen."
+        }
+      ],
+      "questions": [
+        {
+          "question": "安娜是哪国人？",
+          "options": [
+            "越南人",
+            "中国人",
+            "美国人",
+            "日本人"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ở câu 2, An Na tự giới thiệu: '我是越南人。'"
+        },
+        {
+          "question": "小明和安娜都在做什么？",
+          "options": [
+            "在医院工作",
+            "学习汉语",
+            "买水果",
+            "在家做饭"
+          ],
+          "answerIndex": 1,
+          "explanation": "An Na nói '在这儿学习汉语', còn Tiểu Minh đáp '我也学汉语'."
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo phong cách hội thoại nhập môn HSK 1"
+    },
+    {
+      "id": "r-hsk1-02",
+      "level": "HSK1",
+      "levelNum": 1,
+      "type": "dialogue",
+      "topicId": "shopping-money",
+      "title": "这个苹果多少钱",
+      "titlePinyin": "Zhège píngguǒ duōshao qián",
+      "titleVi": "Quả táo này bao nhiêu tiền",
+      "estimatedMinutes": 2,
+      "summaryVi": "Đoạn hội thoại ngắn khi đi mua táo và trà ở cửa hàng, hỏi giá cả và số lượng.",
+      "grammarIds": [
+        "g-hsk1-05",
+        "g-hsk1-08",
+        "g-hsk1-09"
+      ],
+      "keyVocab": [
+        "苹果",
+        "多少",
+        "钱",
+        "买",
+        "块",
+        "茶",
+        "谢谢"
+      ],
+      "sentences": [
+        {
+          "speaker": "A",
+          "hanzi": "你好，请问你想买什么？",
+          "pinyin": "Nǐ hǎo, qǐngwèn nǐ xiǎng mǎi shénme?",
+          "vi": "Xin chào, xin hỏi bạn muốn mua gì?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我想买苹果。这个苹果多少钱？",
+          "pinyin": "Wǒ xiǎng mǎi píngguǒ. Zhège píngguǒ duōshao qián?",
+          "vi": "Tôi muốn mua táo. Quả táo này bao nhiêu tiền?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "一个五块钱，你要几个？",
+          "pinyin": "Yí gè wǔ kuài qián, nǐ yào jǐ gè?",
+          "vi": "Một quả năm tệ, bạn lấy mấy quả?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我要三个苹果，还想买一瓶茶。",
+          "pinyin": "Wǒ yào sān gè píngguǒ, hái xiǎng mǎi yì píng chá.",
+          "vi": "Tôi lấy ba quả táo, và muốn mua thêm một chai trà."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "好的，苹果十五块，茶四块，一共十九块。",
+          "pinyin": "Hǎo de, píngguǒ shíwǔ kuài, chá sì kuài, yígòng shíjiǔ kuài.",
+          "vi": "Được rồi, táo mười lăm tệ, trà bốn tệ, tổng cộng mười chín tệ."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "给你二十块，谢谢！",
+          "pinyin": "Gěi nǐ èrshí kuài, xièxie!",
+          "vi": "Gửi bạn hai mươi tệ, cảm ơn!"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "不客气，找你一块钱，再见！",
+          "pinyin": "Bú kèqi, zhǎo nǐ yí kuài qián, zàijiàn!",
+          "vi": "Không có gì, thối lại bạn một tệ, tạm biệt!"
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 1,
+          "target": "多少",
+          "options": [
+            "几",
+            "多少",
+            "什么",
+            "哪儿"
+          ],
+          "hint": "đại từ nghi vấn hỏi giá tiền",
+          "explanation": "Khi hỏi giá tiền, ta luôn dùng cụm '多少钱' (không dùng '几钱')."
+        },
+        {
+          "sentenceIndex": 3,
+          "target": "苹果",
+          "options": [
+            "杯子",
+            "电视",
+            "苹果",
+            "椅子"
+          ],
+          "hint": "tên một loại trái cây màu đỏ",
+          "explanation": "Khách hàng nói rõ '我要三个苹果' (tôi lấy ba quả táo)."
+        },
+        {
+          "sentenceIndex": 6,
+          "target": "一块钱",
+          "options": [
+            "三块钱",
+            "十块钱",
+            "一块钱",
+            "五块钱"
+          ],
+          "hint": "số tiền thối lại: 20 - 19",
+          "explanation": "Tổng cộng 19 tệ, đưa 20 tệ nên người bán thối lại 1 tệ ('一块钱')."
+        }
+      ],
+      "questions": [
+        {
+          "question": "一个苹果多少钱？",
+          "options": [
+            "四块",
+            "十五块",
+            "五块",
+            "十九块"
+          ],
+          "answerIndex": 2,
+          "explanation": "Người bán nói ở câu 3: '一个五块钱。'"
+        },
+        {
+          "question": "买苹果和茶一共花了多少钱？",
+          "options": [
+            "十五块",
+            "二十块",
+            "四块",
+            "十九块"
+          ],
+          "answerIndex": 3,
+          "explanation": "15 tệ táo + 4 tệ trà = 19 tệ ('一共十九块')."
+        },
+        {
+          "question": "客人一共买了多少苹果？",
+          "options": [
+            "三个",
+            "一个",
+            "两个",
+            "四个"
+          ],
+          "answerIndex": 0,
+          "explanation": "Khách nói '我要三个苹果'."
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo phong cách hội thoại mua sắm HSK 1"
+    },
+    {
+      "id": "r-hsk1-03",
+      "level": "HSK1",
+      "levelNum": 1,
+      "type": "story",
+      "topicId": "home-living",
+      "title": "我的一天",
+      "titlePinyin": "Wǒ de yì tiān",
+      "titleVi": "Một ngày của tôi",
+      "estimatedMinutes": 2,
+      "summaryVi": "Nhật ký ngắn miêu tả lịch sinh hoạt hàng ngày từ sáng đến tối của một học sinh.",
+      "grammarIds": [
+        "g-hsk1-07",
+        "g-hsk1-06",
+        "g-cln-01"
+      ],
+      "keyVocab": [
+        "早上",
+        "起床",
+        "学校",
+        "教室",
+        "汉字",
+        "晚饭",
+        "睡觉",
+        "晚上"
+      ],
+      "sentences": [
+        {
+          "hanzi": "我每天早上七点起床，八点去学校。",
+          "pinyin": "Wǒ měitiān zǎoshang qī diǎn qǐchuáng, bā diǎn qù xuéxiào.",
+          "vi": "Mỗi ngày tôi thức dậy lúc 7 giờ sáng, 8 giờ đi đến trường."
+        },
+        {
+          "hanzi": "中午十二点，我和同学在学校吃饭。",
+          "pinyin": "Zhōngwǔ shí'èr diǎn, wǒ hé tóngxué zài xuéxiào chīfàn.",
+          "vi": "12 giờ trưa, tôi và bạn học ăn cơm ở trường."
+        },
+        {
+          "hanzi": "下午两点，我在教室里看书、写汉字。",
+          "pinyin": "Xiàwǔ liǎng diǎn, wǒ zài jiàoshì lǐ kànshū, xiě Hànzì.",
+          "vi": "2 giờ chiều, tôi đọc sách và viết chữ Hán trong lớp học."
+        },
+        {
+          "hanzi": "下午五点，我坐公共汽车回家。",
+          "pinyin": "Xiàwǔ wǔ diǎn, wǒ zuò gōnggòng qìchē huíjiā.",
+          "vi": "5 giờ chiều, tôi đi xe buýt về nhà."
+        },
+        {
+          "hanzi": "晚上七点，我吃晚饭，然后看电视。",
+          "pinyin": "Wǎnshang qī diǎn, wǒ chī wǎnfàn, ránhòu kàn diànshì.",
+          "vi": "7 giờ tối, tôi ăn tối, sau đó xem tivi."
+        },
+        {
+          "hanzi": "晚上十点半，我睡觉，明天见！",
+          "pinyin": "Wǎnshang shí diǎn bàn, wǒ shuìjiào, míngtiān jiàn!",
+          "vi": "10 giờ rưỡi tối, tôi đi ngủ, hẹn gặp ngày mai!"
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 0,
+          "target": "学校",
+          "options": [
+            "饭馆",
+            "学校",
+            "医院",
+            "商店"
+          ],
+          "hint": "nơi học sinh đến học mỗi ngày",
+          "explanation": "Buổi sáng học sinh đi đến trường: '去学校'."
+        },
+        {
+          "sentenceIndex": 2,
+          "target": "两",
+          "options": [
+            "二",
+            "两",
+            "十",
+            "半"
+          ],
+          "hint": "cách nói số 2 trước '点' (giờ)",
+          "explanation": "Trước lượng từ hoặc '点' chỉ giờ phải dùng '两' thay cho '二' ('两点')."
+        },
+        {
+          "sentenceIndex": 4,
+          "target": "看电视",
+          "options": [
+            "去上班",
+            "看电视",
+            "买苹果",
+            "坐飞机"
+          ],
+          "hint": "hoạt động thư giãn ở nhà sau bữa tối",
+          "explanation": "Sau khi ăn tối lúc 7 giờ tối, tác giả xem tivi ('看电视')."
+        },
+        {
+          "sentenceIndex": 5,
+          "target": "睡觉",
+          "options": [
+            "起床",
+            "吃饭",
+            "读书",
+            "睡觉"
+          ],
+          "hint": "hành động lúc 10 giờ rưỡi tối",
+          "explanation": "10 giờ rưỡi tối là giờ đi ngủ ('睡觉')."
+        }
+      ],
+      "questions": [
+        {
+          "question": "“我”中午在哪里吃饭？",
+          "options": [
+            "在家里",
+            "在学校",
+            "在商店",
+            "在医院"
+          ],
+          "answerIndex": 1,
+          "explanation": "Câu 2 ghi rõ: '中午十二点，我和同学在学校吃饭。'"
+        },
+        {
+          "question": "“我”怎么回家？",
+          "options": [
+            "走路回家",
+            "坐出租车",
+            "坐公共汽车",
+            "坐火车"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu 4 nói: '下午五点，我坐公共汽车回家。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề thời gian và sinh hoạt HSK 1"
+    },
+    {
+      "id": "r-hsk1-04",
+      "level": "HSK1",
+      "levelNum": 1,
+      "type": "dialogue",
+      "topicId": "family-people",
+      "title": "我的家人",
+      "titlePinyin": "Wǒ de jiārén",
+      "titleVi": "Người thân trong gia đình tôi",
+      "estimatedMinutes": 2,
+      "summaryVi": "Hai người bạn trò chuyện về số thành viên trong gia đình và công việc của bố mẹ.",
+      "grammarIds": [
+        "g-wo-01",
+        "g-hsk1-02",
+        "g-hsk1-03"
+      ],
+      "keyVocab": [
+        "家",
+        "爸爸",
+        "妈妈",
+        "医生",
+        "工作",
+        "狗",
+        "可爱"
+      ],
+      "sentences": [
+        {
+          "speaker": "A",
+          "hanzi": "你家有几口人？",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "vi": "Nhà bạn có mấy người?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我家有四口人：爸爸、妈妈、姐姐和我。",
+          "pinyin": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, jiějie hé wǒ.",
+          "vi": "Nhà tôi có bốn người: bố, mẹ, chị gái và tôi."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你爸爸和妈妈在哪儿工作？",
+          "pinyin": "Nǐ bàba hé māma zài nǎr gōngzuò?",
+          "vi": "Bố và mẹ bạn làm việc ở đâu?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我爸爸是医生，在医院工作。妈妈不是医生，她是老师。",
+          "pinyin": "Wǒ bàba shì yīshēng, zài yīyuàn gōngzuò. Māma bú shì yīshēng, tā shì lǎoshī.",
+          "vi": "Bố tôi là bác sĩ, làm ở bệnh viện. Mẹ không phải bác sĩ, mẹ là giáo viên."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你们家有小猫或者小狗吗？",
+          "pinyin": "Nǐmen jiā yǒu xiǎomāo huòzhě xiǎogǒu ma?",
+          "vi": "Nhà bạn có nuôi mèo con hay chó con không?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有！我们有一只小狗，它很可爱，我们都喜欢它。",
+          "pinyin": "Yǒu! Wǒmen yǒu yì zhī xiǎogǒu, tā hěn kě'ài, wǒmen dōu xǐhuan tā.",
+          "vi": "Có chứ! Chúng tôi có một chú chó nhỏ, nó rất đáng yêu, cả nhà đều thích nó."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 0,
+          "target": "口",
+          "options": [
+            "本",
+            "口",
+            "杯",
+            "块"
+          ],
+          "hint": "lượng từ chuyên dùng đếm số người trong gia đình",
+          "explanation": "Hỏi số thành viên trong gia đình thường dùng lượng từ '口': '几口人'."
+        },
+        {
+          "sentenceIndex": 3,
+          "target": "医院",
+          "options": [
+            "饭馆",
+            "医院",
+            "机场",
+            "学校"
+          ],
+          "hint": "nơi làm việc của bác sĩ",
+          "explanation": "Bố là bác sĩ ('医生') nên làm việc ở bệnh viện ('医院')."
+        },
+        {
+          "sentenceIndex": 5,
+          "target": "喜欢",
+          "options": [
+            "认识",
+            "喜欢",
+            "睡觉",
+            "喝酒"
+          ],
+          "hint": "động từ chỉ cảm xúc yêu thích",
+          "explanation": "Chú chó rất đáng yêu nên cả nhà đều thích nó ('都喜欢它')."
+        }
+      ],
+      "questions": [
+        {
+          "question": "B 的妈妈做什么工作？",
+          "options": [
+            "医生",
+            "学生",
+            "司机",
+            "老师"
+          ],
+          "answerIndex": 3,
+          "explanation": "B nói rõ: '妈妈不是医生，她是老师。'"
+        },
+        {
+          "question": "B 家一共养了什么宠物？",
+          "options": [
+            "一只小狗",
+            "一只小猫",
+            "两只小狗",
+            "没有宠物"
+          ],
+          "answerIndex": 0,
+          "explanation": "Câu cuối nói: '我们有一只小狗，它很可爱。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề gia đình HSK 1"
+    },
+    {
+      "id": "r-hsk2-01",
+      "level": "HSK2",
+      "levelNum": 2,
+      "type": "dialogue",
+      "topicId": "food-drink",
+      "title": "在饭馆点菜",
+      "titlePinyin": "Zài fànguǎn diǎncài",
+      "titleVi": "Gọi món trong nhà hàng",
+      "estimatedMinutes": 3,
+      "summaryVi": "Hai người bạn đến nhà hàng Trung Quốc, xem thực đơn, gọi món ngon và yêu cầu ít cay.",
+      "grammarIds": [
+        "g-hsk2-04",
+        "g-hsk2-05",
+        "g-vs-02"
+      ],
+      "keyVocab": [
+        "菜单",
+        "好吃",
+        "米饭",
+        "面条",
+        "服务员",
+        "鸡蛋",
+        "便宜"
+      ],
+      "sentences": [
+        {
+          "speaker": "A",
+          "hanzi": "服务员，请给我们看一下菜单。",
+          "pinyin": "Fúwùyuán, qǐng gěi wǒmen kàn yíxià càidān.",
+          "vi": "Phục vụ ơi, cho chúng tôi xem thực đơn một chút."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "好的，您二位想点什么菜？",
+          "pinyin": "Hǎo de, nín èrwèi xiǎng diǎn shénme cài?",
+          "vi": "Vâng ạ, hai quý khách muốn gọi món gì ạ?"
+        },
+        {
+          "speaker": "A",
+          "hanzi": "这家饭馆的牛肉面比米饭更有名，我们点一碗牛肉面吧。",
+          "pinyin": "Zhè jiā fànguǎn de niúròumiàn bǐ mǐfàn gèng yǒumíng, wǒmen diǎn yì wǎn niúròumiàn ba.",
+          "vi": "Mì bò của quán này nổi tiếng hơn cơm đấy, chúng mình gọi một tô mì bò nhé."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "没问题，我们的西红柿炒鸡蛋也很好吃，而且不贵。",
+          "pinyin": "Méi wèntí, wǒmen de xīhóngshì chǎo jīdàn yě hěn hǎochī, érqiě bú guì.",
+          "vi": "Không vấn đề ạ, món cà chua xào trứng của quán cũng rất ngon mà lại không đắt."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "太好了，那就再来一盘西红柿炒鸡蛋和两碗米饭。",
+          "pinyin": "Tài hǎo le, nà jiù zài lái yì pán xīhóngshì chǎo jīdàn hé liǎng wǎn mǐfàn.",
+          "vi": "Tuyệt quá, vậy cho thêm một đĩa cà chua xào trứng và hai bát cơm nữa."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "请问菜要放辣吗？我们这里可以少放一点儿。",
+          "pinyin": "Qǐngwèn cài yào fàng là ma? Wǒmen zhèlǐ kěyǐ shǎo fàng yìdiǎnr.",
+          "vi": "Xin hỏi món ăn có cho cay không ạ? Quán có thể cho ít cay một chút."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "请别放太辣，谢谢你！",
+          "pinyin": "Qǐng bié fàng tài là, xièxie nǐ!",
+          "vi": "Xin đừng cho cay quá nhé, cảm ơn bạn!"
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 0,
+          "target": "菜单",
+          "options": [
+            "菜单",
+            "报纸",
+            "词典",
+            "地图"
+          ],
+          "hint": "quyển danh sách các món ăn ở nhà hàng",
+          "explanation": "Vào nhà hàng để gọi món ta cần xin xem thực đơn ('菜单')."
+        },
+        {
+          "sentenceIndex": 2,
+          "target": "比",
+          "options": [
+            "和",
+            "比",
+            "在",
+            "从"
+          ],
+          "hint": "giới từ dùng trong câu so sánh hơn",
+          "explanation": "Cấu trúc so sánh hơn 'A 比 B 更 + tính từ'."
+        },
+        {
+          "sentenceIndex": 4,
+          "target": "米饭",
+          "options": [
+            "电影",
+            "米饭",
+            "雨伞",
+            "电脑"
+          ],
+          "hint": "món ăn chính nấu từ gạo",
+          "explanation": "Lượng từ '两碗' (hai bát) đi với món cơm ('米饭')."
+        },
+        {
+          "sentenceIndex": 6,
+          "target": "别",
+          "options": [
+            "很",
+            "再",
+            "别",
+            "刚"
+          ],
+          "hint": "phó từ phủ định dùng để khuyên/nhắc đừng làm gì",
+          "explanation": "'别放太辣' nghĩa là đừng cho cay quá."
+        }
+      ],
+      "questions": [
+        {
+          "question": "这家饭馆什么菜最有名？",
+          "options": [
+            "米饭",
+            "牛肉面",
+            "鱼汤",
+            "包子"
+          ],
+          "answerIndex": 1,
+          "explanation": "Khách A nói: '这家饭馆的牛肉面比米饭更有名'."
+        },
+        {
+          "question": "客人希望菜怎么做？",
+          "options": [
+            "多放辣",
+            "多放糖",
+            "别放太辣",
+            "凉一点儿"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ở câu cuối, khách dặn: '请别放太辣'."
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo phong cách giao tiếp nhà hàng HSK 2"
+    },
+    {
+      "id": "r-hsk2-02",
+      "level": "HSK2",
+      "levelNum": 2,
+      "type": "dialogue",
+      "topicId": "travel-transport",
+      "title": "去火车站怎么走",
+      "titlePinyin": "Qù huǒchēzhàn zěnme zǒu",
+      "titleVi": "Đi ga tàu hỏa thế nào",
+      "estimatedMinutes": 3,
+      "summaryVi": "Một du khách hỏi đường đến ga tàu hỏa và được người dân chỉ dẫn tận tình.",
+      "grammarIds": [
+        "g-hsk2-09",
+        "g-prp-01",
+        "g-cln-03"
+      ],
+      "keyVocab": [
+        "火车站",
+        "前面",
+        "右边",
+        "地铁",
+        "远",
+        "分钟",
+        "走路"
+      ],
+      "sentences": [
+        {
+          "speaker": "A",
+          "hanzi": "请问，从这儿去火车站怎么走？",
+          "pinyin": "Qǐngwèn, cóng zhèr qù huǒchēzhàn zěnme zǒu?",
+          "vi": "Xin hỏi, từ đây đi đến ga tàu hỏa đi đường nào ạ?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "火车站离这儿不太远，走路大概要十五分钟。",
+          "pinyin": "Huǒchēzhàn lí zhèr bú tài yuǎn, zǒulù dàgài yào shíwǔ fēnzhōng.",
+          "vi": "Ga tàu cách đây không xa lắm, đi bộ khoảng 15 phút."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "我应该往哪边走？",
+          "pinyin": "Wǒ yīnggāi wǎng nǎbiān zǒu?",
+          "vi": "Tôi nên đi về phía nào ạ?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "你先一直往前走，看到红绿灯以后往右拐。",
+          "pinyin": "Nǐ xiān yìzhí wǎng qián zǒu, kàndào hónglǜdēng yǐhòu wǎng yòu guǎi.",
+          "vi": "Trước tiên bạn cứ đi thẳng về phía trước, thấy đèn giao thông thì rẽ phải."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "右拐以后还有多远？",
+          "pinyin": "Yòu guǎi yǐhòu hái yǒu duō yuǎn?",
+          "vi": "Sau khi rẽ phải thì còn bao xa nữa ạ?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "再走两百米就能看到，就在一家银行的旁边。",
+          "pinyin": "Zài zǒu liǎngbǎi mǐ jiù néng kàndào, jiù zài yì jiā yínháng de pángbiān.",
+          "vi": "Đi thêm hai trăm mét nữa là thấy, nằm ngay cạnh một ngân hàng."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "如果时间不多，我也可以坐地铁吗？",
+          "pinyin": "Rúguǒ shíjiān bù duō, wǒ yě kěyǐ zuò dìtiě ma?",
+          "vi": "Nếu không có nhiều thời gian, tôi cũng có thể đi tàu điện ngầm chứ?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "可以，前面左边就是地铁站，坐两站就到了。",
+          "pinyin": "Kěyǐ, qiánmiàn zuǒbiān jiù shì dìtiězhàn, zuò liǎng zhàn jiù dào le.",
+          "vi": "Được chứ, phía trước bên trái chính là ga tàu điện ngầm, đi hai trạm là tới."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 1,
+          "target": "离",
+          "options": [
+            "从",
+            "离",
+            "向",
+            "在"
+          ],
+          "hint": "giới từ diễn tả khoảng cách giữa hai địa điểm",
+          "explanation": "Cấu trúc chuẩn nói khoảng cách là 'A 离 B + 远/近'."
+        },
+        {
+          "sentenceIndex": 3,
+          "target": "往右拐",
+          "options": [
+            "往左拐",
+            "往右拐",
+            "往前走",
+            "往回走"
+          ],
+          "hint": "hướng rẽ sau khi thấy đèn giao thông",
+          "explanation": "Người chỉ đường dặn thấy đèn đỏ/xanh thì rẽ phải ('往右拐')."
+        },
+        {
+          "sentenceIndex": 5,
+          "target": "旁边",
+          "options": [
+            "旁边",
+            "颜色",
+            "问题",
+            "天气"
+          ],
+          "hint": "phương vị từ nghĩa là 'bên cạnh'",
+          "explanation": "'银行的旁边' là bên cạnh ngân hàng."
+        },
+        {
+          "sentenceIndex": 7,
+          "target": "地铁站",
+          "options": [
+            "图书馆",
+            "电影院",
+            "地铁站",
+            "办公室"
+          ],
+          "hint": "nơi đón tàu điện ngầm",
+          "explanation": "Để đi tàu điện ngầm ('坐地铁'), cần tới ga tàu điện ngầm ('地铁站')."
+        }
+      ],
+      "questions": [
+        {
+          "question": "从这儿走路去火车站大概要多长时间？",
+          "options": [
+            "五分钟",
+            "十分钟",
+            "三十分钟",
+            "十五分钟"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu 2 nói rõ: '走路大概要十五分钟。'"
+        },
+        {
+          "question": "火车站在什么地方？",
+          "options": [
+            "在银行旁边",
+            "在学校对面",
+            "在公园里面",
+            "在医院后面"
+          ],
+          "answerIndex": 0,
+          "explanation": "Câu 6 cho biết: '就在一家银行的旁边。'"
+        },
+        {
+          "question": "坐地铁去火车站需要坐几站？",
+          "options": [
+            "三站",
+            "两站",
+            "四站",
+            "五站"
+          ],
+          "answerIndex": 1,
+          "explanation": "Câu cuối nói: '坐两站就到了。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề hỏi đường và giao thông HSK 2"
+    },
+    {
+      "id": "r-hsk2-03",
+      "level": "HSK2",
+      "levelNum": 2,
+      "type": "story",
+      "topicId": "nature-weather",
+      "title": "周末的天气和旅行",
+      "titlePinyin": "Zhōumò de tiānqì hé lǚxíng",
+      "titleVi": "Thời tiết cuối tuần và chuyến du lịch",
+      "estimatedMinutes": 3,
+      "summaryVi": "Tiểu Vân dự định đi du lịch núi nhưng trời bỗng mưa nên đổi kế hoạch đi thăm bảo tàng.",
+      "grammarIds": [
+        "g-hsk2-06",
+        "g-hsk2-02",
+        "g-asp-02"
+      ],
+      "keyVocab": [
+        "天气",
+        "下雨",
+        "旅行",
+        "打算",
+        "博物馆",
+        "照片",
+        "快乐"
+      ],
+      "sentences": [
+        {
+          "hanzi": "这周六，小云本来打算和家人一起去爬山。",
+          "pinyin": "Zhè zhōuliù, Xiǎoyún běnlái dǎsuàn hé jiārén yìqǐ qù páshān.",
+          "vi": "Thứ bảy tuần này, Tiểu Vân vốn định cùng gia đình đi leo núi."
+        },
+        {
+          "hanzi": "可是星期五晚上，天气预报说明天快要下雨了。",
+          "pinyin": "Kěshì xīngqīwǔ wǎnshang, tiānqì yùbào shuō míngtiān kuàiyào xiàyǔ le.",
+          "vi": "Nhưng tối thứ sáu, dự báo thời tiết nói ngày mai sắp có mưa."
+        },
+        {
+          "hanzi": "因为山下风很大，道路又滑，所以他们决定不爬山了。",
+          "pinyin": "Yīnwèi shānxià fēng hěn dà, dàolù yòu huá, suǒyǐ tāmen juédìng bù páshān le.",
+          "vi": "Vì dưới chân núi gió rất to, đường lại trơn nên họ quyết định không leo núi nữa."
+        },
+        {
+          "hanzi": "星期六早上，虽然外面下着小雨，但是他们的心情依然很好。",
+          "pinyin": "Xīngqīliù zǎoshang, suīrán wàimiàn xiàzhe xiǎoyǔ, dànshì tāmen de xīnqíng yīrán hěn hǎo.",
+          "vi": "Sáng thứ bảy, tuy bên ngoài đang mưa phùn nhưng tâm trạng của họ vẫn rất vui."
+        },
+        {
+          "hanzi": "妈妈说：“我们没去过市里的博物馆，今天去看看吧！”",
+          "pinyin": "Māma shuō: “Wǒmen méi qùguo shì lǐ de bówùguǎn, jīntiān qù kànkan ba!”",
+          "vi": "Mẹ nói: “Chúng ta chưa từng đi bảo tàng thành phố, hôm nay đi xem nhé!”"
+        },
+        {
+          "hanzi": "在博物馆里，小云拍了很多好看的照片，也学到了新知识。",
+          "pinyin": "Zài bówùguǎn lǐ, Xiǎoyún pāile hěn duō hǎokàn de zhàopiàn, yě xuédàole xīn zhīshi.",
+          "vi": "Trong bảo tàng, Tiểu Vân chụp rất nhiều bức ảnh đẹp và học thêm nhiều kiến thức mới."
+        },
+        {
+          "hanzi": "虽然没有去爬山，但是这真是一次快乐的旅行。",
+          "pinyin": "Suīrán méiyǒu qù páshān, dànshì zhè zhēn shì yí cì kuàilè de lǚxíng.",
+          "vi": "Tuy không đi leo núi nhưng đây quả là một chuyến đi thật vui vẻ."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 2,
+          "target": "所以",
+          "options": [
+            "但是",
+            "所以",
+            "而且",
+            "因为"
+          ],
+          "hint": "liên từ chỉ kết quả đi kèm với '因为'",
+          "explanation": "Cặp liên từ nguyên nhân - kết quả: '因为……，所以……'."
+        },
+        {
+          "sentenceIndex": 3,
+          "target": "虽然",
+          "options": [
+            "如果",
+            "虽然",
+            "因为",
+            "或者"
+          ],
+          "hint": "liên từ mở đầu mệnh đề nhượng bộ đi với '但是'",
+          "explanation": "Cặp liên từ tương phản: '虽然……，但是……'."
+        },
+        {
+          "sentenceIndex": 4,
+          "target": "过",
+          "options": [
+            "了",
+            "着",
+            "过",
+            "的"
+          ],
+          "hint": "trợ từ động thái chỉ trải nghiệm từng làm gì",
+          "explanation": "'没去过' diễn đạt chưa từng đến nơi đó lần nào."
+        },
+        {
+          "sentenceIndex": 5,
+          "target": "照片",
+          "options": [
+            "衣服",
+            "照片",
+            "咖啡",
+            "苹果"
+          ],
+          "hint": "thứ bạn chụp lại bằng máy ảnh/điện thoại",
+          "explanation": "Động từ '拍' (chụp) đi cùng tân ngữ '照片' (ảnh)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "小云一家为什么没有去爬山？",
+          "options": [
+            "因为太累了",
+            "因为要工作",
+            "因为下雨风大",
+            "因为找不到路"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu 2–3 nêu lý do: sắp mưa, gió lớn và đường trơn."
+        },
+        {
+          "question": "他们最后去了哪里？",
+          "options": [
+            "去电影院",
+            "去火车站",
+            "去饭馆",
+            "去博物馆"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu 5–6 kể rằng họ đã đi tham quan bảo tàng thành phố ('市里的博物馆')."
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề thời tiết và du lịch HSK 2"
+    },
+    {
+      "id": "r-hsk2-04",
+      "level": "HSK2",
+      "levelNum": 2,
+      "type": "story",
+      "topicId": "sport-leisure",
+      "title": "愉快的周末",
+      "titlePinyin": "Yúkuài de zhōumò",
+      "titleVi": "Một cuối tuần vui vẻ",
+      "estimatedMinutes": 3,
+      "summaryVi": "Câu chuyện về cách Đại Minh sắp xếp cuối tuần giữa việc chạy bộ, gặp bạn bè và nghỉ ngơi.",
+      "grammarIds": [
+        "g-hsk2-01",
+        "g-hsk2-07",
+        "g-hsk2-08"
+      ],
+      "keyVocab": [
+        "跑步",
+        "篮球",
+        "咖啡",
+        "电影",
+        "休息",
+        "准备",
+        "舒服"
+      ],
+      "sentences": [
+        {
+          "hanzi": "大明平时工作很忙，所以周末是他最喜欢的时间。",
+          "pinyin": "Dàmíng píngshí gōngzuò hěn máng, suǒyǐ zhōumò shì tā zuì xǐhuan de shíjiān.",
+          "vi": "Ngày thường Đại Minh làm việc rất bận, nên cuối tuần là khoảng thời gian anh thích nhất."
+        },
+        {
+          "hanzi": "星期六早上，他八点就起床去公园跑步了。",
+          "pinyin": "Xīngqīliù zǎoshang, tā bā diǎn jiù qǐchuáng qù gōngyuán pǎobù le.",
+          "vi": "Sáng thứ bảy, 8 giờ anh đã dậy đi chạy bộ trong công viên rồi."
+        },
+        {
+          "hanzi": "下午，他和朋友一起打篮球，打完球以后又去喝了咖啡。",
+          "pinyin": "Xiàwǔ, tā hé péngyou yìqǐ dǎ lánqiú, dǎ wán qiú yǐhòu yòu qù hēle kāfēi.",
+          "vi": "Buổi chiều, anh cùng bạn chơi bóng rổ, chơi xong lại đi uống cà phê."
+        },
+        {
+          "hanzi": "晚上，他们是在市中心那家电影院看的电影。",
+          "pinyin": "Wǎnshang, tāmen shì zài shì zhōngxīn nà jiā diànyǐngyuàn kàn de diànyǐng.",
+          "vi": "Buổi tối, họ xem phim tại rạp chiếu phim ở trung tâm thành phố."
+        },
+        {
+          "hanzi": "星期天，大明没有出门，而是在家里安静地休息。",
+          "pinyin": "Xīngqītiān, Dàmíng méiyǒu chūmén, ér shì zài jiā lǐ ānjìng de xiūxi.",
+          "vi": "Chủ nhật, Đại Minh không ra ngoài mà ở nhà nghỉ ngơi yên tĩnh."
+        },
+        {
+          "hanzi": "他洗了衣服，做了一顿好菜，还准备了下周的工作。",
+          "pinyin": "Tā xǐle yīfu, zuòle yí dùn hǎo cài, hái zhǔnbèile xià zhōu de gōngzuò.",
+          "vi": "Anh giặt quần áo, nấu một bữa ngon và chuẩn bị công việc cho tuần sau."
+        },
+        {
+          "hanzi": "这样过周末，既开心又舒服，星期一早上也很有精神。",
+          "pinyin": "Zhèyàng guò zhōumò, jì kāixīn yòu shūfu, xīngqīyī zǎoshang yě hěn yǒu jīngshén.",
+          "vi": "Trải qua cuối tuần như vậy vừa vui vừa thoải mái, sáng thứ hai cũng tràn đầy năng lượng."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 1,
+          "target": "就",
+          "options": [
+            "才",
+            "就",
+            "再",
+            "不"
+          ],
+          "hint": "phó từ nhấn mạnh hành động diễn ra sớm/nhanh",
+          "explanation": "8 giờ sáng cuối tuần đã dậy là sớm, nên dùng '就' ('八点就起床')."
+        },
+        {
+          "sentenceIndex": 2,
+          "target": "又",
+          "options": [
+            "又",
+            "再",
+            "才",
+            "别"
+          ],
+          "hint": "phó từ chỉ hành động lặp lại/nối tiếp đã xảy ra",
+          "explanation": "Việc đi uống cà phê sau khi chơi bóng đã xảy ra trong quá khứ nên dùng '又'."
+        },
+        {
+          "sentenceIndex": 4,
+          "target": "休息",
+          "options": [
+            "工作",
+            "休息",
+            "考试",
+            "上班"
+          ],
+          "hint": "động từ nghĩa là nghỉ ngơi",
+          "explanation": "Không ra ngoài mà ở nhà tĩnh dưỡng/nghỉ ngơi ('安静地休息')."
+        }
+      ],
+      "questions": [
+        {
+          "question": "大明星期六早上做了什么？",
+          "options": [
+            "去公园跑步",
+            "在家里睡觉",
+            "打篮球",
+            "洗衣服"
+          ],
+          "answerIndex": 0,
+          "explanation": "Câu 2 nói rõ: '星期六早上，他八点就起床去公园跑步了。'"
+        },
+        {
+          "question": "他们是在哪里看的电影？",
+          "options": [
+            "在学校",
+            "在市中心的电影院",
+            "在家里",
+            "在公园旁边"
+          ],
+          "answerIndex": 1,
+          "explanation": "Câu nhấn mạnh 是……的 ở câu 4: '是在市中心那家电影院看的电影。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề cuối tuần và sở thích HSK 2"
+    },
+    {
+      "id": "r-hsk3-01",
+      "level": "HSK3",
+      "levelNum": 3,
+      "type": "dialogue",
+      "topicId": "home-living",
+      "title": "租房子的电话",
+      "titlePinyin": "Zū fángzi de diànhuà",
+      "titleVi": "Cuộc điện thoại hỏi thuê nhà",
+      "estimatedMinutes": 3,
+      "summaryVi": "Tiểu Lâm gọi điện hỏi chủ nhà về căn hộ gần ga tàu điện ngầm, giá thuê, nội thất và lịch xem nhà.",
+      "grammarIds": [
+        "g-hsk3-08",
+        "g-hsk3-03",
+        "g-cln-04"
+      ],
+      "keyVocab": [
+        "房租",
+        "安静",
+        "家具",
+        "电梯",
+        "方便",
+        "客厅",
+        "合同"
+      ],
+      "sentences": [
+        {
+          "speaker": "A",
+          "hanzi": "您好，我在网上看到您要出租一套一室一厅的房子。",
+          "pinyin": "Nín hǎo, wǒ zài wǎngshang kàndào nín yào chūzū yí tào yí shì yì tīng de fángzi.",
+          "vi": "Xin chào, tôi thấy trên mạng anh/chị cho thuê một căn hộ một phòng ngủ, một phòng khách."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "对，这套房子在八楼，有电梯，离地铁站只有五分钟。",
+          "pinyin": "Duì, zhè tào fángzi zài bā lóu, yǒu diàntī, lí dìtiězhàn zhǐyǒu wǔ fēnzhōng.",
+          "vi": "Đúng rồi, căn này ở tầng 8, có thang máy, cách ga tàu điện ngầm chỉ 5 phút."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "太方便了！请问房子里有没有空调和洗衣机等家具？",
+          "pinyin": "Tài fāngbiàn le! Qǐngwèn fángzi lǐ yǒu méiyǒu kōngtiáo hé xǐyījī děng jiājù?",
+          "vi": "Tiện quá! Cho hỏi trong nhà có điều hòa, máy giặt và đồ nội thất không ạ?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "常用家具都准备好了，客厅很亮，晚上也非常安静。",
+          "pinyin": "Chángyòng jiājù dōu zhǔnbèi hǎo le, kètīng hěn liàng, wǎnshang yě fēicháng ānjìng.",
+          "vi": "Nội thất cơ bản đều chuẩn bị sẵn hết rồi, phòng khách sáng sủa và buổi tối cũng rất yên tĩnh."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "房租一个月大概多少钱？是每个月付还是每三个月付一次？",
+          "pinyin": "Fángzū yí gè yuè dàgài duōshao qián? Shì měi gè yuè fù háishi měi sān gè yuè fù yí cì?",
+          "vi": "Tiền thuê một tháng khoảng bao nhiêu ạ? Đóng hàng tháng hay ba tháng một lần?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "房租每月三千二百元，一般每三个月付一次，还要签一年合同。",
+          "pinyin": "Fángzū měi yuè sānqiān èrbǎi yuán, yìbān měi sān gè yuè fù yí cì, hái yào qiān yì nián hétong.",
+          "vi": "Tiền thuê mỗi tháng 3.200 tệ, thường đóng 3 tháng một lần và ký hợp đồng một năm."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "价格我可以接受。请问今天下午或者明天上午能来看房吗？",
+          "pinyin": "Jiàgé wǒ kěyǐ jiēshòu. Qǐngwèn jīntiān xiàwǔ huòzhě míngtiān shàngwǔ néng lái kàn fáng ma?",
+          "vi": "Mức giá đó tôi chấp nhận được. Xin hỏi chiều nay hoặc sáng mai tôi có thể qua xem nhà không?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "今天下午三点以后都可以，到了楼下给我打电话就行。",
+          "pinyin": "Jīntiān xiàwǔ sān diǎn yǐhòu dōu kěyǐ, dàole lóuxià gěi wǒ dǎ diànhuà jiù xíng.",
+          "vi": "Chiều nay sau 3 giờ lúc nào cũng được, tới dưới tòa nhà gọi điện cho tôi là được."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 1,
+          "target": "电梯",
+          "options": [
+            "电梯",
+            "公园",
+            "厨房",
+            "书包"
+          ],
+          "hint": "thiết bị giúp đi lên tầng 8 dễ dàng",
+          "explanation": "Căn hộ ở tầng 8 nên chi tiết quan trọng là có thang máy ('有电梯')."
+        },
+        {
+          "sentenceIndex": 4,
+          "target": "还是",
+          "options": [
+            "或者",
+            "还是",
+            "而且",
+            "因为"
+          ],
+          "hint": "từ nối lựa chọn dùng trong câu hỏi",
+          "explanation": "Trong câu hỏi lựa chọn dùng '还是', không dùng '或者'."
+        },
+        {
+          "sentenceIndex": 5,
+          "target": "合同",
+          "options": [
+            "菜单",
+            "地图",
+            "合同",
+            "电影"
+          ],
+          "hint": "giấy tờ thỏa thuận giữa người thuê và chủ nhà",
+          "explanation": "'签一年合同' nghĩa là ký hợp đồng thuê một năm."
+        },
+        {
+          "sentenceIndex": 6,
+          "target": "或者",
+          "options": [
+            "还是",
+            "虽然",
+            "如果",
+            "或者"
+          ],
+          "hint": "từ nối lựa chọn trong câu trần thuật/đề nghị lịch sự",
+          "explanation": "Mệnh đề '今天下午或者明天上午' đưa ra hai lựa chọn thời gian trong câu trần thuật/xin phép."
+        }
+      ],
+      "questions": [
+        {
+          "question": "这套房子每月房租多少钱？",
+          "options": [
+            "两千八百元",
+            "三千五百元",
+            "三千二百元",
+            "四千元"
+          ],
+          "answerIndex": 2,
+          "explanation": "Chủ nhà nói rõ: '房租每月三千二百元。'"
+        },
+        {
+          "question": "房东要求什么时候看房可以？",
+          "options": [
+            "今天早上九点",
+            "下周一晚上",
+            "明天下午五点",
+            "今天下午三点以后"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu cuối ghi rõ: '今天下午三点以后都可以。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề thuê nhà thực tế HSK 3"
+    },
+    {
+      "id": "r-hsk3-02",
+      "level": "HSK3",
+      "levelNum": 3,
+      "type": "dialogue",
+      "topicId": "work-career",
+      "title": "一次简短的面试",
+      "titlePinyin": "Yí cì jiǎnduǎn de miànshì",
+      "titleVi": "Một buổi phỏng vấn ngắn",
+      "estimatedMinutes": 3,
+      "summaryVi": "Phỏng vấn ứng viên vị trí trợ lý tại công ty thương mại, hỏi về kinh nghiệm và lý do ứng tuyển.",
+      "grammarIds": [
+        "g-hsk3-06",
+        "g-hsk3-09",
+        "g-cmp-01"
+      ],
+      "keyVocab": [
+        "面试",
+        "经理",
+        "经验",
+        "热情",
+        "认真",
+        "解决",
+        "通知"
+      ],
+      "sentences": [
+        {
+          "speaker": "A",
+          "hanzi": "欢迎你来参加今天的面试。请先简单介绍一下自己吧。",
+          "pinyin": "Huānyíng nǐ lái cānjiā jīntiān de miànshì. Qǐng xiān jiǎnduǎn jièshào yíxià zìjǐ ba.",
+          "vi": "Chào mừng bạn đến tham gia buổi phỏng vấn hôm nay. Mời bạn giới thiệu ngắn gọn về bản thân trước nhé."
+        },
+        {
+          "speaker": "B",
+          "hanzi": "经理您好！我叫陈丽，大学学的是中文，已经学了四年了。",
+          "pinyin": "Jīnglǐ nín hǎo! Wǒ jiào Chén Lì, dàxué xué de shì Zhōngwén, yǐjīng xuéle sì nián le.",
+          "vi": "Chào giám đốc ạ! Tôi tên Trần Lệ, đại học học chuyên ngành tiếng Trung, đã học được 4 năm rồi."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你以前有没有做过类似的工作？",
+          "pinyin": "Nǐ yǐqián yǒu méiyǒu zuòguo lèisì de gōngzuò?",
+          "vi": "Trước đây bạn đã từng làm công việc tương tự chưa?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "有的。去年我在一家贸易公司实习了半年，主要负责联系客户。",
+          "pinyin": "Yǒu de. Qùnián wǒ zài yì jiā màoyì gōngsī shíxíle bàn nián, zhǔyào fùzé liánxì kèhù.",
+          "vi": "Có ạ. Năm ngoái tôi thực tập nửa năm ở một công ty thương mại, phụ trách chính việc liên hệ khách hàng."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "你觉得自己最大的优点是什么？",
+          "pinyin": "Nǐ juéde zìjǐ zuì dà de yōudiǎn shì shénme?",
+          "vi": "Bạn thấy ưu điểm lớn nhất của mình là gì?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我做事很认真，除了会用电脑以外，还善于和别人沟通。",
+          "pinyin": "Wǒ zuòshì hěn rènzhēn, chúle huì yòng diànnǎo yǐwài, hái shànyú hé biérén gōutōng.",
+          "vi": "Tôi làm việc rất nghiêm túc, ngoài biết dùng máy tính ra còn giỏi giao tiếp với người khác."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "如果遇到客户投诉，你会怎么处理？",
+          "pinyin": "Rúguǒ yùdào kèhù tóusù, nǐ huì zěnme chǔlǐ?",
+          "vi": "Nếu gặp khách hàng khiếu nại, bạn sẽ xử lý thế nào?"
+        },
+        {
+          "speaker": "B",
+          "hanzi": "我会先冷静地听客户说完，然后认真帮他们解决问题。",
+          "pinyin": "Wǒ huì xiān lěngjìng de tīng kèhù shuō wán, ránhòu rènzhēn bāng tāmen jiějué wèntí.",
+          "vi": "Trước tiên tôi sẽ bình tĩnh nghe khách nói hết, sau đó nghiêm túc giúp họ giải quyết vấn đề."
+        },
+        {
+          "speaker": "A",
+          "hanzi": "回答得很好！我们这周五之前会发邮件通知你结果。",
+          "pinyin": "Huídá de hěn hǎo! Wǒmen zhè zhōuwǔ zhīqián huì fā yóujiàn tōngzhī nǐ jiéguǒ.",
+          "vi": "Trả lời rất tốt! Trước thứ sáu tuần này chúng tôi sẽ gửi email thông báo kết quả cho bạn."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 5,
+          "target": "认真",
+          "options": [
+            "难过",
+            "认真",
+            "奇怪",
+            "紧张"
+          ],
+          "hint": "tính từ chỉ thái độ làm việc cẩn thận, nghiêm túc",
+          "explanation": "Nêu ưu điểm trong phỏng vấn: '做事很认真'."
+        },
+        {
+          "sentenceIndex": 5,
+          "target": "除了",
+          "options": [
+            "虽然",
+            "除了",
+            "因为",
+            "即使"
+          ],
+          "hint": "cấu trúc 'ngoài... ra còn...'",
+          "explanation": "Mẫu câu chuẩn '除了……以外，还……'."
+        },
+        {
+          "sentenceIndex": 7,
+          "target": "地",
+          "options": [
+            "的",
+            "地",
+            "得",
+            "了"
+          ],
+          "hint": "trợ từ kết cấu nối trạng ngữ '冷静' với động từ '听'",
+          "explanation": "Trước động từ dùng '地' (trạng ngữ): '冷静地听'."
+        },
+        {
+          "sentenceIndex": 8,
+          "target": "得",
+          "options": [
+            "的",
+            "地",
+            "得",
+            "过"
+          ],
+          "hint": "trợ từ nối động từ '回答' với bổ ngữ đánh giá '很好'",
+          "explanation": "Sau động từ, trước bổ ngữ mức độ dùng '得': '回答得很好'."
+        }
+      ],
+      "questions": [
+        {
+          "question": "陈丽去年在哪里实习了半年？",
+          "options": [
+            "一家贸易公司",
+            "一家医院",
+            "一所学校",
+            "一家饭馆"
+          ],
+          "answerIndex": 0,
+          "explanation": "Câu 4 nói: '去年我在一家贸易公司实习了半年。'"
+        },
+        {
+          "question": "公司什么时候通知面试结果？",
+          "options": [
+            "今天晚上",
+            "这周五之前",
+            "明天上午",
+            "下个月一号"
+          ],
+          "answerIndex": 1,
+          "explanation": "Câu cuối ghi rõ: '我们这周五之前会发邮件通知你结果。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề phỏng vấn công sở HSK 3"
+    },
+    {
+      "id": "r-hsk3-03",
+      "level": "HSK3",
+      "levelNum": 3,
+      "type": "article",
+      "topicId": "health-body",
+      "title": "养成健康的生活习惯",
+      "titlePinyin": "Yǎngchéng jiànkāng de shēnghuó xíguàn",
+      "titleVi": "Xây dựng thói quen sống khỏe mạnh",
+      "estimatedMinutes": 3,
+      "summaryVi": "Bài viết ngắn gợi ý 4 thói quen đơn giản giúp cải thiện sức khỏe: ăn sáng, vận động, ngủ đủ và uống nước.",
+      "grammarIds": [
+        "g-hsk3-07",
+        "g-hsk3-01",
+        "g-cnj-01"
+      ],
+      "keyVocab": [
+        "健康",
+        "习惯",
+        "锻炼",
+        "熬夜",
+        "精神",
+        "蔬菜",
+        "身体"
+      ],
+      "sentences": [
+        {
+          "hanzi": "现在越来越多的年轻人开始关心自己的身体健康。",
+          "pinyin": "Xiànzài yuè lái yuè duō de niánqīngrén kāishǐ guānxīn zìjǐ de shēntǐ jiànkāng.",
+          "vi": "Hiện nay ngày càng có nhiều người trẻ bắt đầu quan tâm đến sức khỏe của bản thân."
+        },
+        {
+          "hanzi": "其实，想拥有健康的身体，不用做太复杂的事情。",
+          "pinyin": "Qíshí, xiǎng yōngyǒu jiànkāng de shēntǐ, búyòng zuò tài fùzá de shìqing.",
+          "vi": "Thực ra, muốn có cơ thể khỏe mạnh thì không cần làm những việc quá phức tạp."
+        },
+        {
+          "hanzi": "首先，每天都要按时吃早饭，并且多吃新鲜的水果和蔬菜。",
+          "pinyin": "Shǒuxiān, měitiān dōu yào ànshí chī zǎofàn, bìngqiě duō chī xīnxiān de shuǐguǒ hé shūcài.",
+          "vi": "Đầu tiên, mỗi ngày đều cần ăn sáng đúng giờ và ăn nhiều trái cây, rau tươi."
+        },
+        {
+          "hanzi": "其次，每周至少锻炼三次，比如跑步、游泳或者骑自行车。",
+          "pinyin": "Qícì, měi zhōu zhìshǎo duànliàn sān cì, bǐrú pǎobù, yóuyǒng huòzhě qí zìxíngchē.",
+          "vi": "Thứ hai, mỗi tuần nên tập thể dục ít nhất 3 lần, ví dụ chạy bộ, bơi lội hoặc đạp xe."
+        },
+        {
+          "hanzi": "另外，我们最好别经常熬夜，把手机早点儿放下才能睡得更香。",
+          "pinyin": "Lìngwài, wǒmen zuìhǎo bié jīngcháng áoyè, bǎ shǒujī zǎo diǎnr fàngxià cái néng shuì de gèng xiāng.",
+          "vi": "Ngoài ra, chúng ta tốt nhất đừng thường xuyên thức khuya, đặt điện thoại xuống sớm mới ngủ ngon hơn."
+        },
+        {
+          "hanzi": "别忘了多喝白开水，少喝太甜的饮料。",
+          "pinyin": "Bié wàngle duō hē báikāishuǐ, shǎo hē tài tián de yǐnliào.",
+          "vi": "Đừng quên uống nhiều nước lọc, hạn chế đồ uống quá ngọt."
+        },
+        {
+          "hanzi": "如果你能坚持这些好习惯，不但身体会变好，心情也会越来越快乐。",
+          "pinyin": "Rúguǒ nǐ néng jiānchí zhèxiē hǎo xíguàn, búdàn shēntǐ huì biàn hǎo, xīnqíng yě huì yuè lái yuè kuàilè.",
+          "vi": "Nếu bạn có thể kiên trì những thói quen tốt này, không những sức khỏe khá lên mà tâm trạng cũng ngày càng vui vẻ."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 0,
+          "target": "越来越",
+          "options": [
+            "差不多",
+            "越来越",
+            "来不及",
+            "一般来说"
+          ],
+          "hint": "cấu trúc diễn tả mức độ tăng dần theo thời gian",
+          "explanation": "'越来越多的年轻人' nghĩa là ngày càng nhiều người trẻ."
+        },
+        {
+          "sentenceIndex": 3,
+          "target": "锻炼",
+          "options": [
+            "担心",
+            "迟到",
+            "锻炼",
+            "忘记"
+          ],
+          "hint": "động từ nghĩa là rèn luyện/tập thể dục",
+          "explanation": "Chạy bộ, bơi lội, đạp xe là các hình thức '锻炼' (rèn luyện thân thể)."
+        },
+        {
+          "sentenceIndex": 4,
+          "target": "熬夜",
+          "options": [
+            "散步",
+            "熬夜",
+            "刷牙",
+            "旅游"
+          ],
+          "hint": "thói quen xấu ngủ rất muộn vào ban đêm",
+          "explanation": "Khuyên nên đặt điện thoại sớm để ngủ ngon, tức là đừng thường xuyên '熬夜' (thức khuya)."
+        },
+        {
+          "sentenceIndex": 6,
+          "target": "坚持",
+          "options": [
+            "放弃",
+            "坚持",
+            "怀疑",
+            "拒绝"
+          ],
+          "hint": "động từ nghĩa là kiên trì thực hiện lâu dài",
+          "explanation": "'坚持这些好习惯' nghĩa là kiên trì duy trì các thói quen tốt."
+        }
+      ],
+      "questions": [
+        {
+          "question": "文章建议每周至少锻炼几次？",
+          "options": [
+            "一次",
+            "两次",
+            "三次",
+            "七次"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu 4 nêu rõ: '每周至少锻炼三次。'"
+        },
+        {
+          "question": "文章提到了哪种能让睡眠变好的方法？",
+          "options": [
+            "晚上多喝咖啡",
+            "半夜去跑步",
+            "不吃晚饭",
+            "把手机早点儿放下"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu 5 nói: '把手机早点儿放下才能睡得更香。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề sức khỏe HSK 3"
+    },
+    {
+      "id": "r-hsk3-04",
+      "level": "HSK3",
+      "levelNum": 3,
+      "type": "story",
+      "topicId": "shopping-money",
+      "title": "第一次网上购物",
+      "titlePinyin": "Dì yī cì wǎngshàng gòuwù",
+      "titleVi": "Lần đầu mua hàng online",
+      "estimatedMinutes": 3,
+      "summaryVi": "Cậu bạn A Hùng lần đầu mua áo khoác trên mạng, gặp chút rắc rối đổi size nhưng rất hài lòng với dịch vụ.",
+      "grammarIds": [
+        "g-hsk3-02",
+        "g-hsk3-04",
+        "g-adv-02"
+      ],
+      "keyVocab": [
+        "网购",
+        "外套",
+        "快递",
+        "评价",
+        "手续",
+        "客服",
+        "满意"
+      ],
+      "sentences": [
+        {
+          "hanzi": "上周，阿雄第一次尝试在网上买东西。",
+          "pinyin": "Shàng zhōu, Āxióng dì yī cì chángshì zài wǎngshang mǎi dōngxi.",
+          "vi": "Tuần trước, A Hùng lần đầu tiên thử mua đồ trên mạng."
+        },
+        {
+          "hanzi": "他看中了一件黑色的外套，而且买家评价都很不错。",
+          "pinyin": "Tā kànzhòngle yí jiàn hēisè de wàitào, érqiě mǎijiā píngjià dōu hěn búcuò.",
+          "vi": "Cậu ấy ưng ý một chiếc áo khoác màu đen, đánh giá của người mua cũng đều rất ổn."
+        },
+        {
+          "hanzi": "下完订单以后，阿雄每天都打开手机看快递走到哪儿了。",
+          "pinyin": "Xià wán dìngdān yǐhòu, Āxióng měitiān dōu dǎkāi shǒujī kàn kuàidì zǒu dào nǎr le.",
+          "vi": "Sau khi đặt đơn, ngày nào A Hùng cũng mở điện thoại xem đơn giao hàng đi tới đâu rồi."
+        },
+        {
+          "hanzi": "三天后，衣服终于被快递员送到了家门口。",
+          "pinyin": "Sān tiān hòu, yīfu zhōngyú bèi kuàidìyuán sòngdào le jiā ménkǒu.",
+          "vi": "Ba ngày sau, quần áo cuối cùng cũng được nhân viên giao hàng giao tới cửa nhà."
+        },
+        {
+          "hanzi": "但是试穿的时候，阿雄发现这件外套有点儿小。",
+          "pinyin": "Dànshì shìchuān de shíhou, Āxióng fāxiàn zhè jiàn wàitào yǒudiǎnr xiǎo.",
+          "vi": "Nhưng lúc mặc thử, A Hùng phát hiện chiếc áo khoác này hơi chật."
+        },
+        {
+          "hanzi": "他马上联系了客服，询问能不能换成大一号的。",
+          "pinyin": "Tā mǎshàng liánxìle kèfú, xúnwèn néng bu néng huànchéng dà yí hào de.",
+          "vi": "Cậu ấy lập tức liên hệ chăm sóc khách hàng, hỏi xem có thể đổi sang size lớn hơn không."
+        },
+        {
+          "hanzi": "客服态度非常热情，免费帮他办好了换货手续。",
+          "pinyin": "Kèfú tàidù fēicháng rèqíng, miǎnfèi bāng tā bàn hǎole huànhuò shǒuxù.",
+          "vi": "Thái độ của nhân viên hỗ trợ rất nhiệt tình, miễn phí làm thủ tục đổi hàng cho cậu ấy."
+        },
+        {
+          "hanzi": "阿雄觉得网购既省时间又方便，以后还会继续使用。",
+          "pinyin": "Āxióng juéde wǎnggòu jì shěng shíjiān yòu fāngbiàn, yǐhòu hái huì jìxù shǐyòng.",
+          "vi": "A Hùng thấy mua sắm online vừa tiết kiệm thời gian vừa tiện lợi, sau này vẫn sẽ tiếp tục dùng."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 3,
+          "target": "终于",
+          "options": [
+            "突然",
+            "终于",
+            "刚刚",
+            "从来"
+          ],
+          "hint": "phó từ diễn tả kết quả mong chờ mãi mới tới",
+          "explanation": "Ngày nào cũng ngóng nên sau 3 ngày hàng '终于' (cuối cùng cũng) tới nơi."
+        },
+        {
+          "sentenceIndex": 3,
+          "target": "被",
+          "options": [
+            "把",
+            "给",
+            "被",
+            "向"
+          ],
+          "hint": "giới từ mở đầu câu bị động",
+          "explanation": "Câu bị động: '衣服……被快递员送到了家门口'."
+        },
+        {
+          "sentenceIndex": 4,
+          "target": "有点儿",
+          "options": [
+            "一点儿",
+            "有点儿",
+            "马上",
+            "已经"
+          ],
+          "hint": "cụm đứng trước tính từ '小' biểu thị hơi không vừa ý",
+          "explanation": "Trước tính từ biểu thị 'hơi...' dùng '有点儿' ('有点儿小')."
+        },
+        {
+          "sentenceIndex": 5,
+          "target": "客服",
+          "options": [
+            "司机",
+            "客服",
+            "医生",
+            "厨师"
+          ],
+          "hint": "bộ phận hỗ trợ khách hàng của cửa hàng",
+          "explanation": "Muốn đổi hàng online thì cần liên hệ '客服' (chăm sóc khách hàng)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "阿雄为什么要联系客服？",
+          "options": [
+            "因为外套有点儿小",
+            "因为快递一直没到",
+            "因为衣服颜色不对",
+            "因为想退钱"
+          ],
+          "answerIndex": 0,
+          "explanation": "Câu 5 nói: '阿雄发现这件外套有点儿小。'"
+        },
+        {
+          "question": "换货手续花了多少钱？",
+          "options": [
+            "二十块",
+            "没有花钱",
+            "五十块",
+            "原文没说"
+          ],
+          "answerIndex": 1,
+          "explanation": "Câu 7 ghi rõ: '免费帮他办好了换货手续' (miễn phí)."
+        },
+        {
+          "question": "阿雄最后对网购的印象怎么样？",
+          "options": [
+            "很不满意",
+            "太麻烦了",
+            "既省时间又方便",
+            "价格太贵"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu cuối nêu: '既省时间又方便，以后还会继续使用。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề thương mại điện tử đời sống HSK 3"
+    },
+    {
+      "id": "r-hsk4-01",
+      "level": "HSK4",
+      "levelNum": 4,
+      "type": "article",
+      "topicId": "tech-media",
+      "title": "移动支付改变了生活",
+      "titlePinyin": "Yídòng zhīfù gǎibiànle shēnghuó",
+      "titleVi": "Thanh toán di động đã thay đổi cuộc sống",
+      "estimatedMinutes": 4,
+      "summaryVi": "Phân tích sự phổ biến của thanh toán bằng mã QR trong đời sống hiện đại và những lưu ý về bảo mật thông tin.",
+      "grammarIds": [
+        "g-hsk4-09",
+        "g-hsk4-03",
+        "g-cnj-02"
+      ],
+      "keyVocab": [
+        "支付",
+        "二维码",
+        "现金",
+        "付款",
+        "安全",
+        "密码",
+        "保护"
+      ],
+      "sentences": [
+        {
+          "hanzi": "随着智能手机的普及，移动支付已经成为人们生活中不可缺少的一部分。",
+          "pinyin": "Suízhe zhìnéng shǒujī de pǔjí, yídòng zhīfù yǐjīng chéngwéi rénmen shēnghuó zhōng bùkě quēshǎo de yí bùfen.",
+          "vi": "Cùng với sự phổ cập của điện thoại thông minh, thanh toán di động đã trở thành một phần không thể thiếu trong đời sống."
+        },
+        {
+          "hanzi": "无论是在大型商场，还是在街边的小吃摊，顾客只要扫一下二维码就能完成付款。",
+          "pinyin": "Wúlùn shì zài dàxíng shāngchǎng, háishi zài jiēbiān de xiǎochītān, gùkè zhǐyào sǎo yíxià èrwéimǎ jiù néng wánchéng fùkuǎn.",
+          "vi": "Dù ở trung tâm thương mại lớn hay quán ăn vặt ven đường, khách hàng chỉ cần quét mã QR là hoàn tất thanh toán."
+        },
+        {
+          "hanzi": "因此，很多人出门不再带现金和钱包，只需拿一部手机就够了。",
+          "pinyin": "Yīncǐ, hěn duō rén chūmén bú zài dài xiànjīn hé qiánbāo, zhǐ xū ná yí bù shǒujī jiù gòu le.",
+          "vi": "Vì vậy, nhiều người ra ngoài không còn mang tiền mặt và ví nữa, chỉ cần cầm theo một chiếc điện thoại là đủ."
+        },
+        {
+          "hanzi": "除了方便快捷以外，移动支付还方便大家记录每天的花费，从而更好地管理预算。",
+          "pinyin": "Chúle fāngbiàn kuàijié yǐwài, yídòng zhīfù hái fāngbiàn dàjiā jìlù měitiān de huāfèi, cóng'ér gèng hǎo de guǎnlǐ yùsuàn.",
+          "vi": "Ngoài sự tiện lợi nhanh chóng, thanh toán di động còn giúp mọi người ghi chép chi tiêu hàng ngày, từ đó quản lý ngân sách tốt hơn."
+        },
+        {
+          "hanzi": "不过，这种付款方式也不是完全没有缺点。",
+          "pinyin": "Búguò, zhè zhǒng fùkuǎn fāngshì yě bú shì wánquán méiyǒu quēdiǎn.",
+          "vi": "Tuy nhiên, hình thức thanh toán này cũng không phải hoàn toàn không có nhược điểm."
+        },
+        {
+          "hanzi": "一方面，部分老年人觉得操作太复杂，有时会遇到困难。",
+          "pinyin": "Yì fāngmiàn, bùfen lǎoniánrén juéde cāozuò tài fùzá, yǒushí huì yùdào kùnnan.",
+          "vi": "Một mặt, một bộ phận người cao tuổi thấy thao tác quá phức tạp, đôi khi gặp khó khăn."
+        },
+        {
+          "hanzi": "另一方面，如果手机丢失或者密码泄露，个人财产安全就会受到威胁。",
+          "pinyin": "Lìng yì fāngmiàn, rúguǒ shǒujī diūshī huòzhě mìmǎ xièlòu, gèrén cáichǎn ānquán jiù huì shòudào wēixié.",
+          "vi": "Mặt khác, nếu mất điện thoại hoặc lộ mật khẩu thì an toàn tài sản cá nhân sẽ bị đe dọa."
+        },
+        {
+          "hanzi": "所以，大家在享受科技带来便利的同时，也要注意保护好个人隐私和账户安全。",
+          "pinyin": "Suǒyǐ, dàjiā zài xiǎngshòu kējì dàilái biànlì de tóngshí, yě yào zhùyì bǎohù hǎo gèrén yǐnsī hé zhànghù ānquán.",
+          "vi": "Do đó, trong khi tận hưởng tiện ích công nghệ mang lại, mọi người cũng phải chú ý bảo vệ quyền riêng tư và an toàn tài khoản."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 0,
+          "target": "随着",
+          "options": [
+            "关于",
+            "随着",
+            "按照",
+            "为了"
+          ],
+          "hint": "giới từ diễn tả sự thay đổi đi kèm với một quá trình",
+          "explanation": "Cấu trúc '随着……的普及' nghĩa là 'cùng với sự phổ cập của...'."
+        },
+        {
+          "sentenceIndex": 1,
+          "target": "只要",
+          "options": [
+            "只有",
+            "只要",
+            "尽管",
+            "除非"
+          ],
+          "hint": "liên từ điều kiện đủ đi với '就'",
+          "explanation": "Cặp '只要……就……' diễn tả chỉ cần điều kiện này là đủ dẫn tới kết quả."
+        },
+        {
+          "sentenceIndex": 6,
+          "target": "安全",
+          "options": [
+            "危险",
+            "安全",
+            "习惯",
+            "态度"
+          ],
+          "hint": "danh từ chỉ sự an toàn của tài sản",
+          "explanation": "'个人财产安全就会受到威胁' (an toàn tài sản cá nhân sẽ bị đe dọa)."
+        },
+        {
+          "sentenceIndex": 7,
+          "target": "同时",
+          "options": [
+            "结果",
+            "同时",
+            "平时",
+            "临时"
+          ],
+          "hint": "từ nối nghĩa là 'đồng thời / trong lúc'",
+          "explanation": "Cấu trúc '在……的同时，也……' diễn tả hai hành động/ý song song."
+        }
+      ],
+      "questions": [
+        {
+          "question": "移动支付对管理个人预算有什么帮助？",
+          "options": [
+            "可以免交税",
+            "可以不用工作",
+            "能自动提高工资",
+            "方便记录每天的花费"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu 4 nói: '还方便大家记录每天的花费，从而更好地管理预算。'"
+        },
+        {
+          "question": "文章提到老年人面对移动支付时有什么困难？",
+          "options": [
+            "觉得操作太复杂",
+            "不喜欢省钱",
+            "没有朋友帮助",
+            "手机屏幕太小"
+          ],
+          "answerIndex": 0,
+          "explanation": "Câu 6 nêu rõ: '部分老年人觉得操作太复杂，有时会遇到困难。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề công nghệ đời sống HSK 4"
+    },
+    {
+      "id": "r-hsk4-02",
+      "level": "HSK4",
+      "levelNum": 4,
+      "type": "article",
+      "topicId": "work-career",
+      "title": "远程办公的利与弊",
+      "titlePinyin": "Yuǎnchéng bàngōng de lì yǔ bì",
+      "titleVi": "Ưu và nhược điểm của làm việc từ xa",
+      "estimatedMinutes": 4,
+      "summaryVi": "Đánh giá hai mặt của xu hướng làm việc tại nhà: tiết kiệm thời gian đi lại nhưng dễ thiếu giao tiếp trực tiếp.",
+      "grammarIds": [
+        "g-hsk4-04",
+        "g-advw-01",
+        "g-hsk4-07"
+      ],
+      "keyVocab": [
+        "效率",
+        "交流",
+        "自律",
+        "孤独",
+        "交通",
+        "灵活",
+        "适合"
+      ],
+      "sentences": [
+        {
+          "hanzi": "近年来，远程办公在很多行业中变得越来越普遍。",
+          "pinyin": "Jìnniánlái, yuǎnchéng bàngōng zài hěn duō hángyè zhōng biànde yuè lái yuè pǔbiàn.",
+          "vi": "Những năm gần đây, làm việc từ xa ngày càng trở nên phổ biến trong nhiều ngành nghề."
+        },
+        {
+          "hanzi": "对员工来说，最大的好处是可以省去上下班挤地铁和堵车的时间。",
+          "pinyin": "Duì yuángōng lái shuō, zuì dà de hǎochu shì kěyǐ shěngqù shàngxiàbān jǐ dìtiě hé dǔchē de shíjiān.",
+          "vi": "Đối với nhân viên, lợi ích lớn nhất là tiết kiệm thời gian chen chúc tàu điện và tắc đường lúc đi làm về."
+        },
+        {
+          "hanzi": "此外，工作时间更加灵活，很多人能够把工作和照顾家庭安排得更合理。",
+          "pinyin": "Cǐwài, gōngzuò shíjiān gèngjiā línghuó, hěn duō rén nénggòu bǎ gōngzuò hé zhàogù jiātíng ānpái de gèng hélǐ.",
+          "vi": "Ngoài ra, giờ làm linh hoạt hơn, nhiều người có thể sắp xếp công việc và chăm sóc gia đình hợp lý hơn."
+        },
+        {
+          "hanzi": "然而，尽管远程办公有不少优势，它的挑战也同样明显。",
+          "pinyin": "Rán'ér, jǐnguǎn yuǎnchéng bàngōng yǒu bùshǎo yōushì, tā de tiǎozhàn yě tóngyàng míngxiǎn.",
+          "vi": "Tuy nhiên, dù làm việc từ xa có không ít ưu thế, thách thức của nó cũng rõ ràng không kém."
+        },
+        {
+          "hanzi": "缺乏面对面的交流，往往容易导致同事之间产生误会，降低团队合作效率。",
+          "pinyin": "Quēfá miànduìmiàn de jiāoliú, wǎngwǎng róngyì dǎozhì tóngshì zhījiān chǎnshēng wùhuì, jiàngdī tuánduì hézuò xiàolǜ.",
+          "vi": "Thiếu giao tiếp trực tiếp thường dễ dẫn tới hiểu lầm giữa đồng nghiệp và làm giảm hiệu quả hợp tác nhóm."
+        },
+        {
+          "hanzi": "在家工作还需要很强的自律能力，否则很容易被电视或者家务分散注意力。",
+          "pinyin": "Zài jiā gōngzuò hái xūyào hěn qiáng de zìlǜ nénglì, fǒuzé hěn róngyì bèi diànshì huòzhě jiāwù fēnsàn zhùyìlì.",
+          "vi": "Làm ở nhà còn đòi hỏi tính tự giác cao, nếu không sẽ rất dễ bị tivi hoặc việc nhà làm xao nhãng."
+        },
+        {
+          "hanzi": "长时间见不到同事，部分员工甚至会感到孤独，缺乏工作的动力。",
+          "pinyin": "Cháng shíjiān jiànbudào tóngshì, bùfen yuángōng shènzhì huì gǎndào gūdú, quēfá gōngzuò de dònglì.",
+          "vi": "Lâu ngày không gặp đồng nghiệp, một số nhân viên thậm chí còn cảm thấy cô đơn và thiếu động lực làm việc."
+        },
+        {
+          "hanzi": "在专家看来，将远程办公和线下办公结合起来的“混合模式”，或许才是最适合未来的选择。",
+          "pinyin": "Zài zhuānjiā kànlái, jiāng yuǎnchéng bàngōng hé xiànxià bàngōng jiéhé qǐlái de “hùnhé móshì”, huòxǔ cái shì zuì shìhé wèilái de xuǎnzé.",
+          "vi": "Theo các chuyên gia, 'mô hình kết hợp' giữa làm việc từ xa và tại văn phòng có lẽ mới là lựa chọn phù hợp nhất cho tương lai."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 3,
+          "target": "尽管",
+          "options": [
+            "只要",
+            "尽管",
+            "无论",
+            "既然"
+          ],
+          "hint": "liên từ nhượng bộ tương đương '虽然'",
+          "explanation": "'尽管……不少优势，……挑战也同样明显' diễn tả hai vế tương phản."
+        },
+        {
+          "sentenceIndex": 4,
+          "target": "效率",
+          "options": [
+            "效率",
+            "价格",
+            "温度",
+            "风景"
+          ],
+          "hint": "danh từ chỉ hiệu suất làm việc",
+          "explanation": "'降低团队合作效率' nghĩa là làm giảm hiệu suất hợp tác nhóm."
+        },
+        {
+          "sentenceIndex": 5,
+          "target": "否则",
+          "options": [
+            "而且",
+            "否则",
+            "因此",
+            "虽然"
+          ],
+          "hint": "liên từ nghĩa là 'nếu không thì'",
+          "explanation": "Cần có tính tự giác cao, '否则' (nếu không thì) dễ bị xao nhãng."
+        },
+        {
+          "sentenceIndex": 6,
+          "target": "孤独",
+          "options": [
+            "激动",
+            "满意",
+            "孤独",
+            "热情"
+          ],
+          "hint": "tính từ chỉ cảm giác lẻ loi, cô đơn",
+          "explanation": "Không gặp đồng nghiệp lâu ngày dễ khiến người ta cảm thấy '孤独' (cô đơn)."
+        }
+      ],
+      "questions": [
+        {
+          "question": "远程办公最容易给团队带来什么问题？",
+          "options": [
+            "办公室太冷",
+            "缺少面对面交流导致误会",
+            "工资变低",
+            "电脑总是坏"
+          ],
+          "answerIndex": 1,
+          "explanation": "Câu 5 nói: '缺乏面对面的交流，往往容易导致同事之间产生误会。'"
+        },
+        {
+          "question": "专家认为未来最适合的工作方式是什么？",
+          "options": [
+            "完全在家工作",
+            "每天加班",
+            "线上线下结合的混合模式",
+            "周末来公司"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu cuối nêu rõ '混合模式' kết hợp làm việc từ xa và trực tiếp."
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề công sở hiện đại HSK 4"
+    },
+    {
+      "id": "r-hsk4-03",
+      "level": "HSK4",
+      "levelNum": 4,
+      "type": "article",
+      "topicId": "emotion-character",
+      "title": "如何面对压力与保持平衡",
+      "titlePinyin": "Rúhé miànduì yālì yǔ bǎochí pínghéng",
+      "titleVi": "Cách đối mặt với áp lực và giữ cân bằng",
+      "estimatedMinutes": 4,
+      "summaryVi": "Chia sẻ những phương pháp thực tế để chuyển hóa áp lực học tập/công việc thành động lực tích cực.",
+      "grammarIds": [
+        "g-hsk4-01",
+        "g-hsk4-06",
+        "g-prp-04"
+      ],
+      "keyVocab": [
+        "压力",
+        "情绪",
+        "平衡",
+        "放弃",
+        "鼓励",
+        "计划",
+        "积极"
+      ],
+      "sentences": [
+        {
+          "hanzi": "现代人不管是在学习还是工作中，都难免会面对各种各样的压力。",
+          "pinyin": "Xiàndàirén bùguǎn shì zài xuéxí háishi gōngzuò zhōng, dōu nánmiǎn huì miànduì gèzhǒng gèyàng de yālì.",
+          "vi": "Người hiện đại dù trong học tập hay công việc đều khó tránh khỏi việc đối mặt với đủ loại áp lực."
+        },
+        {
+          "hanzi": "适度的压力能推动我们进步，但过大的压力却会伤害身心健康。",
+          "pinyin": "Shìdù de yālì néng tuīdòng wǒmen jìnbù, dàn guòdà de yālì què huì shānghài shēnxīn jiànkāng.",
+          "vi": "Áp lực vừa phải có thể thúc đẩy chúng ta tiến bộ, nhưng áp lực quá lớn lại gây hại cho sức khỏe thể chất lẫn tinh thần."
+        },
+        {
+          "hanzi": "对于难以改变的事情，我们不要一直埋怨，否则情绪只会越来越糟。",
+          "pinyin": "Duìyú nányǐ gǎibiàn de shìqing, wǒmen búyào yìzhí mányuàn, fǒuzé qíngxù zhǐ huì yuè lái yuè zāo.",
+          "vi": "Đối với những chuyện khó thay đổi, chúng ta đừng mãi than phiền, nếu không tâm trạng chỉ càng tệ hơn."
+        },
+        {
+          "hanzi": "首先，学会把大任务拆分成小目标，一步一步去完成，你就不会觉得那么焦虑。",
+          "pinyin": "Shǒuxiān, xuéhuì bǎ dà rènwu chāifēn chéng xiǎo mùbiāo, yíbù yíbù qù wánchéng, nǐ jiù bú huì juéde nàme jiāolǜ.",
+          "vi": "Trước hết, học cách chia nhỏ nhiệm vụ lớn thành các mục tiêu nhỏ, từng bước hoàn thành, bạn sẽ bớt lo âu."
+        },
+        {
+          "hanzi": "其次，每天留出半小时做自己喜欢的事，比如听音乐、散步或者和朋友聊天。",
+          "pinyin": "Qícì, měitiān liúchū bàn xiǎoshí zuò zìjǐ xǐhuan de shì, bǐrú tīng yīnyuè, sànbù huòzhě hé péngyou liáotiān.",
+          "vi": "Thứ hai, mỗi ngày dành ra nửa tiếng làm điều mình thích, như nghe nhạc, đi dạo hay trò chuyện với bạn bè."
+        },
+        {
+          "hanzi": "遇到实在解决不了的问题时，也不要不好意思向家人或同事求助。",
+          "pinyin": "Yùdào shízài jiějué buliǎo de wèntí shí, yě búyào bù hǎoyìsi xiàng jiārén huò tóngshì qiúzhù.",
+          "vi": "Khi gặp vấn đề thực sự không giải quyết nổi, cũng đừng ngại nhờ người thân hoặc đồng nghiệp giúp đỡ."
+        },
+        {
+          "hanzi": "其实，连最成功的人都会经历失败，重要的不是不跌倒，而是跌倒后还能重新站起来。",
+          "pinyin": "Qíshí, lián zuì chénggōng de rén dōu huì jīnglì shībài, zhòngyào de bú shì bù diēdǎo, ér shì diēdǎo hòu hái néng chóngxīn zhàn qǐlái.",
+          "vi": "Thực ra, ngay cả người thành công nhất cũng từng thất bại; điều quan trọng không phải là không vấp ngã mà là sau khi ngã vẫn có thể đứng dậy."
+        },
+        {
+          "hanzi": "只要保持积极的心态，找到适合自己的节奏，我们一定能实现生活与工作的平衡。",
+          "pinyin": "Zhǐyào bǎochí jījí de xīntài, zhǎodào shìhé zìjǐ de jiézòu, wǒmen yídìng néng shíxiàn shēnghuó yǔ gōngzuò de pínghéng.",
+          "vi": "Chỉ cần giữ thái độ tích cực và tìm được nhịp sống phù hợp với bản thân, chúng ta nhất định sẽ cân bằng được giữa cuộc sống và công việc."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 2,
+          "target": "对于",
+          "options": [
+            "关于",
+            "对于",
+            "按照",
+            "通过"
+          ],
+          "hint": "giới từ chỉ đối tượng chịu tác động/đánh giá",
+          "explanation": "'对于难以改变的事情' giới thiệu đối tượng mà mệnh đề sau đề cập đến."
+        },
+        {
+          "sentenceIndex": 5,
+          "target": "解决不了",
+          "options": [
+            "解决不错",
+            "解决不了",
+            "解决起来",
+            "解决下去"
+          ],
+          "hint": "bổ ngữ khả năng mang nghĩa không thể giải quyết được",
+          "explanation": "'V + 不了' là bổ ngữ khả năng biểu thị không thể hoàn thành hành động."
+        },
+        {
+          "sentenceIndex": 6,
+          "target": "连",
+          "options": [
+            "连",
+            "被",
+            "把",
+            "比"
+          ],
+          "hint": "giới từ nhấn mạnh trường hợp cực đoan đi với '都'",
+          "explanation": "Cấu trúc '连……都……' nghĩa là 'ngay cả... cũng...'."
+        },
+        {
+          "sentenceIndex": 7,
+          "target": "平衡",
+          "options": [
+            "竞争",
+            "失败",
+            "平衡",
+            "后悔"
+          ],
+          "hint": "danh từ chỉ sự cân đối giữa hai mặt",
+          "explanation": "'实现生活与工作的平衡' là đạt được sự cân bằng giữa đời sống và công việc."
+        }
+      ],
+      "questions": [
+        {
+          "question": "文章认为什么方法可以减少焦虑？",
+          "options": [
+            "把所有任务放到明天",
+            "什么也不做",
+            "不和别人说话",
+            "把大任务拆分成小目标"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu 4 khuyên: '把大任务拆分成小目标，一步一步去完成'."
+        },
+        {
+          "question": "作者对失败的态度是什么？",
+          "options": [
+            "跌倒后能重新站起来更重要",
+            "成功的人从不失败",
+            "失败后应该马上放弃",
+            "失败说明自己没能力"
+          ],
+          "answerIndex": 0,
+          "explanation": "Câu 7 nhấn mạnh: '重要的不是不跌倒，而是跌倒后还能重新站起来。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề tâm lý & lối sống HSK 4"
+    },
+    {
+      "id": "r-hsk4-04",
+      "level": "HSK4",
+      "levelNum": 4,
+      "type": "article",
+      "topicId": "nature-weather",
+      "title": "保护环境从身边小事做起",
+      "titlePinyin": "Bǎohù huánjìng cóng shēnbiān xiǎoshì zuòqǐ",
+      "titleVi": "Bảo vệ môi trường bắt đầu từ việc nhỏ quanh ta",
+      "estimatedMinutes": 4,
+      "summaryVi": "Nhắc lại ý nghĩa của phân loại rác, hạn chế túi nilon và dùng giao thông công cộng để bảo vệ Trái Đất.",
+      "grammarIds": [
+        "g-cmp-03",
+        "g-sp-04",
+        "g-hsk4-03"
+      ],
+      "keyVocab": [
+        "环境",
+        "污染",
+        "节约",
+        "垃圾",
+        "塑料袋",
+        "鼓励",
+        "责任"
+      ],
+      "sentences": [
+        {
+          "hanzi": "地球是我们共同的家园，但近年来空气和水污染问题越来越受到关注。",
+          "pinyin": "Dìqiú shì wǒmen gòngtóng de jiāyuán, dàn jìnniánlái kōngqì hé shuǐ wūrǎn wèntí yuè lái yuè shòudào guānzhù.",
+          "vi": "Trái Đất là ngôi nhà chung của chúng ta, nhưng những năm gần đây ô nhiễm không khí và nguồn nước ngày càng được quan tâm."
+        },
+        {
+          "hanzi": "很多人以为保护环境只是政府和科学家的责任，其实每个普通人都能出一点力。",
+          "pinyin": "Hěn duō rén yǐwéi bǎohù huánjìng zhǐ shì zhèngfǔ hé kēxuéjiā de zérèn, qíshí měi gè pǔtōngrén dōu néng chū yìdiǎn lì.",
+          "vi": "Nhiều người tưởng bảo vệ môi trường chỉ là trách nhiệm của chính phủ và nhà khoa học, thực ra mỗi người bình thường đều có thể góp sức."
+        },
+        {
+          "hanzi": "首先，去超市购物时应该自带环保袋，尽量少用一次性的塑料袋。",
+          "pinyin": "Shǒuxiān, qù chāoshì gòuwù shí yīnggāi zìdài huánbǎodài, jǐnliàng shǎo yòng yícìxìng de sùliàodài.",
+          "vi": "Trước hết, khi đi siêu thị nên tự mang túi vải thân thiện môi trường, cố gắng giảm dùng túi nilon một lần."
+        },
+        {
+          "hanzi": "其次，把生活垃圾仔细分类，不仅方便回收利用，也能减少对土地的伤害。",
+          "pinyin": "Qícì, bǎ shēnghuó lājī zǐxì fēnlèi, bùjǐn fāngbiàn huíshōu lìyòng, yě néng jiǎnshǎo duì tǔdì de shānghài.",
+          "vi": "Thứ hai, phân loại rác sinh hoạt cẩn thận không chỉ giúp dễ tái chế mà còn giảm tác hại cho đất đai."
+        },
+        {
+          "hanzi": "在日常生活中，我们还要养成随手关灯、节约用水的好习惯。",
+          "pinyin": "Zài rìcháng shēnghuó zhōng, wǒmen hái yào yǎngchéng suíshǒu guāndēng, jiéyuē yòngshuǐ de hǎo xíguàn.",
+          "vi": "Trong sinh hoạt hằng ngày, chúng ta còn phải rèn thói quen tắt đèn khi ra khỏi phòng và tiết kiệm nước."
+        },
+        {
+          "hanzi": "如果路程不远，不妨多选择步行、骑车或者乘坐地铁、公交车。",
+          "pinyin": "Rúguǒ lùchéng bù yuǎn, bùfáng duō xuǎnzé bùxíng, qíchē huòzhě chéngzuò dìtiě, gōngjiāochē.",
+          "vi": "Nếu quãng đường không xa, bạn có thể chọn đi bộ, đạp xe hoặc đi tàu điện ngầm, xe buýt."
+        },
+        {
+          "hanzi": "虽然一个人的力量看起来很小，但只要大家坚持做下去，就能带来巨大的改变。",
+          "pinyin": "Suīrán yí gè rén de lìliang kàn qǐlái hěn xiǎo, dàn zhǐyào dàjiā jiānchí zuò xiàqù, jiù néng dàilái jùdà de gǎibiàn.",
+          "vi": "Dù sức của một người trông rất nhỏ bé, nhưng chỉ cần mọi người kiên trì làm tiếp thì sẽ tạo ra thay đổi to lớn."
+        },
+        {
+          "hanzi": "让我们从今天开始行动起来，为下一代留下一片更蓝的天空吧。",
+          "pinyin": "Ràng wǒmen cóng jīntiān kāishǐ xíngdòng qǐlái, wèi xià yí dài liúxià yí piàn gèng lán de tiānkōng ba.",
+          "vi": "Hãy bắt đầu hành động ngay từ hôm nay, để lại một bầu trời xanh hơn cho thế hệ mai sau nhé."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 2,
+          "target": "塑料袋",
+          "options": [
+            "塑料袋",
+            "巧克力",
+            "笔记本",
+            "照相机"
+          ],
+          "hint": "vật dụng đựng đồ dùng một lần gây hại môi trường",
+          "explanation": "Khuyên tự mang túi môi trường và hạn chế '一次性的塑料袋' (túi nilon dùng một lần)."
+        },
+        {
+          "sentenceIndex": 3,
+          "target": "把",
+          "options": [
+            "被",
+            "把",
+            "从",
+            "向"
+          ],
+          "hint": "giới từ nhấn mạnh xử lý trực tiếp tân ngữ '生活垃圾'",
+          "explanation": "Cấu trúc câu chữ 把: '把 + 生活垃圾 + 仔细分类'."
+        },
+        {
+          "sentenceIndex": 4,
+          "target": "节约",
+          "options": [
+            "浪费",
+            "节约",
+            "污染",
+            "丢弃"
+          ],
+          "hint": "động từ nghĩa là tiết kiệm tài nguyên",
+          "explanation": "'节约用水' nghĩa là tiết kiệm nước."
+        },
+        {
+          "sentenceIndex": 6,
+          "target": "下去",
+          "options": [
+            "起来",
+            "下去",
+            "回来",
+            "进去"
+          ],
+          "hint": "bổ ngữ xu hướng mở rộng chỉ việc tiếp tục duy trì",
+          "explanation": "'坚持做下去' nghĩa là kiên trì làm tiếp tục về lâu dài."
+        }
+      ],
+      "questions": [
+        {
+          "question": "把生活垃圾分类有什么好处？",
+          "options": [
+            "可以卖很多钱",
+            "方便回收利用并减少对土地的伤害",
+            "可以让超市更便宜",
+            "节省睡觉时间"
+          ],
+          "answerIndex": 1,
+          "explanation": "Câu 4 giải thích rõ: '不仅方便回收利用，也能减少对土地的伤害。'"
+        },
+        {
+          "question": "作者觉得保护环境是谁的责任？",
+          "options": [
+            "只是政府",
+            "只是科学家",
+            "每个普通人都能出一点力",
+            "只是小学生"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu 2 khẳng định: '其实每个普通人都能出一点力。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề bảo vệ môi trường HSK 4"
+    },
+    {
+      "id": "r-hsk5-01",
+      "level": "HSK5",
+      "levelNum": 5,
+      "type": "article",
+      "topicId": "school-study",
+      "title": "人工智能正在重塑教育",
+      "titlePinyin": "Réngōng zhìnéng zhèngzài chóngsù jiàoyù",
+      "titleVi": "Trí tuệ nhân tạo đang tái định hình giáo dục",
+      "estimatedMinutes": 5,
+      "summaryVi": "Phân tích vai trò của AI trong học tập cá nhân hóa, trợ giảng thông minh và lý do giáo viên vẫn không thể thay thế.",
+      "grammarIds": [
+        "g-hsk5-01",
+        "g-hsk5-06",
+        "g-advw-03"
+      ],
+      "keyVocab": [
+        "人工智能",
+        "个性",
+        "效率",
+        "老师",
+        "思考",
+        "独立",
+        "取代"
+      ],
+      "sentences": [
+        {
+          "hanzi": "近年来，人工智能技术在各个领域迅速发展，教育行业也迎来了深刻的变革。",
+          "pinyin": "Jìnniánlái, réngōng zhìnéng jìshù zài gè gè lǐngyù xùnsù fāzhǎn, jiàoyù hángyè yě yíngláile shēnkè de biàngé.",
+          "vi": "Những năm gần đây, công nghệ trí tuệ nhân tạo phát triển nhanh ở nhiều lĩnh vực, ngành giáo dục cũng đón nhận những thay đổi sâu sắc."
+        },
+        {
+          "hanzi": "借助智能学习软件，系统能够根据每个学生的基础和进度，提供个性化的练习方案。",
+          "pinyin": "Jièzhù zhìnéng xuéxí ruǎnjiàn, xìtǒng nénggòu gēnjù měi gè xuéshēng de jīchǔ hé jìndù, tígōng gèxìnghuà de liànxí fāng'àn.",
+          "vi": "Nhờ phần mềm học thông minh, hệ thống có thể căn cứ nền tảng và tiến độ từng học sinh để đưa ra lộ trình luyện tập cá nhân hóa."
+        },
+        {
+          "hanzi": "由于AI可以全天候回答疑问并批改作业，学生的学习效率得到了明显提升。",
+          "pinyin": "Yóuyú AI kěyǐ quántiānhòu huídá yíwèn bìng pīgǎi zuòyè, xuéshēng de xuéxí xiàolǜ dédàole míngxiǎn tíshēng.",
+          "vi": "Do AI có thể giải đáp thắc mắc và chấm bài suốt ngày đêm, hiệu suất học tập của học sinh được nâng cao rõ rệt."
+        },
+        {
+          "hanzi": "针对外语学习者，语音识别工具还能实时纠正发音，创造出接近真实的对话环境。",
+          "pinyin": "Zhēnduì wàiyǔ xuéxízhě, yǔyīn shíbié gōngjù hái néng shíshí jiūzhèng fāyīn, chuàngzào chū jiējìn zhēnshí de duìhuà huánjìng.",
+          "vi": "Đối với người học ngoại ngữ, công cụ nhận diện giọng nói còn sửa phát âm theo thời gian thực, tạo môi trường hội thoại gần với thực tế."
+        },
+        {
+          "hanzi": "然而，技术的发展也引发了不少家长和教育工作者的担忧。",
+          "pinyin": "Rán'ér, jìshù de fāzhǎn yě yǐnfāle bùshǎo jiāzhǎng hé jiàoyù gōngzuòzhě de dānyōu.",
+          "vi": "Tuy nhiên, sự phát triển của công nghệ cũng dấy lên không ít lo lắng từ phụ huynh và nhà giáo dục."
+        },
+        {
+          "hanzi": "一方面，过度依赖工具可能导致部分学生懒得动脑，逐渐失去独立思考的能力。",
+          "pinyin": "Yì fāngmiàn, guòdù yīlài gōngjù kěnéng dǎozhì bùfen xuéshēng lǎndé dòngnǎo, zhújiàn shīqù dúlì sīkǎo de nénglì.",
+          "vi": "Một mặt, phụ thuộc quá mức vào công cụ có thể khiến một số học sinh lười động não, dần mất khả năng tư duy độc lập."
+        },
+        {
+          "hanzi": "另一方面，算法生成的信息偶尔存在错误，需要使用者具备基本的判断力。",
+          "pinyin": "Lìng yì fāngmiàn, suànfǎ shēngchéng de xìnxī ǒu'ěr cúnzài cuòwù, xūyào shǐyòngzhě jùbèi jīběn de pànduànlì.",
+          "vi": "Mặt khác, thông tin do thuật toán tạo ra đôi khi vẫn sai sót, đòi hỏi người dùng có năng lực phán đoán cơ bản."
+        },
+        {
+          "hanzi": "因此，从长远角度来看，AI更适合作为教师的得力助手，而非完全取代人类教师。",
+          "pinyin": "Yīncǐ, cóng chángyuǎn jiǎodù lái kàn, AI gèng shìhé zuòwéi jiàoshī de délì zhùshǒu, ér fēi wánquán qǔdài rénlèi jiàoshī.",
+          "vi": "Vì vậy, xét về lâu dài, AI phù hợp làm trợ thủ đắc lực của giáo viên hơn là thay thế hoàn toàn con người."
+        },
+        {
+          "hanzi": "毕竟，情感陪伴、价值观引导以及创造力的激发，依然是老师最珍贵的价值所在。",
+          "pinyin": "Bìjìng, qínggǎn péibàn, jiàzhíguān yǐndǎo yǐjí chuàngzàolì de jīfā, yīrán shì lǎoshī zuì zhēnguì de jiàzhí suǒzài.",
+          "vi": "Suy cho cùng, sự đồng hành cảm xúc, định hướng giá trị và khơi dậy sáng tạo vẫn là giá trị quý báu nhất của người thầy."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 2,
+          "target": "由于",
+          "options": [
+            "尽管",
+            "由于",
+            "除非",
+            "哪怕"
+          ],
+          "hint": "liên từ văn viết chỉ nguyên nhân",
+          "explanation": "'由于' diễn tả nguyên nhân khách quan dẫn tới hiệu suất học tập tăng."
+        },
+        {
+          "sentenceIndex": 3,
+          "target": "针对",
+          "options": [
+            "针对",
+            "随着",
+            "关于",
+            "除了"
+          ],
+          "hint": "giới từ văn viết nghĩa là 'nhắm tới / dành riêng cho'",
+          "explanation": "'针对外语学习者' nghĩa là hướng riêng tới nhóm người học ngoại ngữ."
+        },
+        {
+          "sentenceIndex": 5,
+          "target": "独立",
+          "options": [
+            "孤独",
+            "独立",
+            "热闹",
+            "轻松"
+          ],
+          "hint": "tính từ chỉ khả năng tự suy nghĩ không phụ thuộc",
+          "explanation": "Cụm từ cố định '独立思考' nghĩa là tư duy độc lập."
+        },
+        {
+          "sentenceIndex": 7,
+          "target": "取代",
+          "options": [
+            "鼓励",
+            "取消",
+            "取代",
+            "赞美"
+          ],
+          "hint": "động từ nghĩa là thay thế vị trí của ai/cái gì",
+          "explanation": "AI là trợ thủ chứ không thể '取代' (thay thế) hoàn toàn giáo viên."
+        }
+      ],
+      "questions": [
+        {
+          "question": "智能学习软件怎样帮助学生提高效率？",
+          "options": [
+            "帮学生参加考试",
+            "减少所有课程",
+            "代替父母管教孩子",
+            "提供个性化练习并全天候答疑"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu 2–3 nêu rõ việc cá nhân hóa bài tập, trả lời thắc mắc và chấm bài liên tục."
+        },
+        {
+          "question": "作者认为AI能完全取代人类教师吗？",
+          "options": [
+            "不能，老师的情感引导等价值不可替代",
+            "完全可以",
+            "十年内可以",
+            "文中没有说明"
+          ],
+          "answerIndex": 0,
+          "explanation": "Câu 8–9 nhấn mạnh AI chỉ là trợ thủ, còn giá trị tinh thần và dẫn dắt của giáo viên vẫn không thể thay thế."
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo phong cách bình luận giáo dục & AI HSK 5"
+    },
+    {
+      "id": "r-hsk5-02",
+      "level": "HSK5",
+      "levelNum": 5,
+      "type": "article",
+      "topicId": "travel-transport",
+      "title": "高铁与城市化发展",
+      "titlePinyin": "Gāotiě yǔ chéngshìhuà fāzhǎn",
+      "titleVi": "Tàu cao tốc và sự phát triển đô thị hóa",
+      "estimatedMinutes": 5,
+      "summaryVi": "Nhìn lại cách mạng lưới đường sắt cao tốc rút ngắn khoảng cách vùng miền và thúc đẩy kinh tế, du lịch liên tỉnh.",
+      "grammarIds": [
+        "g-hsk5-08",
+        "g-hsk5-01",
+        "g-advw-02"
+      ],
+      "keyVocab": [
+        "高铁",
+        "速度",
+        "缩短",
+        "经济",
+        "旅游",
+        "区域",
+        "均衡"
+      ],
+      "sentences": [
+        {
+          "hanzi": "过去二十年里，中国高速铁路网络从无到有，逐渐连接起全国各地的主要城市。",
+          "pinyin": "Guòqù èrshí nián lǐ, Zhōngguó gāosù tiělù wǎngluò cóng wú dào yǒu, zhújiàn liánjiē qǐ quánguó gèdì de zhǔyào chéngshì.",
+          "vi": "Trong hai mươi năm qua, mạng lưới đường sắt cao tốc Trung Quốc từ chỗ chưa có đã dần kết nối các thành phố lớn khắp cả nước."
+        },
+        {
+          "hanzi": "时速高达三百公里以上的高铁，大大缩短了城市之间的时空距离。",
+          "pinyin": "Shísù gāodá sānbǎi gōnglǐ yǐshàng de gāotiě, dàdà suōduǎnle chéngshì zhījiān de shíkōng jùlí.",
+          "vi": "Những đoàn tàu cao tốc đạt vận tốc hơn 300 km/h đã rút ngắn đáng kể khoảng cách giữa các đô thị."
+        },
+        {
+          "hanzi": "许多原本需要乘坐十几个小时的旅程，如今上午出发，中午就能到达目的地。",
+          "pinyin": "Xǔduō yuánběn xūyào chéngzuò shíjǐ gè xiǎoshí de lǚchéng, rújīn shàngwǔ chūfā, zhōngwǔ jiù néng dàodá mùdìdì.",
+          "vi": "Nhiều hành trình vốn tốn hơn mười tiếng nay chỉ cần sáng xuất phát là trưa đã tới nơi."
+        },
+        {
+          "hanzi": "这种便捷的交通条件，直接带动了沿线地区的商业合作与旅游业繁荣。",
+          "pinyin": "Zhè zhǒng biànjié de jiāotōng tiáojiàn, zhíjiē dàidòngle yánxiàn dìqū de shāngyè hézuò yǔ lǚyóuyè fánróng.",
+          "vi": "Điều kiện giao thông thuận tiện này đã trực tiếp thúc đẩy hợp tác thương mại và du lịch phát triển dọc các tuyến đường."
+        },
+        {
+          "hanzi": "不少中小城市以高铁站为核心，建设起新的商务区和产业园，吸引了大量年轻人返乡就业。",
+          "pinyin": "Bùshǎo zhōngxiǎo chéngshì yǐ gāotiězhàn wéi héxīn, jiànshè qǐ xīn de shāngwùqū hé chǎnyèyuán, xīyǐnle dàliàng niánqīngrén fǎnxiāng jiùyè.",
+          "vi": "Không ít thành phố vừa và nhỏ lấy ga tàu cao tốc làm hạt nhân để xây khu thương mại và khu công nghiệp mới, thu hút giới trẻ về quê làm việc."
+        },
+        {
+          "hanzi": "与此同时，“同城效应”也日益明显，越来越多的人选择跨城上班或周末短途出游。",
+          "pinyin": "Yǔ cǐ tóngshí, “tóngchéng xiàoyìng” yě rìyì míngxiǎn, yuè lái yuè duō de rén xuǎnzé kuàchéng shàngbān huò zhōumò duǎntú chūyóu.",
+          "vi": "Đồng thời, 'hiệu ứng đồng đô thị' cũng ngày càng rõ, nhiều người chọn đi làm xuyên thành phố hoặc du lịch ngắn ngày dịp cuối tuần."
+        },
+        {
+          "hanzi": "然而，城市化进程加速也带来了一些现实问题，比如房价上涨与资源分配不均。",
+          "pinyin": "Rán'ér, chéngshìhuà jìnchéng jiāsù yě dàiláile yìxiē xiànshí wèntí, bǐrú fángjià shàngzhǎng yǔ zīyuán fēnpèi bùjūn.",
+          "vi": "Tuy nhiên, đô thị hóa tăng tốc cũng kéo theo những vấn đề thực tế như giá nhà tăng và phân bổ nguồn lực chưa đồng đều."
+        },
+        {
+          "hanzi": "专家指出，交通建设应当与公共服务同步提升，才能实现区域发展的真正均衡。",
+          "pinyin": "Zhuānjiā zhǐchū, jiāotōng jiànshè yīngdāng yǔ gōnggòng fúwù tóngbù tíshēng, cái néng shíxiàn qūyù fāzhǎn de zhēnzhèng jūnhéng.",
+          "vi": "Các chuyên gia chỉ ra rằng hạ tầng giao thông phải đi đôi với nâng cấp dịch vụ công thì mới đạt được sự phát triển vùng miền thực sự cân bằng."
+        },
+        {
+          "hanzi": "随着绿色出行理念的普及，高铁在未来的综合交通体系中仍将发挥关键作用。",
+          "pinyin": "Suízhe lǜsè chūxíng lǐniàn de pǔjí, gāotiě zài wèilái de zōnghé jiāotōng tǐxì zhōng réng jiāng fāhuī guānjiàn zuòyòng.",
+          "vi": "Cùng với sự lan tỏa của tư duy di chuyển xanh, tàu cao tốc sẽ tiếp tục giữ vai trò then chốt trong hệ thống giao thông tương lai."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 0,
+          "target": "逐渐",
+          "options": [
+            "连忙",
+            "逐渐",
+            "偶然",
+            "幸亏"
+          ],
+          "hint": "phó từ diễn tả sự thay đổi dần dần theo thời gian",
+          "explanation": "Quá trình xây dựng mạng lưới đường sắt kéo dài 20 năm nên dùng '逐渐' (dần dần)."
+        },
+        {
+          "sentenceIndex": 1,
+          "target": "缩短",
+          "options": [
+            "缩短",
+            "扩大",
+            "浪费",
+            "推迟"
+          ],
+          "hint": "động từ nghĩa là rút ngắn thời gian/khoảng cách",
+          "explanation": "Tốc độ cao giúp '缩短……距离' (rút ngắn khoảng cách)."
+        },
+        {
+          "sentenceIndex": 4,
+          "target": "以",
+          "options": [
+            "被",
+            "以",
+            "从",
+            "向"
+          ],
+          "hint": "cấu trúc cố định '以……为核心' (lấy... làm hạt nhân)",
+          "explanation": "Mẫu văn viết HSK 5: '以……为……'."
+        },
+        {
+          "sentenceIndex": 7,
+          "target": "均衡",
+          "options": [
+            "紧张",
+            "均衡",
+            "拥挤",
+            "落后"
+          ],
+          "hint": "tính từ chỉ sự phát triển cân đối, hài hòa",
+          "explanation": "'实现区域发展的真正均衡' nghĩa là đạt tới sự phát triển vùng miền cân bằng."
+        }
+      ],
+      "questions": [
+        {
+          "question": "高铁建设对沿线中小城市产生了什么积极影响？",
+          "options": [
+            "减少了旅游人数",
+            "吸引了年轻人返乡就业并带动商业",
+            "让所有工厂关闭",
+            "提高了出行时间"
+          ],
+          "answerIndex": 1,
+          "explanation": "Câu 4–5 cho thấy tàu cao tốc thúc đẩy thương mại, du lịch và thu hút người trẻ quay về làm việc."
+        },
+        {
+          "question": "文章提到城市化加速带来哪些问题？",
+          "options": [
+            "人口太少",
+            "列车速度慢",
+            "房价上涨与资源分配不均",
+            "空气完全没有污染"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu 7 nêu rõ: '比如房价上涨与资源分配不均。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo phong cách tin tức kinh tế - xã hội HSK 5"
+    },
+    {
+      "id": "r-hsk5-03",
+      "level": "HSK5",
+      "levelNum": 5,
+      "type": "article",
+      "topicId": "economy-business",
+      "title": "绿色经济的新机遇",
+      "titlePinyin": "Lǜsè jīngjì de xīn jīyù",
+      "titleVi": "Cơ hội mới của kinh tế xanh",
+      "estimatedMinutes": 5,
+      "summaryVi": "Đánh giá làn sóng đầu tư vào năng lượng tái tạo, xe điện và sản xuất bền vững như động lực tăng trưởng dài hạn.",
+      "grammarIds": [
+        "g-hsk5-02",
+        "g-hsk5-03",
+        "g-hsk5-07"
+      ],
+      "keyVocab": [
+        "能源",
+        "转型",
+        "消费",
+        "企业",
+        "成本",
+        "低碳",
+        "投资"
+      ],
+      "sentences": [
+        {
+          "hanzi": "面对气候变化的严峻挑战，各国政府和企业不得不重新审视传统的经济增长模式。",
+          "pinyin": "Miànduì qìhòu biànhuà de yánjùn tiǎozhàn, gè guó zhèngfǔ hé qǐyè bùdébù chóngxīn shěnshì chuántǒng de jīngjì zēngzhǎng móshì.",
+          "vi": "Trước thách thức gay gắt của biến đổi khí hậu, chính phủ và doanh nghiệp các nước buộc phải xem xét lại mô hình tăng trưởng truyền thống."
+        },
+        {
+          "hanzi": "与其被动承担污染治理的高昂代价，不如提前布局绿色产业，掌握未来发展的主动权。",
+          "pinyin": "Yǔqí bèidòng chéngdān wūrǎn zhìlǐ de gāo'áng dàijià, bùrú tíqián bùjú lǜsè chǎnyè, zhǎngwò wèilái fāzhǎn de zhǔdòngquán.",
+          "vi": "Thay vì thụ động gánh chi phí xử lý ô nhiễm đắt đỏ, thà sớm đầu tư ngành công nghiệp xanh để nắm thế chủ động trong tương lai."
+        },
+        {
+          "hanzi": "如今，太阳能、风能等清洁能源成本持续下降，在许多地区已具备很强的市场竞争力。",
+          "pinyin": "Rújīn, tàiyángnéng, fēngnéng děng qīngjié néngyuán chéngběn chíxù xiàjiàng, zài xǔduō dìqū yǐ jùbèi hěn qiáng de shìchǎng jìngzhēnglì.",
+          "vi": "Ngày nay, chi phí năng lượng sạch như điện mặt trời, điện gió liên tục giảm, đã có sức cạnh tranh rất mạnh tại nhiều khu vực."
+        },
+        {
+          "hanzi": "与此同时，消费者也越来越青睐低碳环保的产品，例如新能源汽车和可循环包装。",
+          "pinyin": "Yǔ cǐ tóngshí, xiāofèizhě yě yuè lái yuè qīnglài dītàn huánbǎo de chǎnpǐn, lìrú xīn néngyuán qìchē hé kě xúnhuán bāozhuāng.",
+          "vi": "Cùng lúc đó, người tiêu dùng cũng ngày càng ưa chuộng sản phẩm ít phát thải thân thiện môi trường như xe điện và bao bì tái chế."
+        },
+        {
+          "hanzi": "对制造企业而言，一旦完成低碳转型，不仅能降低长期能耗，还能提升品牌形象。",
+          "pinyin": "Duì zhìzào qǐyè ér yán, yídàn wánchéng dītàn zhuǎnxíng, bùjǐn néng jiàngdī chángqī nénghào, hái néng tíshēng pǐnpái xíngxiàng.",
+          "vi": "Với doanh nghiệp sản xuất, một khi hoàn tất chuyển đổi carbon thấp thì không chỉ giảm tiêu hao năng lượng dài hạn mà còn nâng cao hình ảnh thương hiệu."
+        },
+        {
+          "hanzi": "当然，绿色转型并非一蹴而就，前期研发投入和技术改造仍需要耐心与资金支持。",
+          "pinyin": "Dāngrán, lǜsè zhuǎnxíng bìng fēi yícù'érjiù, qiánqī yánfā tóurù hé jìshù gǎizào réng xūyào nàixīn yǔ zījīn zhīchí.",
+          "vi": "Dĩ nhiên, chuyển đổi xanh không thể đạt được trong một sớm một chiều; đầu tư nghiên cứu và cải tạo công nghệ ban đầu vẫn cần kiên nhẫn và nguồn vốn."
+        },
+        {
+          "hanzi": "金融机构正在陆续推出绿色信贷和债券，引导社会资本流向环保创新领域。",
+          "pinyin": "Jīnróng jīgòu zhèngzài lùxù tuīchū lǜsè xìndài hé zhàiquàn, yǐndǎo shèhuì zīběn liúxiàng huánbǎo chuàngxīn lǐngyù.",
+          "vi": "Các tổ chức tài chính đang lần lượt tung ra tín dụng và trái phiếu xanh, dẫn dắt dòng vốn xã hội vào lĩnh vực đổi mới môi trường."
+        },
+        {
+          "hanzi": "何况，绿色经济还能催生大量新兴岗位，涵盖技术工程、生态农业和环保服务等方向。",
+          "pinyin": "Hékuàng, lǜsè jīngjì hái néng cuīshēng dàliàng xīnxīng gǎngwèi, hángài jìshù gōngchéng, shēngtài nóngyè hé huánbǎo fúwù děng fāngxiàng.",
+          "vi": "Huống chi kinh tế xanh còn tạo ra nhiều vị trí việc làm mới, trải rộng từ kỹ thuật, nông nghiệp sinh thái tới dịch vụ môi trường."
+        },
+        {
+          "hanzi": "可以说，可持续发展不再只是口号，而是通往高质量繁荣的必由之路。",
+          "pinyin": "Kěyǐ shuō, kě chíxù fāzhǎn bú zài zhǐ shì kǒuhào, ér shì tōngwǎng gāo zhìliàng fánróng de bìyóuzhīlù.",
+          "vi": "Có thể nói phát triển bền vững không còn là khẩu hiệu mà đã trở thành con đường tất yếu dẫn tới thịnh vượng chất lượng cao."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 0,
+          "target": "不得不",
+          "options": [
+            "差不多",
+            "不得不",
+            "无所谓",
+            "来不及"
+          ],
+          "hint": "phủ định kép nghĩa là 'buộc phải / đành phải'",
+          "explanation": "Trước áp lực biến đổi khí hậu, các bên '不得不' (buộc phải) xem xét lại mô hình cũ."
+        },
+        {
+          "sentenceIndex": 1,
+          "target": "与其",
+          "options": [
+            "虽然",
+            "与其",
+            "因为",
+            "除非"
+          ],
+          "hint": "cấu trúc lựa chọn đi cùng '不如'",
+          "explanation": "Cặp '与其……，不如……' nghĩa là 'thay vì..., thà...'."
+        },
+        {
+          "sentenceIndex": 4,
+          "target": "一旦",
+          "options": [
+            "既然",
+            "一旦",
+            "尽管",
+            "除非"
+          ],
+          "hint": "liên từ chỉ giả thiết 'một khi đã xảy ra'",
+          "explanation": "'一旦完成低碳转型' nghĩa là một khi đã hoàn tất chuyển đổi carbon thấp."
+        },
+        {
+          "sentenceIndex": 6,
+          "target": "陆续",
+          "options": [
+            "陆续",
+            "忽然",
+            "连忙",
+            "几乎"
+          ],
+          "hint": "phó từ chỉ hành động diễn ra nối tiếp nhau, từng cái một",
+          "explanation": "Các tổ chức tài chính lần lượt ra mắt sản phẩm tín dụng xanh: '陆续推出'."
+        }
+      ],
+      "questions": [
+        {
+          "question": "低碳转型能为制造企业带来什么好处？",
+          "options": [
+            "无需任何前期投入",
+            "马上取消所有员工",
+            "不需要遵守环保法规",
+            "降低长期能耗并提升品牌形象"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu 5 nói rõ: '不仅能降低长期能耗，还能提升品牌形象。'"
+        },
+        {
+          "question": "为什么说绿色转型“并非一蹴而就”？",
+          "options": [
+            "因为前期研发与改造需要耐心和资金",
+            "因为没人愿意买环保产品",
+            "因为太阳能成本持续上涨",
+            "因为金融机构不支持"
+          ],
+          "answerIndex": 0,
+          "explanation": "Câu 6 giải thích rõ: '前期研发投入和技术改造仍需要耐心与资金支持。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo phong cách bình luận kinh tế HSK 5"
+    },
+    {
+      "id": "r-hsk5-04",
+      "level": "HSK5",
+      "levelNum": 5,
+      "type": "article",
+      "topicId": "culture-art",
+      "title": "一杯茶里的中国文化",
+      "titlePinyin": "Yì bēi chá lǐ de Zhōngguó wénhuà",
+      "titleVi": "Văn hóa Trung Hoa trong một chén trà",
+      "estimatedMinutes": 5,
+      "summaryVi": "Từ nguồn gốc ngàn năm của trà Trung Hoa đến triết lý 'hòa, kính' và xu hướng trà đạo hiện đại của người trẻ.",
+      "grammarIds": [
+        "g-str-05",
+        "g-hsk5-09",
+        "g-advw-02"
+      ],
+      "keyVocab": [
+        "中华民族",
+        "礼仪",
+        "历史",
+        "品味",
+        "心灵",
+        "传统",
+        "融合"
+      ],
+      "sentences": [
+        {
+          "hanzi": "中国是茶的故乡，饮茶习俗距今已有数千年的历史。",
+          "pinyin": "Zhōngguó shì chá de gùxiāng, yǐnchá xísú jùjīn yǐ yǒu shùqiān nián de lìshǐ.",
+          "vi": "Trung Quốc là quê hương của trà, phong tục uống trà tới nay đã có lịch sử hàng nghìn năm."
+        },
+        {
+          "hanzi": "在古人眼中，茶不仅是一种解渴的饮品，更是修身养性、待客交友的媒介。",
+          "pinyin": "Zài gǔrén yǎnzhōng, chá bùjǐn shì yì zhǒng jiěkě de yǐnpǐn, gèng shì xiūshēn yǎngxìng, dàikè jiāoyǒu de méijiè.",
+          "vi": "Trong mắt người xưa, trà không chỉ là thức uống giải khát mà còn là cầu nối tu dưỡng bản thân và tiếp đãi bằng hữu."
+        },
+        {
+          "hanzi": "每当客人来访，主人总会先沏上一杯热茶，这已成为中华民族表达尊重的重要礼仪。",
+          "pinyin": "Měidāng kèrén láifǎng, zhǔrén zǒng huì xiān qīshàng yì bēi rèchá, zhè yǐ chéngwéi Zhōnghuá mínzú biǎodá zūnzhòng de zhòngyào lǐyí.",
+          "vi": "Mỗi khi khách đến thăm, chủ nhà luôn pha một chén trà nóng; đó đã trở thành nghi lễ thể hiện sự tôn trọng."
+        },
+        {
+          "hanzi": "从茶叶种类来看，绿茶清香、红茶醇厚、乌龙茶回甘悠长，各地所产之茶各具特色。",
+          "pinyin": "Cóng cháyè zhǒnglèi lái kàn, lǜchá qīngxiāng, hóngchá chúnhòu, wūlóngchá huígān yōucháng, gèdì suǒ chǎn zhī chá gè jù tèsè.",
+          "vi": "Xét về chủng loại, lục trà thơm thanh, hồng trà đậm đà, ô long hậu vị ngọt sâu; trà mỗi vùng đều có nét riêng."
+        },
+        {
+          "hanzi": "泡茶的过程看似简单，其实十分讲究水温、茶具与时间的配合。",
+          "pinyin": "Pàochá de guòchéng kànsì jiǎndān, qíshí shífēn jiǎngjiu shuǐwēn, chájù yǔ shíjiān de pèihé.",
+          "vi": "Quá trình pha trà tưởng chừng đơn giản, nhưng thực ra rất coi trọng sự hài hòa giữa nhiệt độ nước, trà cụ và thời gian."
+        },
+        {
+          "hanzi": "在快节奏的现代都市里，人们常常忙得停不下来，心灵难免感到疲惫。",
+          "pinyin": "Zài kuài jiézòu de xiàndài dūshì lǐ, rénmen chángcháng máng de tíng bu xiàlái, xīnlíng nánmiǎn gǎndào píbèi.",
+          "vi": "Giữa đô thị hiện đại nhịp sống nhanh, con người thường bận rộn không ngừng khiến tâm hồn khó tránh mệt mỏi."
+        },
+        {
+          "hanzi": "此时坐下来静静地喝一杯茶，闻着淡淡的茶香，烦恼仿佛也随之消散。",
+          "pinyin": "Cǐshí zuò xiàlái jìngjìng de hē yì bēi chá, wénzhe dàndàn de cháxiāng, fánnǎo fǎngfú yě suízhī xiāosàn.",
+          "vi": "Lúc ấy ngồi xuống lặng lẽ nhấp một chén trà, ngửi hương thơm dịu nhẹ, muộn phiền dường như cũng tan biến theo."
+        },
+        {
+          "hanzi": "可见，茶文化之所以历经千年而不衰，正是因为它贴近生活的本质。",
+          "pinyin": "Kějiàn, chá wénhuà zhī suǒyǐ lìjīng qiānnián ér bùshuāi, zhèng shì yīnwèi tā tiējìn shēnghuó de běnzhì.",
+          "vi": "Có thể thấy, văn hóa trà trải qua nghìn năm không suy tàn chính vì nó gắn chặt với bản chất đời sống."
+        },
+        {
+          "hanzi": "如今，不少茶馆还把传统茶艺与现代设计融合起来，让这一古老文化在年轻人中焕发新生。",
+          "pinyin": "Rújīn, bùshǎo cháguǎn hái bǎ chuántǒng cháyì yǔ xiàndài shèjì rónghé qǐlái, ràng zhè yì gǔlǎo wénhuà zài niánqīngrén zhōng huànfā xīnshēng.",
+          "vi": "Ngày nay, nhiều quán trà còn kết hợp trà nghệ truyền thống với thiết kế hiện đại, giúp nền văn hóa lâu đời này bừng sức sống mới trong giới trẻ."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 2,
+          "target": "礼仪",
+          "options": [
+            "价格",
+            "礼仪",
+            "风景",
+            "广告"
+          ],
+          "hint": "danh từ chỉ phép lịch sự, nghi thức tiếp khách",
+          "explanation": "Mời trà khách là một '重要礼仪' (nghi lễ quan trọng)."
+        },
+        {
+          "sentenceIndex": 3,
+          "target": "之",
+          "options": [
+            "之",
+            "地",
+            "得",
+            "着"
+          ],
+          "hint": "trợ từ văn viết tương đương '的' trong cụm '所产之茶'",
+          "explanation": "Cấu trúc văn viết HSK 5: '所 + V + 之 + N' ('各地所产之茶')."
+        },
+        {
+          "sentenceIndex": 7,
+          "target": "可见",
+          "options": [
+            "幸亏",
+            "难怪",
+            "可见",
+            "难道"
+          ],
+          "hint": "từ nối rút ra kết luận từ những điều đã nêu",
+          "explanation": "'可见' dùng để tổng kết, rút ra nhận định ('Có thể thấy rằng...')."
+        },
+        {
+          "sentenceIndex": 8,
+          "target": "融合",
+          "options": [
+            "分开",
+            "融合",
+            "拒绝",
+            "忽略"
+          ],
+          "hint": "động từ nghĩa là hòa quyện, kết hợp hai yếu tố",
+          "explanation": "'把传统茶艺与现代设计融合起来' nghĩa là kết hợp trà nghệ truyền thống với thiết kế hiện đại."
+        }
+      ],
+      "questions": [
+        {
+          "question": "文中提到泡茶讲究哪三个方面的配合？",
+          "options": [
+            "天气、音乐和灯光",
+            "水温、茶具与时间",
+            "价格、包装和地点",
+            "朋友、茶叶和糖"
+          ],
+          "answerIndex": 1,
+          "explanation": "Câu 5 nói rõ: '十分讲究水温、茶具与时间的配合。'"
+        },
+        {
+          "question": "为什么传统茶文化现在受到年轻人欢迎？",
+          "options": [
+            "因为茶比水更便宜",
+            "因为学校强制要求",
+            "因为把传统茶艺与现代设计融合起来",
+            "因为可以代替吃饭"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu cuối nêu: '把传统茶艺与现代设计融合起来，让这一古老文化在年轻人中焕发新生。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo chủ đề văn hóa truyền thống Trung Hoa HSK 5"
+    },
+    {
+      "id": "r-hsk6-01",
+      "level": "HSK6",
+      "levelNum": 6,
+      "type": "article",
+      "topicId": "tech-media",
+      "title": "数字化转型中的机遇与挑战",
+      "titlePinyin": "Shùzìhuà zhuǎnxíng zhōng de jīyù yǔ tiǎozhàn",
+      "titleVi": "Cơ hội và thách thức trong chuyển đổi số",
+      "estimatedMinutes": 6,
+      "summaryVi": "Bài bình luận chuyên sâu về chuyển đổi số trong doanh nghiệp, nhấn mạnh tư duy tổ chức và năng lực nhân sự song hành cùng công nghệ.",
+      "grammarIds": [
+        "g-hsk6-01",
+        "g-hsk6-02",
+        "g-hsk6-05"
+      ],
+      "keyVocab": [
+        "数字化",
+        "信息",
+        "数据",
+        "保障",
+        "素养",
+        "战略",
+        "协同"
+      ],
+      "sentences": [
+        {
+          "hanzi": "在当今全球经济格局加速演变的背景下，数字化转型早已不再是企业的可选项，而是关乎生存与竞争力的必答题。",
+          "pinyin": "Zài dāngjīn quánqiú jīngjì géjú jiāsù yǎnbiàn de bèijǐng xià, shùzìhuà zhuǎnxíng zǎoyǐ bú zài shì qǐyè de kěxuǎnxiàng, ér shì guānhū shēngcún yǔ jìngzhēnglì de bìdátí.",
+          "vi": "Trong bối cảnh cục diện kinh tế toàn cầu biến đổi nhanh chóng hiện nay, chuyển đổi số không còn là lựa chọn phụ mà là bài toán bắt buộc liên quan đến sự tồn tại và năng lực cạnh tranh của doanh nghiệp."
+        },
+        {
+          "hanzi": "通过云计算、大数据及物联网等手段，传统产业得以突破地域与信息限制，显著提升运营效率。",
+          "pinyin": "Tōngguò yún jìsuàn, dà shùjù jí wùliánwǎng děng shǒuduàn, chuántǒng chǎnyè déyǐ tūpò dìyù yǔ xìnxī xiànzhì, xiǎnzhù tíshēng yùnyíng xiàolǜ.",
+          "vi": "Nhờ điện toán đám mây, dữ liệu lớn và Internet vạn vật, ngành công nghiệp truyền thống có thể vượt qua giới hạn địa lý và thông tin, nâng cao rõ rệt hiệu quả vận hành."
+        },
+        {
+          "hanzi": "然而，不少企业在推进转型的过程中却陷入了“重技术、轻管理”的误区。",
+          "pinyin": "Rán'ér, bùshǎo qǐyè zài tuījìn zhuǎnxíng de guòchéng zhōng què xiànrùle “zhòng jìshù, qīng guǎnlǐ” de wùqū.",
+          "vi": "Tuy nhiên, không ít doanh nghiệp trong quá trình triển khai lại rơi vào ngộ nhận 'trọng công nghệ, xem nhẹ quản trị'."
+        },
+        {
+          "hanzi": "固然先进的软件系统能够带来一时的数据可视化，但如果内部业务流程未经重构，各部门之间依然会形成难以打通的“信息孤岛”。",
+          "pinyin": "Gùrán xiānjìn de ruǎnjiàn xìtǒng nénggòu dàilái yìshí de shùjù kěshìhuà, dàn rúguǒ nèibù yèwù liúchéng wèijīng chónggòu, gè bùmén zhījiān yīrán huì xíngchéng nányǐ dǎtōng de “xìnxī gūdǎo”.",
+          "vi": "Quả thực hệ thống phần mềm hiện đại mang lại khả năng trực quan hóa dữ liệu trước mắt, nhưng nếu quy trình nội bộ không được tái cấu trúc thì giữa các phòng ban vẫn tồn tại những 'ốc đảo thông tin'."
+        },
+        {
+          "hanzi": "更令人担忧的是，缺乏统一的安全标准，往往使核心商业机密面临泄露风险。",
+          "pinyin": "Gèng lìng rén dānyōu de shì, quēfá tǒngyī de ānquán biāozhǔn, wǎngwǎng shǐ héxīn shāngyè jīmì miànlín xièlòu fēngxiǎn.",
+          "vi": "Đáng lo hơn là việc thiếu tiêu chuẩn bảo mật thống nhất thường khiến bí mật kinh doanh cốt lõi đối mặt nguy cơ rò rỉ."
+        },
+        {
+          "hanzi": "因此，真正的数字化转型绝非简单地购置几套新设备，而是一场触及组织架构与商业模式的系统性变革。",
+          "pinyin": "Yīncǐ, zhēnzhèng de shùzìhuà zhuǎnxíng jué fēi jiǎndān de gòuzhì jǐ tào xīn shèbèi, ér shì yì chǎng chùjí zǔzhī jiàgòu yǔ shāngyè móshì de xìtǒngxìng biàngé.",
+          "vi": "Do đó, chuyển đổi số thực sự tuyệt nhiên không phải chỉ mua vài bộ thiết bị mới, mà là cuộc cải cách mang tính hệ thống chạm tới cơ cấu tổ chức và mô hình kinh doanh."
+        },
+        {
+          "hanzi": "领导层须率先树立数据驱动的决策意识，并对跨部门协同机制予以制度保障。",
+          "pinyin": "Lǐngdǎocéng xū shuàixiān shùlì shùjù qūdòng de juécè yìshí, bìng duì kuà bùmén xiétóng jīzhì yǔyǐ zhìdù bǎozhàng.",
+          "vi": "Ban lãnh đạo cần đi đầu xây dựng tư duy ra quyết định dựa trên dữ liệu, đồng thời bảo đảm về mặt cơ chế cho sự phối hợp liên phòng ban."
+        },
+        {
+          "hanzi": "与此同时，企业亦应重视员工数字素养的培养，鼓励一线人员参与工具优化。",
+          "pinyin": "Yǔ cǐ tóngshí, qǐyè yì yìng zhòngshì yuángōng shùzì sùyǎng de péiyǎng, gǔlì yíxiàn rényuán cānyù gōngjù yōuhuà.",
+          "vi": "Song song đó, doanh nghiệp cũng phải chú trọng bồi dưỡng năng lực số cho nhân viên, khuyến khích đội ngũ trực tiếp tham gia tối ưu công cụ."
+        },
+        {
+          "hanzi": "哪怕短期内投入较大、见效较慢，只要方向明确且稳步落实，数字化红利终究会逐步显现。",
+          "pinyin": "Nǎpà duǎnqī nèi tóurù jiào dà, jiànxiào jiào màn, zhǐyào fāngxiàng míngquè qiě wěnbù luòshí, shùzìhuà hónglì zhōngjiū huì zhúbù xiǎnxiàn.",
+          "vi": "Dẫu trong ngắn hạn mức đầu tư lớn và hiệu quả đến chậm, chỉ cần định hướng rõ ràng và triển khai vững chắc thì thành quả số hóa rốt cuộc sẽ dần hiện rõ."
+        },
+        {
+          "hanzi": "归根结底，技术只是赋能的杠杆，唯有“以人为本”的持续进化，方能在激烈竞争中行稳致远。",
+          "pinyin": "Guīgēn jiédǐ, jìshù zhǐ shì fùnéng de gànggǎn, wéiyǒu “yǐ rén wéi běn” de chíxù jìnhuà, fāng néng zài jīliè jìngzhēng zhōng xíngwěn zhìyuǎn.",
+          "vi": "Suy cho cùng, công nghệ chỉ là đòn bẩy trao quyền; chỉ có sự tiến hóa bền bỉ 'lấy con người làm gốc' mới giúp doanh nghiệp tiến vững đi xa trong cạnh tranh khốc liệt."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 1,
+          "target": "得以",
+          "options": [
+            "得以",
+            "加以",
+            "免得",
+            "以致"
+          ],
+          "hint": "động từ chức năng văn viết nghĩa là 'có thể / nhờ đó mà'",
+          "explanation": "Cấu trúc HSK 6: '借助……，传统产业得以突破……'."
+        },
+        {
+          "sentenceIndex": 3,
+          "target": "固然",
+          "options": [
+            "固然",
+            "哪怕",
+            "何必",
+            "以免"
+          ],
+          "hint": "liên từ nhượng bộ văn viết: 'tuy/quả thật là..., nhưng...'",
+          "explanation": "'固然……，但……' thừa nhận lợi ích bề nổi trước khi nêu mặt hạn chế."
+        },
+        {
+          "sentenceIndex": 6,
+          "target": "予以",
+          "options": [
+            "予以",
+            "足以",
+            "无非",
+            "不免"
+          ],
+          "hint": "động từ chức năng văn viết nghĩa là 'đem lại / ban hành / trao cho'",
+          "explanation": "'对……予以制度保障' là cách diễn đạt trang trọng điển hình HSK 6."
+        },
+        {
+          "sentenceIndex": 8,
+          "target": "哪怕",
+          "options": [
+            "既然",
+            "哪怕",
+            "可见",
+            "否则"
+          ],
+          "hint": "liên từ giả thiết nhượng bộ 'cho dù / dẫu rằng'",
+          "explanation": "'哪怕短期内投入较大……，只要……就……' nhấn mạnh sự kiên trì."
+        }
+      ],
+      "questions": [
+        {
+          "question": "企业在推进数字化转型时常陷入什么误区？",
+          "options": [
+            "不愿意买电脑",
+            "完全禁止线上办公",
+            "只关注海外市场",
+            "重技术、轻管理，形成信息孤岛"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu 3–4 chỉ rõ ngộ nhận '重技术、轻管理' và tình trạng '信息孤岛' khi không tái cấu trúc quy trình."
+        },
+        {
+          "question": "作者认为数字化转型成功的关键最终在于什么？",
+          "options": [
+            "以人为本的持续进化与组织协同",
+            "购置最贵的设备",
+            "完全裁减基层员工",
+            "隐瞒所有商业数据"
+          ],
+          "answerIndex": 0,
+          "explanation": "Câu cuối khẳng định: '唯有以人为本的持续进化，方能在激烈竞争中行稳致远。'"
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo phong cách xã luận kinh tế - công nghệ HSK 6"
+    },
+    {
+      "id": "r-hsk6-02",
+      "level": "HSK6",
+      "levelNum": 6,
+      "type": "article",
+      "topicId": "society-law",
+      "title": "老龄化社会的养老新模式",
+      "titlePinyin": "Lǎolínghuà shèhuì de yǎnglǎo xīn móshì",
+      "titleVi": "Mô hình chăm sóc người cao tuổi mới trong xã hội già hóa",
+      "estimatedMinutes": 6,
+      "summaryVi": "Thảo luận thách thức già hóa dân số, sự kết hợp giữa dưỡng lão tại nhà - cộng đồng - viện dưỡng lão cùng cơ hội của 'kinh tế bạc'.",
+      "grammarIds": [
+        "g-hsk6-03",
+        "g-hsk6-04",
+        "g-hsk6-08"
+      ],
+      "keyVocab": [
+        "体系",
+        "照料",
+        "社区",
+        "孤独",
+        "尊严",
+        "保障",
+        "丰富多彩"
+      ],
+      "sentences": [
+        {
+          "hanzi": "随着人均预期寿命延长以及生育率持续走低，全球许多国家和地区正步入深度老龄化社会。",
+          "pinyin": "Suízhe rénjūn yùqī shòumìng yáncháng yǐjí shēngyùlǜ chíxù zǒudī, quánqiú xǔduō guójiā hé dìqū zhèng bùrù shēndù lǎolínghuà shèhuì.",
+          "vi": "Cùng với tuổi thọ trung bình tăng và tỷ lệ sinh tiếp tục giảm, nhiều quốc gia và khu vực trên thế giới đang bước vào giai đoạn già hóa dân số sâu sắc."
+        },
+        {
+          "hanzi": "鉴于家庭规模日益缩小，传统完全依赖子女照料的养老方式已难以为继。",
+          "pinyin": "Jiànyú jiātíng guīmó rìyì suōxiǎo, chuántǒng wánquán yīlài zǐnǚ zhàoliào de yǎnglǎo fāngshì yǐ nányǐ wéijì.",
+          "vi": "Xét thấy quy mô gia đình ngày càng thu hẹp, phương thức phụng dưỡng truyền thống hoàn toàn dựa vào con cái khó lòng duy trì mãi."
+        },
+        {
+          "hanzi": "倘若缺乏健全的社会支持体系，独居老人不仅面临生活不便，更易陷入心理孤独与健康风险。",
+          "pinyin": "Tǎngruò quēfá jiànquán de shèhuì zhīchí tǐxì, dújū lǎorén bùjǐn miànlín shēnghuó búbiàn, gèng yì xiànrù xīnlǐ gūdú yǔ jiànkāng fēngxiǎn.",
+          "vi": "Nếu thiếu hệ thống hỗ trợ xã hội vững chắc, người cao tuổi sống một mình không chỉ gặp bất tiện sinh hoạt mà còn dễ rơi vào cô đơn và rủi ro sức khỏe."
+        },
+        {
+          "hanzi": "为此，近年来多地开始探索“居家、社区、机构”三方联动的养老服务新格局。",
+          "pinyin": "Wèicǐ, jìnniánlái duōdì kāishǐ tànsuǒ “jūjiā, shèqū, jīgòu” sānfāng liándòng de yǎnglǎo fúwù xīn géjú.",
+          "vi": "Vì thế, những năm gần đây nhiều nơi đã thử nghiệm mô hình liên kết ba bên 'tại nhà - cộng đồng - cơ sở dưỡng lão'."
+        },
+        {
+          "hanzi": "白天，老人可以在社区日间照料中心用餐、理疗并结交朋友，傍晚再回到熟悉的家中休息。",
+          "pinyin": "Báitiān, lǎorén kěyǐ zài shèqū rìjiān zhàoliào zhōngxīn yòngcān, lǐliáo bìng jiéjiāo péngyou, bàngwǎn zài huídào shúxī de jiāzhōng xiūxi.",
+          "vi": "Ban ngày, người cao tuổi có thể ăn uống, vật lý trị liệu và kết bạn tại trung tâm chăm sóc ban ngày ở khu phố, tối lại trở về ngôi nhà quen thuộc nghỉ ngơi."
+        },
+        {
+          "hanzi": "与此同时，智能手环、远程问诊和防跌倒监测等适老化科技，也使照护效率大幅提升，以免发生意外时无人察觉。",
+          "pinyin": "Yǔ cǐ tóngshí, zhìnéng shǒuhuán, yuǎnchéng wènzhěn hé fáng diēdǎo jiāncè děng shìlǎohuà kējì, yě shǐ zhàohù xiàolǜ dàfú tíshēng, yǐmiǎn fāshēng yìwài shí wúrén chájué.",
+          "vi": "Đồng thời, vòng đeo thông minh, khám bệnh từ xa và cảm biến chống té ngã cũng giúp nâng cao hiệu quả chăm sóc, tránh tình huống xảy ra sự cố mà không ai hay biết."
+        },
+        {
+          "hanzi": "值得一提的是，老龄化并非单纯的社会负担，它同样孕育着潜力巨大的“银发经济”。",
+          "pinyin": "Zhídé yìtí de shì, lǎolínghuà bìng fēi dānchún de shèhuì fùdān, tā tóngyàng yùnyùzhe qiánlì jùdà de “yínfà jīngjì”.",
+          "vi": "Đáng chú ý là già hóa dân số không đơn thuần là gánh nặng xã hội, nó cũng ươm mầm nền 'kinh tế bạc' đầy tiềm năng."
+        },
+        {
+          "hanzi": "从康养旅游到老年大学，许多精力充沛的长者正积极追求丰富多彩的晚年生活。",
+          "pinyin": "Cóng kāngyǎng lǚyóu dào lǎonián dàxué, xǔduō jīnglì chōngpèi de zhǎngzhě zhèng jījí zhuīqiú fēngfù duōcǎi de wǎnnián shēnghuó.",
+          "vi": "Từ du lịch nghỉ dưỡng phục hồi tới trường đại học dành cho người cao tuổi, nhiều bậc cao niên sung sức đang tích cực tận hưởng tuổi xế chiều phong phú."
+        },
+        {
+          "hanzi": "反之，若社会依然带着刻板印象看待老年人，则难免错失他们宝贵的经验与智慧。",
+          "pinyin": "Fǎnzhī, ruò shèhuì yīrán dàizhe kèbǎn yìnxiàng kàndài lǎoniánrén, zé nánmiǎn cuòshī tāmen bǎoguì de jīngyàn yǔ zhìhuì.",
+          "vi": "Ngược lại, nếu xã hội vẫn giữ định kiến với người lớn tuổi thì khó tránh khỏi việc đánh mất kinh nghiệm và trí tuệ quý báu của họ."
+        },
+        {
+          "hanzi": "总而言之，构建有温度、有尊严的养老体系，既是对长辈的回报，也是衡量社会文明程度的重要标尺。",
+          "pinyin": "Zǒng'éryánzhī, gòujiàn yǒu wēndù, yǒu zūnyán de yǎnglǎo tǐxì, jì shì duì zhǎngbèi de huíbào, yě shì héngliáng shèhuì wénmíng chéngdù de zhòngyào biāochǐ.",
+          "vi": "Tóm lại, xây dựng hệ thống an sinh tuổi già ấm áp và có phẩm giá vừa là sự đền đáp cho thế hệ đi trước, vừa là thước đo mức độ văn minh của xã hội."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 1,
+          "target": "鉴于",
+          "options": [
+            "鉴于",
+            "即使",
+            "哪怕",
+            "除非"
+          ],
+          "hint": "giới từ văn viết mở đầu lý do/bối cảnh dẫn tới giải pháp",
+          "explanation": "'鉴于……' nghĩa là 'xét thấy / dựa trên tình hình...' (dùng ở đầu câu bình luận HSK 6)."
+        },
+        {
+          "sentenceIndex": 5,
+          "target": "以免",
+          "options": [
+            "因为",
+            "以免",
+            "固然",
+            "可见"
+          ],
+          "hint": "liên từ chỉ mục đích phòng tránh chuyện xấu xảy ra",
+          "explanation": "'以免发生意外时无人察觉' nghĩa là nhằm tránh việc xảy ra sự cố mà không ai biết."
+        },
+        {
+          "sentenceIndex": 6,
+          "target": "并非",
+          "options": [
+            "并非",
+            "难免",
+            "未免",
+            "无非"
+          ],
+          "hint": "phó từ phủ định trang trọng: 'không hẳn là / hoàn toàn không phải'",
+          "explanation": "'老龄化并非单纯的社会负担' phủ định cách nhìn phiến diện về già hóa."
+        },
+        {
+          "sentenceIndex": 9,
+          "target": "总而言之",
+          "options": [
+            "反之",
+            "总而言之",
+            "况且",
+            "尽管如此"
+          ],
+          "hint": "thành ngữ tổng kết toàn bài ở đoạn kết",
+          "explanation": "'总而言之' nghĩa là 'tóm lại / nói chung lại'."
+        }
+      ],
+      "questions": [
+        {
+          "question": "“社区日间照料中心”的主要功能是什么？",
+          "options": [
+            "替代所有医院",
+            "让老人白天用餐理疗交友，傍晚回家",
+            "强制老人全年居住",
+            "只负责出售智能手表"
+          ],
+          "answerIndex": 1,
+          "explanation": "Câu 5 miêu tả rõ hoạt động ban ngày tại trung tâm và tối về nhà nghỉ."
+        },
+        {
+          "question": "文章如何评价“老龄化”对经济的影响？",
+          "options": [
+            "只会拖累经济增长",
+            "与经济发展毫无关系",
+            "虽有挑战但也孕育潜力巨大的“银发经济”",
+            "完全可以通过降低寿命解决"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu 7–8 nhấn mạnh cơ hội của '银发经济', từ du lịch nghỉ dưỡng đến đại học tuổi già."
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo phong cách chuyên luận xã hội HSK 6"
+    },
+    {
+      "id": "r-hsk79-01",
+      "level": "HSK7-9",
+      "levelNum": 7,
+      "type": "article",
+      "topicId": "culture-art",
+      "title": "跨文化交流与软实力构建",
+      "titlePinyin": "Kuà wénhuà jiāoliú yǔ ruǎnshílì gòujiàn",
+      "titleVi": "Giao lưu liên văn hóa và kiến tạo sức mạnh mềm",
+      "estimatedMinutes": 7,
+      "summaryVi": "Tiểu luận chuyên sâu về ngoại giao văn hóa, nguyên tắc bình đẳng - thấu hiểu và vai trò của sáng tạo nghệ thuật đương đại trong đối thoại quốc tế.",
+      "grammarIds": [
+        "g-hsk6-01",
+        "g-hsk6-05",
+        "g-advw-04"
+      ],
+      "keyVocab": [
+        "文明",
+        "对话",
+        "偏见",
+        "共鸣",
+        "传播",
+        "交流",
+        "软实力"
+      ],
+      "sentences": [
+        {
+          "hanzi": "在全球化深度演进与地缘格局复杂交织的当下，文明之间的对话与互鉴显得尤为珍贵。",
+          "pinyin": "Zài quánqiúhuà shēndù yǎnjìn yǔ dìyuán géjú fùzá jiāozhī de dāngxià, wénmíng zhījiān de duìhuà yǔ hùjiàn xiǎnde yóuwéi zhēnguì.",
+          "vi": "Trong bối cảnh toàn cầu hóa tiến sâu và cục diện địa chính trị đan xen phức tạp hiện nay, đối thoại và học hỏi lẫn nhau giữa các nền văn minh trở nên đặc biệt quý giá."
+        },
+        {
+          "hanzi": "所谓文化软实力，绝非单向度的价值灌输，而在于通过真诚沟通赢得他者的理解与尊重。",
+          "pinyin": "Suǒwèi wénhuà ruǎnshílì, jué fēi dānxiàngdù de jiàzhí guànshū, ér zàiyú tōngguò zhēnchéng gōutōng yíngdé tāzhě de lǐjiě yǔ zūnzhòng.",
+          "vi": "Cái gọi là sức mạnh mềm văn hóa tuyệt nhiên không phải sự áp đặt giá trị một chiều, mà nằm ở việc giành được sự thấu hiểu và tôn trọng qua giao tiếp chân thành."
+        },
+        {
+          "hanzi": "纵观人类历史，凡是能够长久流传并跨越国界的文化符号，无不植根于对普遍人性的深刻洞察。",
+          "pinyin": "Zòngguān rénlèi lìshǐ, fánshì nénggòu chángjiǔ liúchuán bìng kuàyuè guójiè de wénhuà fúhào, wúbù zhígēn yú duì pǔbiàn rénxìng de shēnkè dòngchá.",
+          "vi": "Nhìn lại lịch sử nhân loại, phàm những biểu tượng văn hóa có thể trường tồn và vượt biên giới đều bắt rễ từ sự thấu thị sâu sắc về nhân tính phổ quát."
+        },
+        {
+          "hanzi": "然而，跨文化传播往往伴随着误读与刻板印象，若想打破隔阂，谈何容易？",
+          "pinyin": "Rán'ér, kuà wénhuà chuánbō wǎngwǎng bàn suízhe wùdú yǔ kèbǎn yìnxiàng, ruò xiǎng dǎpò géhé, tán hé róngyì?",
+          "vi": "Tuy vậy, truyền thông liên văn hóa thường đi kèm hiểu lầm và định kiến; muốn phá bỏ bức tường ngăn cách há chẳng dễ dàng gì."
+        },
+        {
+          "hanzi": "一方面，翻译不仅是语言层面的转换，更是语境与审美意蕴的再创造，稍有不慎便会失真。",
+          "pinyin": "Yì fāngmiàn, fānyì bùjǐn shì yǔyán céngmiàn de zhuǎnhuàn, gèng shì yǔjìng yǔ shěnměi yìyùn de zài chuàngzào, shāo yǒu búshèn biàn huì shīzhēn.",
+          "vi": "Một mặt, dịch thuật không chỉ là chuyển đổi mặt ngôn ngữ mà còn là sự tái sáng tạo ngữ cảnh và hàm ý thẩm mỹ; sơ sẩy chút thôi là đánh mất nét chân thực."
+        },
+        {
+          "hanzi": "另一方面，宏大叙事固然气势磅礴，但真正能触动普通受众心弦的，莫过于细腻鲜活的个体故事。",
+          "pinyin": "Lìng yì fāngmiàn, hóngdà xùshì gùrán qìshì pángbó, dàn zhēnzhèng néng chùdòng pǔtōng shòuzhòng xīnxián de, mò guòyú xìnì xiānhuó de gètǐ gùshi.",
+          "vi": "Mặt khác, tự sự vĩ mô quả thực hào hùng, nhưng điều thực sự lay động trái tim công chúng bình thường không gì bằng những câu chuyện cá nhân tinh tế, sống động."
+        },
+        {
+          "hanzi": "近年来，无论是国产电影、独立游戏，还是传统工艺的当代衍生，皆在海外年轻群体中引发了热烈反响。",
+          "pinyin": "Jìnniánlái, wúlùn shì guóchǎn diànyǐng, dúlì yóuxì, háishi chuántǒng gōngyì de dāngdài yǎnshēng, jiē zài hǎiwài niánqīng qúntǐ zhōng yǐnfāle rèliè fǎnxiǎng.",
+          "vi": "Những năm gần đây, từ phim điện ảnh, trò chơi độc lập đến các sản phẩm phái sinh đương đại từ thủ công truyền thống đều tạo tiếng vang sôi nổi trong giới trẻ quốc tế."
+        },
+        {
+          "hanzi": "这恰恰印证了：当本土审美与现代媒介有机衔接，传统文化便得以摆脱陈旧标签，重获世界性表达。",
+          "pinyin": "Zhè qiàqià yìnzhèngle: dāng běntǔ shěnměi yǔ xiàndài méijiè yǒujī xiánjiē, chuántǒng wénhuà biàn déyǐ bǎituō chénjiù biāoqiān, chónghuò shìjièxìng biǎodá.",
+          "vi": "Điều này càng chứng minh rằng khi thẩm mỹ bản địa gắn kết hữu cơ với truyền thông hiện đại, văn hóa truyền thống sẽ thoát khỏi nhãn mác cũ kỹ để tìm lại tiếng nói mang tầm thế giới."
+        },
+        {
+          "hanzi": "当然，在积极“走出去”的同时，保持开放谦逊的学习姿态同样不可或缺。",
+          "pinyin": "Dāngrán, zài jījí “zǒu chūqù” de tóngshí, bǎochí kāifàng qiānxùn de xuéxí zītài tóngyàng bùkě huòquē.",
+          "vi": "Tất nhiên, song song với việc chủ động 'bước ra thế giới', thái độ học hỏi cởi mở và khiêm nhường cũng không thể thiếu."
+        },
+        {
+          "hanzi": "何尝有人仅凭自我赞美就能赢得敬意？唯有彼此倾听、平等相待，方能达成深层次的情感共鸣。",
+          "pinyin": "Hécháng yǒu rén jǐn píng zìwǒ zànměi jiù néng yíngdé jìngyì? Wéiyǒu bǐcǐ qīngtīng, píngděng xiāngdài, fāng néng dáchéng shēncéngcì de qínggǎn gòngmíng.",
+          "vi": "Chẳng ai chỉ nhờ tự ca ngợi mình mà giành được sự kính trọng cả. Chỉ khi lắng nghe lẫn nhau và đối xử bình đẳng mới đạt tới sự đồng cảm sâu sắc."
+        },
+        {
+          "hanzi": "展望未来，唯有培育兼具本土根基与全球视野的创作者，文化交流才能细水长流、泽被后世。",
+          "pinyin": "Zhǎnwàng wèilái, wéiyǒu péiyù jiānjù běntǔ gēnjī yǔ quánqiú shìyě de chuàngzuòzhě, wénhuà jiāoliú cái néng xìshuǐ chángliú, zébèi hòushì.",
+          "vi": "Hướng tới tương lai, chỉ khi bồi dưỡng được thế hệ sáng tạo vừa vững gốc bản địa vừa có tầm nhìn toàn cầu thì giao lưu văn hóa mới chảy mãi bền lâu và lưu truyền cho hậu thế."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 2,
+          "target": "无不",
+          "options": [
+            "无不",
+            "未必",
+            "何必",
+            "不料"
+          ],
+          "hint": "phủ định kép văn viết mang nghĩa 'không cái nào là không / đều'",
+          "explanation": "'无不植根于……' nhấn mạnh toàn bộ đều bắt rễ từ sự thấu hiểu nhân tính."
+        },
+        {
+          "sentenceIndex": 3,
+          "target": "谈何容易",
+          "options": [
+            "显而易见",
+            "谈何容易",
+            "顺理成章",
+            "微不足道"
+          ],
+          "hint": "thành ngữ tu từ diễn tả việc gì nói thì dễ nhưng làm vô cùng khó",
+          "explanation": "'若想打破隔阂，谈何容易？' (muốn phá bỏ rào cản đâu dễ dàng gì)."
+        },
+        {
+          "sentenceIndex": 5,
+          "target": "莫过于",
+          "options": [
+            "莫过于",
+            "无非是",
+            "至于",
+            "鉴于"
+          ],
+          "hint": "cấu trúc cao cấp nghĩa là 'không gì bằng / hơn hết là'",
+          "explanation": "'莫过于细腻鲜活的个体故事' nhấn mạnh câu chuyện cá nhân là điều lay động nhất."
+        },
+        {
+          "sentenceIndex": 9,
+          "target": "共鸣",
+          "options": [
+            "冲突",
+            "共鸣",
+            "误解",
+            "隔阂"
+          ],
+          "hint": "danh từ chỉ sự đồng điệu, đồng cảm sâu sắc",
+          "explanation": "'达成深层次的情感共鸣' nghĩa là đạt được sự đồng cảm sâu sắc về cảm xúc."
+        }
+      ],
+      "questions": [
+        {
+          "question": "作者认为跨文化传播中什么最能打动普通受众？",
+          "options": [
+            "单向度的口号宣传",
+            "宏大抽象的理论",
+            "昂贵的广告投放",
+            "细腻鲜活的个体故事"
+          ],
+          "answerIndex": 3,
+          "explanation": "Câu 6 nhấn mạnh: '真正能触动普通受众心弦的，莫过于细腻鲜活的个体故事。'"
+        },
+        {
+          "question": "文中指出未来文化交流可持续的关键是什么？",
+          "options": [
+            "培育兼具本土根基与全球视野的创作者",
+            "完全封闭本土文化",
+            "拒绝现代媒介",
+            "只翻译古典文学"
+          ],
+          "answerIndex": 0,
+          "explanation": "Câu cuối khẳng định việc nuôi dưỡng những người sáng tạo hội tụ gốc rễ bản địa và tầm nhìn toàn cầu."
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo phong cách xã luận học thuật HSK 7–9"
+    },
+    {
+      "id": "r-hsk79-02",
+      "level": "HSK7-9",
+      "levelNum": 7,
+      "type": "article",
+      "topicId": "science-logic",
+      "title": "基础研究与自主创新的长远价值",
+      "titlePinyin": "Jīchǔ yánjiū yǔ zìzhǔ chuàngxīn de chángyuǎn jiàzhí",
+      "titleVi": "Giá trị lâu dài của nghiên cứu cơ bản và đổi mới sáng tạo tự chủ",
+      "estimatedMinutes": 7,
+      "summaryVi": "Phân tích tầm quan trọng sống còn của nghiên cứu khoa học cơ bản, cơ chế bao dung thất bại và sự phối hợp giữa đại học - doanh nghiệp.",
+      "grammarIds": [
+        "g-hsk6-01",
+        "g-hsk6-09",
+        "g-neg-05"
+      ],
+      "keyVocab": [
+        "创新",
+        "基础",
+        "突破",
+        "科研",
+        "成果",
+        "生态",
+        "转化"
+      ],
+      "sentences": [
+        {
+          "hanzi": "纵观近现代科技史，每一次颠覆性技术浪潮的兴起，无不源于基础研究领域的原始突破。",
+          "pinyin": "Zòngguān jìnxiàndài kējìshǐ, měi yí cì diānfùxìng jìshù làngcháo de xīngqǐ, wúbù yuányú jīchǔ yánjiū lǐngyù de yuánshǐ tūpò.",
+          "vi": "Nhìn suốt lịch sử khoa học công nghệ cận hiện đại, mỗi làn sóng công nghệ mang tính đột phá trỗi dậy đều bắt nguồn từ phát hiện gốc trong nghiên cứu cơ bản."
+        },
+        {
+          "hanzi": "无论是量子力学催生的半导体革命，还是分子生物学铺就的精准医疗之路，莫不是“厚积薄发”的生动写照。",
+          "pinyin": "Wúlùn shì liàngzǐ lìxué cuīshēng de bàndǎotǐ gémìng, háishi fēnzǐ shēngwùxué pūjiù de jīngzhǔn yīliáo zhī lù, mò bú shì “hòujī bófā” de shēngdòng xiězhào.",
+          "vi": "Từ cuộc cách mạng bán dẫn do cơ học lượng tử khai sinh đến con đường y học chính xác nhờ sinh học phân tử, tất cả đều minh chứng sống động cho quy luật tích lũy dày rồi mới bứt phá."
+        },
+        {
+          "hanzi": "然而，与追求短期商业回报的应用开发不同，基础研究往往周期漫长、前景未卜，难以立竿见影。",
+          "pinyin": "Rán'ér, yǔ zhuīqiú duǎnqī shāngyè huíbào de yìngyòng kāifā bùtóng, jīchǔ yánjiū wǎngwǎng zhōuqī màncháng, qiánjǐng wèibǔ, nányǐ lìgān jiànyǐng.",
+          "vi": "Tuy vậy, khác với phát triển ứng dụng theo đuổi lợi nhuận ngắn hạn, nghiên cứu cơ bản thường kéo dài, tương lai khó đoán và hiếm khi thấy hiệu quả ngay tức thì."
+        },
+        {
+          "hanzi": "若评价机制过于急功近利，科研人员不免陷入追逐论文数量的浮躁氛围，从而削弱了探索未知的定力。",
+          "pinyin": "Ruò píngjià jīzhì guòyú jígōng jìnlì, kēyán rényuán bùmiǎn xiànrù zhuīzhú lùnwén shùliàng de fúzào fēnwéi, cóng'ér xuēruòle tànsuǒ wèizhī de dìnglì.",
+          "vi": "Nếu cơ chế đánh giá quá nóng vội trước mắt, giới nghiên cứu khó tránh khỏi chạy theo số lượng bài báo, làm suy yếu bản lĩnh khám phá cái chưa biết."
+        },
+        {
+          "hanzi": "有鉴于此，全社会不妨为科学家营造更加宽松自由的学术生态，允许试错，宽容失败。",
+          "pinyin": "Yǒu jiàn yú cǐ, quán shèhuì bùfáng wèi kēxuéjiā yíngzào gèngjiā kuānsōng zìyóu de xuéshù shēngtài, yǔnxǔ shìcuò, kuānróng shībài.",
+          "vi": "Trước thực tế đó, toàn xã hội nên kiến tạo môi trường học thuật thông thoáng tự do hơn cho các nhà khoa học, cho phép thử sai và bao dung thất bại."
+        },
+        {
+          "hanzi": "毕竟，许多看似“无用”的理论探索，在数十年后恰恰成为解决卡脖子难题的关键钥匙。",
+          "pinyin": "Bìjìng, xǔduō kànsì “wúyòng” de lǐlùn tànsuǒ, zài shùshí nián hòu qiàqià chéngwéi jiějué qiǎbózi nántí de guānjiàn yàoshi.",
+          "vi": "Suy cho cùng, nhiều khảo cứu lý thuyết tưởng như 'vô dụng' hàng chục năm sau lại chính là chìa khóa then chốt gỡ những nút thắt công nghệ."
+        },
+        {
+          "hanzi": "与此同时，基础研究与产业应用之间绝非割裂，高校、科研院所与头部企业亟需建立高效协同机制。",
+          "pinyin": "Yǔ cǐ tóngshí, jīchǔ yánjiū yǔ chǎnyè yìngyòng zhījiān jué fēi gēliè, gāoxiào, kēyán yuànsuǒ yǔ tóubù qǐyè jíxū jiànlì gāoxiào xiétóng jīzhì.",
+          "vi": "Đồng thời, nghiên cứu cơ bản và ứng dụng công nghiệp không hề tách rời; trường đại học, viện nghiên cứu và doanh nghiệp lớn cần sớm dựng cơ chế phối hợp hiệu quả."
+        },
+        {
+          "hanzi": "一方面，来自产业界的真实痛点能够为学术攻关提供清晰靶向；另一方面，实验室里的前沿成果亦能加速向现实生产力转化。",
+          "pinyin": "Yì fāngmiàn, láizì chǎnyèjiè de zhēnshí tòngdiǎn nénggòu wèi xuéshù gōngguān tígōng qīngxī bǎxiàng; lìng yì fāngmiàn, shíyànshì lǐ de qiányán chéngguǒ yì néng jiāsù xiàng xiànshí shēngchǎnlì zhuǎnhuà.",
+          "vi": "Một mặt, bài toán thực tế từ doanh nghiệp cung cấp mục tiêu rõ ràng cho học thuật; mặt khác, thành quả tiên phong trong phòng thí nghiệm cũng nhanh chóng chuyển hóa thành sức sản xuất thực tiễn."
+        },
+        {
+          "hanzi": "诚然，自主创新之路注定布满荆棘，其间所需资金与耐心均非一时所能奏效。",
+          "pinyin": "Chéngrán, zìzhǔ chuàngxīn zhī lù zhùdìng bùmǎn jīngjí, qíjiān suǒ xū zījīn yǔ nàixīn jūn fēi yìshí suǒ néng zòuxiào.",
+          "vi": "Quả thực, con đường đổi mới sáng tạo tự chủ tất yếu đầy chông gai, đòi hỏi nguồn vốn và sự kiên nhẫn không thể đạt hiệu quả trong ngày một ngày hai."
+        },
+        {
+          "hanzi": "然而，站在新一轮科技革命的潮头，唯有沉下心来夯实基础、久久为功，方能在国际竞争中筑牢长远优势，不负时代重托。",
+          "pinyin": "Rán'ér, zhàn zài xīn yì lún kējì gémìng de cháotóu, wéiyǒu chén xià xīn lái hāngshí jīchǔ, jiǔjiǔ wéi gōng, fāng néng zài guójì jìngzhēng zhōng zhùláo chángyuǎn yōushì, búfù shídài zhòngtuō.",
+          "vi": "Song đứng trước làn sóng cách mạng khoa học mới, chỉ khi lắng lòng củng cố nền tảng và bền bỉ theo đuổi lâu dài mới có thể xây vững lợi thế dài hạn trong cạnh tranh quốc tế."
+        }
+      ],
+      "clozeBlanks": [
+        {
+          "sentenceIndex": 3,
+          "target": "不免",
+          "options": [
+            "不免",
+            "绝不",
+            "未必",
+            "幸亏"
+          ],
+          "hint": "phó từ phủ định tế nhị HSK 6: 'khó tránh khỏi'",
+          "explanation": "'科研人员不免陷入……浮躁氛围' nghĩa là khó tránh khỏi rơi vào tâm lý nóng vội."
+        },
+        {
+          "sentenceIndex": 4,
+          "target": "不妨",
+          "options": [
+            "不妨",
+            "何尝",
+            "岂不",
+            "偏偏"
+          ],
+          "hint": "phó từ nêu đề nghị nhẹ nhàng, lịch sự: 'cứ thử / thiết nghĩ nên'",
+          "explanation": "'不妨为科学家营造……' là lời đề nghị mang tính xây dựng."
+        },
+        {
+          "sentenceIndex": 7,
+          "target": "转化",
+          "options": [
+            "转化",
+            "退步",
+            "忽略",
+            "中断"
+          ],
+          "hint": "động từ nghĩa là chuyển biến, ứng dụng kết quả vào thực tiễn",
+          "explanation": "'向现实生产力转化' là cụm chuyên ngành chuẩn chỉ chuyển hóa thành quả nghiên cứu."
+        },
+        {
+          "sentenceIndex": 9,
+          "target": "夯实",
+          "options": [
+            "动摇",
+            "夯实",
+            "放弃",
+            "掩盖"
+          ],
+          "hint": "động từ văn viết nghĩa là 'củng cố vững chắc nền móng'",
+          "explanation": "'夯实基础' là cụm cố định nghĩa là củng cố nền tảng thật vững chắc."
+        }
+      ],
+      "questions": [
+        {
+          "question": "基础研究与应用开发最大的区别是什么？",
+          "options": [
+            "基础研究不需要资金",
+            "基础研究周期长、难以立竿见影",
+            "应用开发没有商业价值",
+            "应用开发不需要科学家"
+          ],
+          "answerIndex": 1,
+          "explanation": "Câu 3 so sánh rõ: nghiên cứu cơ bản '周期漫长、前景未卜，难以立竿见影'."
+        },
+        {
+          "question": "高校、科研院所与企业协同有什么双赢作用？",
+          "options": [
+            "减少所有科研支出",
+            "取消所有论文评审",
+            "产业痛点提供靶向，前沿成果加速转化",
+            "让企业停止开发产品"
+          ],
+          "answerIndex": 2,
+          "explanation": "Câu 8 giải thích rõ hai chiều tác động qua lại giữa bài toán công nghiệp và kết quả phòng thí nghiệm."
+        }
+      ],
+      "sourceNote": "Biên soạn gốc theo phong cách chuyên luận khoa học HSK 7–9"
+    }
+  ]
+}
